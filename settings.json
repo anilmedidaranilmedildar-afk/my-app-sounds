@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "maxFilesPerFolder": 1000,
+  "maxSfxBytes": 1048576,
+  "maxMusicBytes": 8388608,
+  "allowedExtensions": ["mp3", "m4a", "ogg"],
+  "allowedTypes": ["sfx", "music"],
+  "allowedLicenses": ["original", "cc0", "cc_by", "pixabay", "licensed", "unknown"],
+  "recommendedMusicBitrateKbps": [96, 128],
+  "cdnBaseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
+  "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
+  "catalogPath": "catalog/index.json",
+  "soundsRoot": "sounds",
+  "partFolderPrefix": "part_"
+}

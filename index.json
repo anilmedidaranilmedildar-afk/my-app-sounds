@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-21T05:36:37Z",
+  "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
+  "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
+  "sounds": [
+    {
+      "id": "comedy_funny_link_3",
+      "title": "Comedy Funny Link",
+      "type": "sfx",
+      "category": "comedy",
+      "file": "sounds/sfx/comedy/part_1/comedy_funny_link_3.mp3",
+      "durationMs": 1306,
+      "sizeBytes": 21230,
+      "sha256": "c4dadbc0b9cd21b1313ec11845a00d9401bc208ae0f59f54a0282b8cb89d56c2",
+      "license": "unknown",
+      "source": "Copied from Myappsounds repo (original upload 2026-11-23); original source not recorded",
+      "tags": ["comedy", "funny"]
+    }
+  ]
+}
