@@ -1,0 +1,32 @@
+# --- Secrets: never commit tokens or keys (uploader token lives only in the uploader app) ---
+.env
+.env.*
+*.pem
+*.key
+*.keystore
+*.jks
+secrets.*
+*token*.txt
+local.properties
+google-services.json
+
+# --- OS / editor junk ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*~
+
+# --- Audio work files (only finished mp3/m4a/ogg belong in sounds/) ---
+*.wav
+*.flac
+*.aiff
+*.aif
+*.tmp
+*.part
+
+# --- Python cache (validation script) ---
+__pycache__/
+*.pyc
