@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T15:21:59Z",
+  "updatedAt": "2026-12-24T15:22:05Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -981,6 +981,25 @@
         "scratch"
       ],
       "sourceSha256": "f07d6d1db21ca5c928d4245e7abfb6c5a98b70f899798c84576eab2dc2ed7422"
+    },
+    {
+      "id": "sfx_drum_roll_hit_my1pmn7e",
+      "title": "Drum Roll Hit",
+      "type": "sfx",
+      "category": "comedy",
+      "file": "sounds/sfx/comedy/drum_roll_hit.m4a",
+      "durationMs": 2252,
+      "sizeBytes": 21305,
+      "sha256": "9181a2e55fe4291111c91e31520e987ec28e65270f70fe6d2aca4eaf670fefd0",
+      "license": "my realistic sound effect",
+      "source": "Uploaded with Dharmaraj Asset Manager",
+      "tags": [
+        "comedy",
+        "drum",
+        "roll",
+        "hit"
+      ],
+      "sourceSha256": "3107deac0ee61d6a6ce0a95ec66d24d13d5ab324862164f0f9a51200c93c2671"
     }
   ]
 }
