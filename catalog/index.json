@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T15:11:17Z",
+  "updatedAt": "2026-12-24T15:19:51Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -493,6 +493,24 @@
         "bonk"
       ],
       "sourceSha256": "9f10bbd5d1dfd0f254a85ff16f53d432388d40bfdea55b66289f407e9031d8ec"
+    },
+    {
+      "id": "sfx_coconut_clop_my1pjs1v",
+      "title": "Coconut Clop",
+      "type": "sfx",
+      "category": "comedy",
+      "file": "sounds/sfx/comedy/coconut_clop.m4a",
+      "durationMs": 1254,
+      "sizeBytes": 13369,
+      "sha256": "bb2f86e120128a438f1c817c5590069163dafedf504d3137d2572c173fe8a5eb",
+      "license": "my realistic sound effect",
+      "source": "Uploaded with Dharmaraj Asset Manager",
+      "tags": [
+        "comedy",
+        "coconut",
+        "clop"
+      ],
+      "sourceSha256": "743cab1146758e13c4c54ada623c719acb5b769c58646f5358025cfa4510eb22"
     }
   ]
 }
