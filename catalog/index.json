@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T15:21:51Z",
+  "updatedAt": "2026-12-24T15:21:59Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -963,6 +963,24 @@
         "laugh"
       ],
       "sourceSha256": "b0975ec84bedeb993dbd85727323d277d1ec26052fe2023dca689f522192474a"
+    },
+    {
+      "id": "sfx_record_scratch_my1pmixo",
+      "title": "Record Scratch",
+      "type": "sfx",
+      "category": "comedy",
+      "file": "sounds/sfx/comedy/record_scratch.m4a",
+      "durationMs": 859,
+      "sizeBytes": 10106,
+      "sha256": "3bf0f691b23c8910f01f024a61a653c8363b6a8c07e6b25bd8cd09d3ba4e7cbf",
+      "license": "my realistic sound effect",
+      "source": "Uploaded with Dharmaraj Asset Manager",
+      "tags": [
+        "comedy",
+        "record",
+        "scratch"
+      ],
+      "sourceSha256": "f07d6d1db21ca5c928d4245e7abfb6c5a98b70f899798c84576eab2dc2ed7422"
     }
   ]
 }
