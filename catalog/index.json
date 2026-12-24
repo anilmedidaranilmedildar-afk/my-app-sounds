@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T15:10:51Z",
+  "updatedAt": "2026-12-24T15:10:55Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -402,6 +402,24 @@
         "babble"
       ],
       "sourceSha256": "7e77c28f26a3875c3661ca83a5b0af704362bc9e30692f610cd716f24fdbe1df"
+    },
+    {
+      "id": "sfx_cartoon_gulp_my1p8b44",
+      "title": "Cartoon Gulp",
+      "type": "sfx",
+      "category": "comedy",
+      "file": "sounds/sfx/comedy/cartoon_gulp.m4a",
+      "durationMs": 650,
+      "sizeBytes": 8477,
+      "sha256": "c54a1fd16cb964a5bf685b809820fc1c6860a3e16c2e05d9bcf472e2d12956e6",
+      "license": "my realistic sound effect",
+      "source": "Uploaded with Dharmaraj Asset Manager",
+      "tags": [
+        "comedy",
+        "cartoon",
+        "gulp"
+      ],
+      "sourceSha256": "1bfd31eb5886400dc789a317c7b97cd633d312c368b32666822c04db42dc59f2"
     }
   ]
 }
