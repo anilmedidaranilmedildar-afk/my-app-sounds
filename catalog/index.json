@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T15:10:05Z",
+  "updatedAt": "2026-12-24T15:10:09Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -238,6 +238,24 @@
         "slip"
       ],
       "sourceSha256": "3303f2ff69aa182bb3d1ea0176098995eb15be7cc67177c10671e480a96abd9b"
+    },
+    {
+      "id": "sfx_squeaky_shoes_my1p7bau",
+      "title": "Squeaky Shoes",
+      "type": "sfx",
+      "category": "comedy",
+      "file": "sounds/sfx/comedy/squeaky_shoes.m4a",
+      "durationMs": 1161,
+      "sizeBytes": 12635,
+      "sha256": "dde514cd64e50ac6e28ca4163f34694a5d393215fbbafff28b6c0818435a65c8",
+      "license": "my realistic sound effect",
+      "source": "Uploaded with Dharmaraj Asset Manager",
+      "tags": [
+        "comedy",
+        "squeaky",
+        "shoes"
+      ],
+      "sourceSha256": "c5992354414008604072a956eec8cef5860dda718a77dc01bca64d8134cd16b3"
     }
   ]
 }
