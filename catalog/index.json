@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T15:21:20Z",
+  "updatedAt": "2026-12-24T15:21:24Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -855,6 +855,24 @@
         "boing"
       ],
       "sourceSha256": "a80e7470ea9c246ae472d82d02e548faec95a47fc2699466ef357893ca1f27cd"
+    },
+    {
+      "id": "sfx_cartoon_run_my1pls4f",
+      "title": "Cartoon Run",
+      "type": "sfx",
+      "category": "comedy",
+      "file": "sounds/sfx/comedy/cartoon_run.m4a",
+      "durationMs": 1068,
+      "sizeBytes": 11788,
+      "sha256": "3eee3648a947bd347985f35d4cb266efb72446df9cbad29a26d4165da44b64a7",
+      "license": "my realistic sound effect",
+      "source": "Uploaded with Dharmaraj Asset Manager",
+      "tags": [
+        "comedy",
+        "cartoon",
+        "run"
+      ],
+      "sourceSha256": "4ffb7a2cb5c062fac72b62e2c2507cffbd87b079cb8762632be6d9011bcda3e9"
     }
   ]
 }
