@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T15:21:15Z",
+  "updatedAt": "2026-12-24T15:21:20Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -837,6 +837,24 @@
         "squeak"
       ],
       "sourceSha256": "209f6eaecf8ca71fb8ed6d0a4c92316ccb6c0dbbbdf7dd1ee8fe27411a5fd3de"
+    },
+    {
+      "id": "sfx_cartoon_boing_my1plp4w",
+      "title": "Cartoon Boing",
+      "type": "sfx",
+      "category": "comedy",
+      "file": "sounds/sfx/comedy/cartoon_boing.m4a",
+      "durationMs": 859,
+      "sizeBytes": 10106,
+      "sha256": "0ff362988049286a322c0505e61ab9491ce3bceca054475896add55243ad8e26",
+      "license": "my realistic sound effect",
+      "source": "Uploaded with Dharmaraj Asset Manager",
+      "tags": [
+        "comedy",
+        "cartoon",
+        "boing"
+      ],
+      "sourceSha256": "a80e7470ea9c246ae472d82d02e548faec95a47fc2699466ef357893ca1f27cd"
     }
   ]
 }
