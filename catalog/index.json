@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T15:09:29Z",
+  "updatedAt": "2026-12-24T15:09:34Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -109,6 +109,24 @@
         "twang"
       ],
       "sourceSha256": "58e2693c7178c4f8e7380d269071a5429f773e2c864cdd3fd7d8fa91a7bac7b0"
+    },
+    {
+      "id": "sfx_cartoon_sneeze_my1p6jdv",
+      "title": "Cartoon Sneeze",
+      "type": "sfx",
+      "category": "comedy",
+      "file": "sounds/sfx/comedy/cartoon_sneeze.m4a",
+      "durationMs": 1161,
+      "sizeBytes": 12540,
+      "sha256": "5e1691e30fdd493939b3e5cd8751285ec4d55f03f76c6515b9b8e72df3074f40",
+      "license": "my realistic sound effect",
+      "source": "Uploaded with Dharmaraj Asset Manager",
+      "tags": [
+        "comedy",
+        "cartoon",
+        "sneeze"
+      ],
+      "sourceSha256": "f27b4e30e530bd8a4be31f0e9ec079e182565a4c711e5659d365cdb7a722a160"
     }
   ]
 }
