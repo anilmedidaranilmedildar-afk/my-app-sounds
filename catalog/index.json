@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T15:19:59Z",
+  "updatedAt": "2026-12-24T15:20:03Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -547,6 +547,25 @@
         "board"
       ],
       "sourceSha256": "3d425f65167b37535569cd2231909ac8d97721454d5fc6ead07bf8062bfcfa53"
+    },
+    {
+      "id": "sfx_jaw_harp_twang_my1pk1vf",
+      "title": "Jaw Harp Twang",
+      "type": "sfx",
+      "category": "comedy",
+      "file": "sounds/sfx/comedy/jaw_harp_twang.m4a",
+      "durationMs": 1161,
+      "sizeBytes": 12605,
+      "sha256": "e4624be6f0180fa75f81ec607ab8d0ac2cb10515e8e561b73df94af4f4ba245f",
+      "license": "my realistic sound effect",
+      "source": "Uploaded with Dharmaraj Asset Manager",
+      "tags": [
+        "comedy",
+        "jaw",
+        "harp",
+        "twang"
+      ],
+      "sourceSha256": "193276a5a648aa49982692f21ed176371a3780b9c3fbe8c06cae4383d8bad663"
     }
   ]
 }
