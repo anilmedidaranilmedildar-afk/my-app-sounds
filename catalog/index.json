@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T15:19:54Z",
+  "updatedAt": "2026-12-24T15:19:59Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -529,6 +529,24 @@
         "pop"
       ],
       "sourceSha256": "fec927800aa17190e138eb1701b692059097b7bfd559213c61ae5425a391f590"
+    },
+    {
+      "id": "sfx_wobble_board_my1pjy5p",
+      "title": "Wobble Board",
+      "type": "sfx",
+      "category": "comedy",
+      "file": "sounds/sfx/comedy/wobble_board.m4a",
+      "durationMs": 1556,
+      "sizeBytes": 15745,
+      "sha256": "1a0241ae53b924438e95dd2ae0980a10bbb59bdc35c98b6f4298f24040e619f1",
+      "license": "my realistic sound effect",
+      "source": "Uploaded with Dharmaraj Asset Manager",
+      "tags": [
+        "comedy",
+        "wobble",
+        "board"
+      ],
+      "sourceSha256": "3d425f65167b37535569cd2231909ac8d97721454d5fc6ead07bf8062bfcfa53"
     }
   ]
 }
