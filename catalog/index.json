@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T15:10:41Z",
+  "updatedAt": "2026-12-24T15:10:47Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -366,6 +366,24 @@
         "bleat"
       ],
       "sourceSha256": "2d08dcd050c23bf10fb0c21f3a66bafbce8e2535f66dfcd521e6108ce57b610c"
+    },
+    {
+      "id": "sfx_silly_meow_my1p84e3",
+      "title": "Silly Meow",
+      "type": "sfx",
+      "category": "comedy",
+      "file": "sounds/sfx/comedy/silly_meow.m4a",
+      "durationMs": 952,
+      "sizeBytes": 11061,
+      "sha256": "38bf599c3f41a196b514783306b27e8712e56f6c41457fc21a72910338ba9718",
+      "license": "my realistic sound effect",
+      "source": "Uploaded with Dharmaraj Asset Manager",
+      "tags": [
+        "comedy",
+        "silly",
+        "meow"
+      ],
+      "sourceSha256": "30847e35d885a983d9da7d4817adbe949e57084504851e26a5a5c14b091f57aa"
     }
   ]
 }
