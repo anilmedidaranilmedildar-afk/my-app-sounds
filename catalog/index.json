@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T15:10:55Z",
+  "updatedAt": "2026-12-24T15:11:05Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -420,6 +420,24 @@
         "gulp"
       ],
       "sourceSha256": "1bfd31eb5886400dc789a317c7b97cd633d312c368b32666822c04db42dc59f2"
+    },
+    {
+      "id": "sfx_silly_burp_my1p8ib2",
+      "title": "Silly Burp",
+      "type": "sfx",
+      "category": "comedy",
+      "file": "sounds/sfx/comedy/silly_burp.m4a",
+      "durationMs": 952,
+      "sizeBytes": 11108,
+      "sha256": "423c556c34c1af26491197ec2898fa0774ad5769462d4d81ca14af3e8db8337f",
+      "license": "my realistic sound effect",
+      "source": "Uploaded with Dharmaraj Asset Manager",
+      "tags": [
+        "comedy",
+        "silly",
+        "burp"
+      ],
+      "sourceSha256": "00326e06e5e5900440a92d565fe3c5f8fb5874a890994538ef1b25b656352f60"
     }
   ]
 }
