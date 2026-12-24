@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T15:10:36Z",
+  "updatedAt": "2026-12-24T15:10:41Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -348,6 +348,24 @@
         "run"
       ],
       "sourceSha256": "bfe11e5fa21bc798b70d3c207902d30bf01c8bd4d154efb5065e033ec6d95e82"
+    },
+    {
+      "id": "sfx_goat_bleat_my1p803k",
+      "title": "Goat Bleat",
+      "type": "sfx",
+      "category": "comedy",
+      "file": "sounds/sfx/comedy/goat_bleat.m4a",
+      "durationMs": 1068,
+      "sizeBytes": 11821,
+      "sha256": "59697afb7edd98f5953ec295284d40c83875c6eb39478ce5873e1c934818f2b0",
+      "license": "my realistic sound effect",
+      "source": "Uploaded with Dharmaraj Asset Manager",
+      "tags": [
+        "comedy",
+        "goat",
+        "bleat"
+      ],
+      "sourceSha256": "2d08dcd050c23bf10fb0c21f3a66bafbce8e2535f66dfcd521e6108ce57b610c"
     }
   ]
 }
