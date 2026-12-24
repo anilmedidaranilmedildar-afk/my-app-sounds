@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T15:09:54Z",
+  "updatedAt": "2026-12-24T15:10:00Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -201,6 +201,24 @@
         "quack"
       ],
       "sourceSha256": "178090acb3f3c96ff6c729668d649cc3f84ad916285adf1fdb1984e3d1ca58ff"
+    },
+    {
+      "id": "sfx_pie_splat_my1p730r",
+      "title": "Pie Splat",
+      "type": "sfx",
+      "category": "comedy",
+      "file": "sounds/sfx/comedy/pie_splat.m4a",
+      "durationMs": 859,
+      "sizeBytes": 10112,
+      "sha256": "f14b681f7badd83d14b5c727a16b7f2daf760875484cf3078f99e8a4a76a6ac9",
+      "license": "my realistic sound effect",
+      "source": "Uploaded with Dharmaraj Asset Manager",
+      "tags": [
+        "comedy",
+        "pie",
+        "splat"
+      ],
+      "sourceSha256": "9306fb70b701b498079d17f00ba86bfc352145bbddbe5726b75ec02f6f61f6ae"
     }
   ]
 }
