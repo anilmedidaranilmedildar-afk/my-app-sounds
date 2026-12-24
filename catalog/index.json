@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T15:10:47Z",
+  "updatedAt": "2026-12-24T15:10:51Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -384,6 +384,24 @@
         "meow"
       ],
       "sourceSha256": "30847e35d885a983d9da7d4817adbe949e57084504851e26a5a5c14b091f57aa"
+    },
+    {
+      "id": "sfx_baby_babble_my1p8856",
+      "title": "Baby Babble",
+      "type": "sfx",
+      "category": "comedy",
+      "file": "sounds/sfx/comedy/baby_babble.m4a",
+      "durationMs": 1347,
+      "sizeBytes": 14239,
+      "sha256": "7e2f64425536b781bf4b6ff4ea6774e5fecf840afeb6d4fe8c6e42aa6dc999f0",
+      "license": "my realistic sound effect",
+      "source": "Uploaded with Dharmaraj Asset Manager",
+      "tags": [
+        "comedy",
+        "baby",
+        "babble"
+      ],
+      "sourceSha256": "7e77c28f26a3875c3661ca83a5b0af704362bc9e30692f610cd716f24fdbe1df"
     }
   ]
 }
