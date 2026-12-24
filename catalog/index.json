@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T15:11:13Z",
+  "updatedAt": "2026-12-24T15:11:17Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -475,6 +475,24 @@
         "tss"
       ],
       "sourceSha256": "2815b66495737a79e2c4744119f3bc4f0110a6231b2428aa5bfa69f30c1e1d29"
+    },
+    {
+      "id": "sfx_cowbell_bonk_my1p8s6i",
+      "title": "Cowbell Bonk",
+      "type": "sfx",
+      "category": "comedy",
+      "file": "sounds/sfx/comedy/cowbell_bonk.m4a",
+      "durationMs": 418,
+      "sizeBytes": 6718,
+      "sha256": "516abcd6142fa78e257e4a13101c0a304078180d7c5ce26b25f987e8accf99ea",
+      "license": "my realistic sound effect",
+      "source": "Uploaded with Dharmaraj Asset Manager",
+      "tags": [
+        "comedy",
+        "cowbell",
+        "bonk"
+      ],
+      "sourceSha256": "9f10bbd5d1dfd0f254a85ff16f53d432388d40bfdea55b66289f407e9031d8ec"
     }
   ]
 }
