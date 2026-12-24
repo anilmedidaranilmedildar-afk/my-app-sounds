@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T15:20:21Z",
+  "updatedAt": "2026-12-24T15:20:25Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -638,6 +638,24 @@
         "horn"
       ],
       "sourceSha256": "addb02bde2810594574012873205cb5b396ede177d9dac920470ecbc1b1a5203"
+    },
+    {
+      "id": "sfx_nose_honk_my1pkj3d",
+      "title": "Nose Honk",
+      "type": "sfx",
+      "category": "comedy",
+      "file": "sounds/sfx/comedy/nose_honk.m4a",
+      "durationMs": 464,
+      "sizeBytes": 6948,
+      "sha256": "72209e359a374f9d2bf52e8e828803d70a7c954b5a64ca9b633cfac7267818b0",
+      "license": "my realistic sound effect",
+      "source": "Uploaded with Dharmaraj Asset Manager",
+      "tags": [
+        "comedy",
+        "nose",
+        "honk"
+      ],
+      "sourceSha256": "b50f9b80e303f9997c008b39fc17d155efb731b3be3f21bc10bae563dafa3b0c"
     }
   ]
 }
