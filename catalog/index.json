@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T16:11:02Z",
+  "updatedAt": "2026-12-24T04:44:24Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -35,6 +35,24 @@
         "faaah"
       ],
       "sourceSha256": "c8b03ff0adacaf75b504b46e505f70af70a76d234cedaeb80eef9ee7ef6d909a"
+    },
+    {
+      "id": "bgm_horror-suspense_300s_20261224_094802_my12udkn",
+      "title": "background music",
+      "type": "music",
+      "category": "blog",
+      "file": "sounds/music/blog/horror-suspense_300s_20261224_094802.m4a",
+      "durationMs": 300095,
+      "sizeBytes": 3657061,
+      "sha256": "578ae40a0c8999f5c563ef59454dcd1dd23b67217a118ccfd41d11b01f4e7e3f",
+      "license": "my realistic BGM",
+      "source": "Uploaded with Dharmaraj Asset Manager",
+      "tags": [
+        "blog",
+        "background",
+        "music"
+      ],
+      "sourceSha256": "f51a3bdc23f29feecf720618279018fabcfedfd44d4cd2a838cf47fd7ac13543"
     }
   ]
 }
