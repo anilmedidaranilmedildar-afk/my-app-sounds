@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T15:20:17Z",
+  "updatedAt": "2026-12-24T15:20:21Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -620,6 +620,24 @@
         "horn"
       ],
       "sourceSha256": "611c0019736b13d4e8d58cb0ac3c9a07a9591ec6f6c6e46d451fccc86c3d840f"
+    },
+    {
+      "id": "sfx_ahooga_horn_my1pkfov",
+      "title": "Ahooga Horn",
+      "type": "sfx",
+      "category": "comedy",
+      "file": "sounds/sfx/comedy/ahooga_horn.m4a",
+      "durationMs": 1347,
+      "sizeBytes": 14209,
+      "sha256": "443c6f307ce5561e1c23114522be098c6c1d1fa4fb63811393157c106ec395c5",
+      "license": "my realistic sound effect",
+      "source": "Uploaded with Dharmaraj Asset Manager",
+      "tags": [
+        "comedy",
+        "ahooga",
+        "horn"
+      ],
+      "sourceSha256": "addb02bde2810594574012873205cb5b396ede177d9dac920470ecbc1b1a5203"
     }
   ]
 }
