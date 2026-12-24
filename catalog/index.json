@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T15:20:55Z",
+  "updatedAt": "2026-12-24T15:20:59Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -764,6 +764,25 @@
         "whistle"
       ],
       "sourceSha256": "3c920fbd1d710b4c1c621012cb91eda0181e6480eb0c548d667ab236e630b44f"
+    },
+    {
+      "id": "sfx_slide_whistle_down_my1pl9b8",
+      "title": "Slide Whistle Down",
+      "type": "sfx",
+      "category": "comedy",
+      "file": "sounds/sfx/comedy/slide_whistle_down.m4a",
+      "durationMs": 1068,
+      "sizeBytes": 11779,
+      "sha256": "35f9137cff50279e223619cfe16a40034200c5fffdecab5eeb3161e20fac79d0",
+      "license": "my realistic sound effect",
+      "source": "Uploaded with Dharmaraj Asset Manager",
+      "tags": [
+        "comedy",
+        "slide",
+        "whistle",
+        "down"
+      ],
+      "sourceSha256": "c488ce3a44c442dbe00b594989f5bebeb53fbc588604c20cb89195a9ddc0763e"
     }
   ]
 }
