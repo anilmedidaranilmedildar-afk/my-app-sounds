@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T15:10:21Z",
+  "updatedAt": "2026-12-24T15:10:25Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -294,6 +294,24 @@
         "pop"
       ],
       "sourceSha256": "1ea9234113ca2ce62e7ec484af14783f47700b2d2f2cf0a8fc953a0d3e928b6f"
+    },
+    {
+      "id": "sfx_tuba_oompah_my1p7nkg",
+      "title": "Tuba Oompah",
+      "type": "sfx",
+      "category": "comedy",
+      "file": "sounds/sfx/comedy/tuba_oompah.m4a",
+      "durationMs": 1649,
+      "sizeBytes": 16517,
+      "sha256": "e7f9f071eff1ce4048f41c445267a1e0b59db6c506272cdbe63287129616d7d1",
+      "license": "my realistic sound effect",
+      "source": "Uploaded with Dharmaraj Asset Manager",
+      "tags": [
+        "comedy",
+        "tuba",
+        "oompah"
+      ],
+      "sourceSha256": "18825ac21b5040609f58528d170503e770f243f2398b8ed9710e3e37251efb4c"
     }
   ]
 }
