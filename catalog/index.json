@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T15:20:46Z",
+  "updatedAt": "2026-12-24T15:20:51Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -728,6 +728,24 @@
         "boing"
       ],
       "sourceSha256": "ac80da2369b1809d97deaca7c5edfa1cce65dce15f7c2ddfc81a29cb96022ab6"
+    },
+    {
+      "id": "sfx_bubble_pops_my1pl2eb",
+      "title": "Bubble Pops",
+      "type": "sfx",
+      "category": "comedy",
+      "file": "sounds/sfx/comedy/bubble_pops.m4a",
+      "durationMs": 952,
+      "sizeBytes": 10972,
+      "sha256": "37573e17341fda6110a29e16e28e4984f62c65824096acbff27f1961330713a1",
+      "license": "my realistic sound effect",
+      "source": "Uploaded with Dharmaraj Asset Manager",
+      "tags": [
+        "comedy",
+        "bubble",
+        "pops"
+      ],
+      "sourceSha256": "4761b8f0bcc04a2ed589edb7be7d4850f680714ff3c8728d2f1f4589d330bf52"
     }
   ]
 }
