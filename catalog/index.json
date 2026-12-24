@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T15:09:42Z",
+  "updatedAt": "2026-12-24T15:09:49Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -164,6 +164,24 @@
         "whistle"
       ],
       "sourceSha256": "ccd7872f4ba0b64d5e325972a62753c0676996da8e12aff3b4f2a13d0dc066c8"
+    },
+    {
+      "id": "sfx_awkward_crickets_my1p6twr",
+      "title": "Awkward Crickets",
+      "type": "sfx",
+      "category": "comedy",
+      "file": "sounds/sfx/comedy/awkward_crickets.m4a",
+      "durationMs": 2067,
+      "sizeBytes": 19765,
+      "sha256": "27772e8c31a2a28b7cb3e3cefb33d52aac0f301eacd5dba0a7628959ec4c0585",
+      "license": "my realistic sound effect",
+      "source": "Uploaded with Dharmaraj Asset Manager",
+      "tags": [
+        "comedy",
+        "awkward",
+        "crickets"
+      ],
+      "sourceSha256": "b75080e0017f2622daba3e4b8f5527253e0a1c91eb82eede56e1fa06141f531f"
     }
   ]
 }
