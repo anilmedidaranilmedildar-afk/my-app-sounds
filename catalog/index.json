@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T15:21:46Z",
+  "updatedAt": "2026-12-24T15:21:51Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -945,6 +945,24 @@
         "toot"
       ],
       "sourceSha256": "5f5870099fd38e805d09b9873ddc732e6fecbc15ddf0240351452e0ab7d86430"
+    },
+    {
+      "id": "sfx_goofy_laugh_my1pmd2o",
+      "title": "Goofy Laugh",
+      "type": "sfx",
+      "category": "comedy",
+      "file": "sounds/sfx/comedy/goofy_laugh.m4a",
+      "durationMs": 1463,
+      "sizeBytes": 14975,
+      "sha256": "f91296fbd6027c5506cbe976a11050fa632bec191cfd5698299080fa490fdcfc",
+      "license": "my realistic sound effect",
+      "source": "Uploaded with Dharmaraj Asset Manager",
+      "tags": [
+        "comedy",
+        "goofy",
+        "laugh"
+      ],
+      "sourceSha256": "b0975ec84bedeb993dbd85727323d277d1ec26052fe2023dca689f522192474a"
     }
   ]
 }
