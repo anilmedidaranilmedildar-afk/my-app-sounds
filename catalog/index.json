@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T15:21:11Z",
+  "updatedAt": "2026-12-24T15:21:15Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -819,6 +819,24 @@
         "trombone"
       ],
       "sourceSha256": "e56091e3dc55f694e265c006ab5ac7ef8d828c2cfcb2bc1de3d42dd441b94771"
+    },
+    {
+      "id": "sfx_duck_squeak_my1pll6k",
+      "title": "Duck Squeak",
+      "type": "sfx",
+      "category": "comedy",
+      "file": "sounds/sfx/comedy/duck_squeak.m4a",
+      "durationMs": 557,
+      "sizeBytes": 7829,
+      "sha256": "c52eceff36c047ce8bf322965c361277b51ad235c06ce0a69e5b0287f7b00c0d",
+      "license": "my realistic sound effect",
+      "source": "Uploaded with Dharmaraj Asset Manager",
+      "tags": [
+        "comedy",
+        "duck",
+        "squeak"
+      ],
+      "sourceSha256": "209f6eaecf8ca71fb8ed6d0a4c92316ccb6c0dbbbdf7dd1ee8fe27411a5fd3de"
     }
   ]
 }
