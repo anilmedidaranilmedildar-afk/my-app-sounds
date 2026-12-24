@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T15:10:09Z",
+  "updatedAt": "2026-12-24T15:10:14Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -256,6 +256,26 @@
         "shoes"
       ],
       "sourceSha256": "c5992354414008604072a956eec8cef5860dda718a77dc01bca64d8134cd16b3"
+    },
+    {
+      "id": "sfx_ping_pong_bounce_out_my1p7ec8",
+      "title": "Ping Pong Bounce Out",
+      "type": "sfx",
+      "category": "comedy",
+      "file": "sounds/sfx/comedy/ping_pong_bounce_out.m4a",
+      "durationMs": 1649,
+      "sizeBytes": 16631,
+      "sha256": "fb86514c10c6b2cda0fe2059fa79cc84b1168557f628792515565d477aa60772",
+      "license": "my realistic sound effect",
+      "source": "Uploaded with Dharmaraj Asset Manager",
+      "tags": [
+        "comedy",
+        "ping",
+        "pong",
+        "bounce",
+        "out"
+      ],
+      "sourceSha256": "cbf065bf183fb0c4a1f17a037d2dc37b8bf2360a0c49ffc5d6ff4e9f6d5cd0c8"
     }
   ]
 }
