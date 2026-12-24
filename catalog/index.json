@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T15:09:20Z",
+  "updatedAt": "2026-12-24T15:09:24Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -72,6 +72,24 @@
         "twist"
       ],
       "sourceSha256": "3e26aeced21124abe89298c44fb48668fb03b1a7b7a993e923dd720f2055d68e"
+    },
+    {
+      "id": "sfx_rubber_chicken_my1p6chx",
+      "title": "Rubber Chicken",
+      "type": "sfx",
+      "category": "comedy",
+      "file": "sounds/sfx/comedy/rubber_chicken.m4a",
+      "durationMs": 1068,
+      "sizeBytes": 11820,
+      "sha256": "4429093dde20656b57e849fa177e5b9a4cdb962a3a1a4fdbb212ee00677d892b",
+      "license": "my realistic sound effect",
+      "source": "Uploaded with Dharmaraj Asset Manager",
+      "tags": [
+        "comedy",
+        "rubber",
+        "chicken"
+      ],
+      "sourceSha256": "f2271bdf096c4f8d985579a0a64e7e484b5ebbe1681901a80a0333de967692d4"
     }
   ]
 }
