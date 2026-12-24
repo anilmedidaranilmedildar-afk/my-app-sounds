@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T15:19:51Z",
+  "updatedAt": "2026-12-24T15:19:54Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -511,6 +511,24 @@
         "clop"
       ],
       "sourceSha256": "743cab1146758e13c4c54ada623c719acb5b769c58646f5358025cfa4510eb22"
+    },
+    {
+      "id": "sfx_plunger_pop_my1pjvfv",
+      "title": "Plunger Pop",
+      "type": "sfx",
+      "category": "comedy",
+      "file": "sounds/sfx/comedy/plunger_pop.m4a",
+      "durationMs": 650,
+      "sizeBytes": 8646,
+      "sha256": "dcd8e9b9b9d767688f95ebca8a16b63952455aa77d751e08a7792749f7619c46",
+      "license": "my realistic sound effect",
+      "source": "Uploaded with Dharmaraj Asset Manager",
+      "tags": [
+        "comedy",
+        "plunger",
+        "pop"
+      ],
+      "sourceSha256": "fec927800aa17190e138eb1701b692059097b7bfd559213c61ae5425a391f590"
     }
   ]
 }
