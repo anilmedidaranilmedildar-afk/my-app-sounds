@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T15:22:05Z",
+  "updatedAt": "2026-12-24T15:22:18Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -1000,6 +1000,24 @@
         "hit"
       ],
       "sourceSha256": "3107deac0ee61d6a6ce0a95ec66d24d13d5ab324862164f0f9a51200c93c2671"
+    },
+    {
+      "id": "sfx_chipmunk_giggle_my1pmxp9",
+      "title": "Chipmunk Giggle",
+      "type": "sfx",
+      "category": "comedy",
+      "file": "sounds/sfx/comedy/chipmunk_giggle.m4a",
+      "durationMs": 1068,
+      "sizeBytes": 11837,
+      "sha256": "09632e7803573ca8a89e5fc217933bd2cb2704af69d7cb867a65d3ef67ff9311",
+      "license": "my realistic sound effect",
+      "source": "Uploaded with Dharmaraj Asset Manager",
+      "tags": [
+        "comedy",
+        "chipmunk",
+        "giggle"
+      ],
+      "sourceSha256": "841b51abdcbc6fad2826706a32e528ce64826eda97b106306a1c5b8cba7ed071"
     }
   ]
 }
