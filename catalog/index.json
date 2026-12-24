@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T15:10:00Z",
+  "updatedAt": "2026-12-24T15:10:05Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -219,6 +219,25 @@
         "splat"
       ],
       "sourceSha256": "9306fb70b701b498079d17f00ba86bfc352145bbddbe5726b75ec02f6f61f6ae"
+    },
+    {
+      "id": "sfx_banana_peel_slip_my1p77v1",
+      "title": "Banana Peel Slip",
+      "type": "sfx",
+      "category": "comedy",
+      "file": "sounds/sfx/comedy/banana_peel_slip.m4a",
+      "durationMs": 1347,
+      "sizeBytes": 14103,
+      "sha256": "8b45078e9f222fc4bf8bbebb537b08b549fcbf8127e6ff157ce7941384cd7e63",
+      "license": "my realistic sound effect",
+      "source": "Uploaded with Dharmaraj Asset Manager",
+      "tags": [
+        "comedy",
+        "banana",
+        "peel",
+        "slip"
+      ],
+      "sourceSha256": "3303f2ff69aa182bb3d1ea0176098995eb15be7cc67177c10671e480a96abd9b"
     }
   ]
 }
