@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T15:21:30Z",
+  "updatedAt": "2026-12-24T15:21:36Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -891,6 +891,24 @@
         "fall"
       ],
       "sourceSha256": "91c06d9f5fa34e7b9fce29413d437a2fa9ead0ffa9f8f019f946471fd45913a2"
+    },
+    {
+      "id": "sfx_squeaky_toy_my1pm124",
+      "title": "Squeaky Toy",
+      "type": "sfx",
+      "category": "comedy",
+      "file": "sounds/sfx/comedy/squeaky_toy.m4a",
+      "durationMs": 650,
+      "sizeBytes": 8645,
+      "sha256": "9ae543eb5795c5795847dffe1435ba574fc29d93bec2c21f3843e4dbb0443692",
+      "license": "my realistic sound effect",
+      "source": "Uploaded with Dharmaraj Asset Manager",
+      "tags": [
+        "comedy",
+        "squeaky",
+        "toy"
+      ],
+      "sourceSha256": "8892b4f7ad4914d9925ac4d36cf441dae631aee042f328899890b563ff9eda3d"
     }
   ]
 }
