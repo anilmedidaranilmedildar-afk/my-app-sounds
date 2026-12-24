@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T15:20:03Z",
+  "updatedAt": "2026-12-24T15:20:09Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -566,6 +566,24 @@
         "twang"
       ],
       "sourceSha256": "193276a5a648aa49982692f21ed176371a3780b9c3fbe8c06cae4383d8bad663"
+    },
+    {
+      "id": "sfx_cartoon_skid_my1pk5tg",
+      "title": "Cartoon Skid",
+      "type": "sfx",
+      "category": "comedy",
+      "file": "sounds/sfx/comedy/cartoon_skid.m4a",
+      "durationMs": 952,
+      "sizeBytes": 11079,
+      "sha256": "84d94a16f7289f57942b0255f1a33612861c68fe738d43725a68d8b9259dd7cd",
+      "license": "my realistic sound effect",
+      "source": "Uploaded with Dharmaraj Asset Manager",
+      "tags": [
+        "comedy",
+        "cartoon",
+        "skid"
+      ],
+      "sourceSha256": "e9f0bca661446e07debfe7c74ed98d28a1b730bf1507b1733fd4e75ec4051203"
     }
   ]
 }
