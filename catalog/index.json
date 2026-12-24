@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T15:21:05Z",
+  "updatedAt": "2026-12-24T15:21:11Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -801,6 +801,24 @@
         "horn"
       ],
       "sourceSha256": "be3019befb0a8dc6f1a3506fe12464d036ba182a3c1214409150b9cc0fd7237c"
+    },
+    {
+      "id": "sfx_sad_trombone_my1plhgx",
+      "title": "Sad Trombone",
+      "type": "sfx",
+      "category": "comedy",
+      "file": "sounds/sfx/comedy/sad_trombone.m4a",
+      "durationMs": 2647,
+      "sizeBytes": 24612,
+      "sha256": "c39b1afcfc160153bcf8906212978aff59a02cbd327fd694232c8ec96ead497c",
+      "license": "my realistic sound effect",
+      "source": "Uploaded with Dharmaraj Asset Manager",
+      "tags": [
+        "comedy",
+        "sad",
+        "trombone"
+      ],
+      "sourceSha256": "e56091e3dc55f694e265c006ab5ac7ef8d828c2cfcb2bc1de3d42dd441b94771"
     }
   ]
 }
