@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T15:21:36Z",
+  "updatedAt": "2026-12-24T15:21:41Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -909,6 +909,24 @@
         "toy"
       ],
       "sourceSha256": "8892b4f7ad4914d9925ac4d36cf441dae631aee042f328899890b563ff9eda3d"
+    },
+    {
+      "id": "sfx_rubber_stretch_my1pm55t",
+      "title": "Rubber Stretch",
+      "type": "sfx",
+      "category": "comedy",
+      "file": "sounds/sfx/comedy/rubber_stretch.m4a",
+      "durationMs": 952,
+      "sizeBytes": 10952,
+      "sha256": "d3fd29ad6c9a8569abf3e154fcbd7f4bb76264f900a128f79d63c9593d73205d",
+      "license": "my realistic sound effect",
+      "source": "Uploaded with Dharmaraj Asset Manager",
+      "tags": [
+        "comedy",
+        "rubber",
+        "stretch"
+      ],
+      "sourceSha256": "efd219833e08f56d60df02666b6d232a20db914aff106b184186f8e9f95be2c2"
     }
   ]
 }
