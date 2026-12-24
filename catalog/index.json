@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T15:20:13Z",
+  "updatedAt": "2026-12-24T15:20:17Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -602,6 +602,24 @@
         "bonk"
       ],
       "sourceSha256": "42b6a468cee18ac0d24c72a9e5805d0289b7f50d180400bf50e278ac8006afbd"
+    },
+    {
+      "id": "sfx_clown_horn_my1pkcqa",
+      "title": "Clown Horn",
+      "type": "sfx",
+      "category": "comedy",
+      "file": "sounds/sfx/comedy/clown_horn.m4a",
+      "durationMs": 766,
+      "sizeBytes": 9464,
+      "sha256": "8e66cd88f7ba8ff7f6800f7cc5835753270cff7e873671a520e2855e6d0402f4",
+      "license": "my realistic sound effect",
+      "source": "Uploaded with Dharmaraj Asset Manager",
+      "tags": [
+        "comedy",
+        "clown",
+        "horn"
+      ],
+      "sourceSha256": "611c0019736b13d4e8d58cb0ac3c9a07a9591ec6f6c6e46d451fccc86c3d840f"
     }
   ]
 }
