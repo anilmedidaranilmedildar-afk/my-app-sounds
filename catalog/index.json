@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T15:20:51Z",
+  "updatedAt": "2026-12-24T15:20:55Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -746,6 +746,24 @@
         "pops"
       ],
       "sourceSha256": "4761b8f0bcc04a2ed589edb7be7d4850f680714ff3c8728d2f1f4589d330bf52"
+    },
+    {
+      "id": "sfx_slide_whistle_up_my1pl5qd",
+      "title": "Slide Whistle Up",
+      "type": "sfx",
+      "category": "comedy",
+      "file": "sounds/sfx/comedy/slide_whistle_up.m4a",
+      "durationMs": 952,
+      "sizeBytes": 10979,
+      "sha256": "6c5f5b1e45303531fa2171ae57d818bc0d890db0e83b2cb4369e1fdac311ba87",
+      "license": "my realistic sound effect",
+      "source": "Uploaded with Dharmaraj Asset Manager",
+      "tags": [
+        "comedy",
+        "slide",
+        "whistle"
+      ],
+      "sourceSha256": "3c920fbd1d710b4c1c621012cb91eda0181e6480eb0c548d667ab236e630b44f"
     }
   ]
 }
