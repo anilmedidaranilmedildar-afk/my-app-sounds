@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T15:21:41Z",
+  "updatedAt": "2026-12-24T15:21:46Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -927,6 +927,24 @@
         "stretch"
       ],
       "sourceSha256": "efd219833e08f56d60df02666b6d232a20db914aff106b184186f8e9f95be2c2"
+    },
+    {
+      "id": "sfx_kazoo_toot_my1pm8vd",
+      "title": "Kazoo Toot",
+      "type": "sfx",
+      "category": "comedy",
+      "file": "sounds/sfx/comedy/kazoo_toot.m4a",
+      "durationMs": 952,
+      "sizeBytes": 11102,
+      "sha256": "3a5efc1b1384702214a78aa9e6921b75531e2691e2aa7e04f49284eff661c89a",
+      "license": "my realistic sound effect",
+      "source": "Uploaded with Dharmaraj Asset Manager",
+      "tags": [
+        "comedy",
+        "kazoo",
+        "toot"
+      ],
+      "sourceSha256": "5f5870099fd38e805d09b9873ddc732e6fecbc15ddf0240351452e0ab7d86430"
     }
   ]
 }
