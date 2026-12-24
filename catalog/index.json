@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T15:11:08Z",
+  "updatedAt": "2026-12-24T15:11:13Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -456,6 +456,25 @@
         "cushion"
       ],
       "sourceSha256": "0c3df5649818839b343811e6a5ee1b3121e0f981503ab61c7ff1cd2ee8b94cc7"
+    },
+    {
+      "id": "sfx_rimshot_ba_dum_tss_my1p8opn",
+      "title": "Rimshot Ba Dum Tss",
+      "type": "sfx",
+      "category": "comedy",
+      "file": "sounds/sfx/comedy/rimshot_ba_dum_tss.m4a",
+      "durationMs": 1765,
+      "sizeBytes": 17350,
+      "sha256": "c3ce0654ef5c6fbc27fb4b4ecc550eae265062b6ca2fafa3c503c2ad7c44b66d",
+      "license": "my realistic sound effect",
+      "source": "Uploaded with Dharmaraj Asset Manager",
+      "tags": [
+        "comedy",
+        "rimshot",
+        "dum",
+        "tss"
+      ],
+      "sourceSha256": "2815b66495737a79e2c4744119f3bc4f0110a6231b2428aa5bfa69f30c1e1d29"
     }
   ]
 }
