@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T15:22:22Z",
+  "updatedAt": "2026-12-27T03:43:07Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -1035,6 +1035,28 @@
         "bounce"
       ],
       "sourceSha256": "889d508af4dd399a94fe8bb74b4df1091b8f7aaa8e0811a72c19baa219b892c2"
+    },
+    {
+      "id": "bgm_bgm_horror-suspense_180s_20261227_090829_my5axbz3",
+      "title": "Horror Suspense 180s 20261227 090829",
+      "type": "bgm",
+      "category": "content",
+      "url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/audio-assets/bgm_horror-suspense_180s_20261227_090829.m4a",
+      "asset": "bgm_horror-suspense_180s_20261227_090829.m4a",
+      "durationMs": 180048,
+      "sizeBytes": 2195863,
+      "sha256": "538e8647f034dc8de909a47227e205ec3ae156f14873d01fec829ecfa3a9648b",
+      "license": "my realistic sounds",
+      "source": "Uploaded with Dharmaraj Asset Manager",
+      "tags": [
+        "content",
+        "horror",
+        "suspense",
+        "180s",
+        "20261227",
+        "090829"
+      ],
+      "sourceSha256": "e1a578b2fe07ec372ca01d07cfff0e3d49b98caf4dcdb83d25290fbc415dd102"
     }
   ]
 }
