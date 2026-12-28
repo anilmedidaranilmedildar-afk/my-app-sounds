@@ -21,6 +21,8 @@ jobs:
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main  # the newest main, also when an older run is started again
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -32,7 +34,7 @@ jobs:
         run: |
           python scripts/migrate_to_releases.py plan
           git add catalog/backup
-          git diff --cached --quiet || { git commit -m "Back up all sound links before the move to releases"; git push origin HEAD:main; }
+          git diff --cached --quiet || { git commit -m "Back up all sound links before the move to releases"; git pull --rebase origin main; git push origin HEAD:main; }
       - name: Upload to the releases
         run: python -u scripts/migrate_to_releases.py upload
       - name: Check every file and put the new links in the lists
@@ -42,6 +44,7 @@ jobs:
           git add sfx-library/sounds.json catalog/index.json
           git diff --cached --quiet && exit 0
           git commit -m "Link all sounds to GitHub Releases"
+          git pull --rebase origin main
           git push origin HEAD:main
           curl -fsS "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/catalog/index.json" || true
       - name: Wait until the apps can see the new lists
