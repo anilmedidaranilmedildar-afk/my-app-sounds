@@ -319,6 +319,10 @@ def validate_tree(listed_files, settings):
             rel = f"{rel_dir}/{f}"
             if f == ".gitkeep":
                 continue
+            if rel not in listed:
+                # Not used by the apps, e.g. waiting to be deleted after the move to the releases.
+                warn(f"{rel}: file exists but is not listed in catalog/index.json")
+                continue
             stem, dot, ext = f.rpartition(".")
             if " " in f or not dot or not SNAKE.match(stem) or ext != ext.lower():
                 err(f"{rel}: filename must be lowercase snake_case with no spaces")
@@ -328,8 +332,6 @@ def validate_tree(listed_files, settings):
             if depth != 3:
                 err(f"{rel}: audio must live in sounds/<type>/<category>/part_N/")
             audio.append(f)
-            if rel not in listed:
-                warn(f"{rel}: file exists but is not listed in catalog/index.json")
 
         if depth == 3:
             n = len(audio)
