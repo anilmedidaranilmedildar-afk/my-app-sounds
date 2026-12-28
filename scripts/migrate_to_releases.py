@@ -3,6 +3,7 @@
 
 Run by .github/workflows/migrate-audio-to-releases.yml, one step after the other:
 
+    todo     prints work=true while there is audio to move or to delete, else work=false
     plan     writes the backup: old path, old URL, sha256 and new URL of every sound
     upload   adds the files to the releases
     verify   downloads every release file and checks HTTP 200 and its sha256
@@ -35,7 +36,10 @@ def now(): return datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%
 
 
 def gh(*args):
-    r = subprocess.run(["gh", "api", *args], capture_output=True, text=True)
+    try:
+        r = subprocess.run(["gh", "api", *args], capture_output=True, text=True, timeout=120)
+    except subprocess.TimeoutExpired:
+        raise RuntimeError("GitHub did not answer in 2 minutes")
     if r.returncode: raise RuntimeError((r.stdout + r.stderr).strip()[:400])
     return json.loads(r.stdout) if r.stdout.strip() else None
 
@@ -123,7 +127,7 @@ def upload():
             todo.append(r)
 
         def one(r):
-            for wait in (10, 60, 300, 900, 1800, None):  # GitHub limits how many files are added per hour
+            for wait in (10, 30, 60, 120, 300, None):  # GitHub limits how many files are added per hour
                 try:
                     a = gh("-X", "POST", "-H", "Content-Type: " + TYPES[Path(r["path"]).suffix],
                            f"https://uploads.github.com/repos/{REPO}/releases/{rel['id']}/assets?name={r['asset']}",
@@ -197,6 +201,12 @@ def audio_files():
             if Path(p).suffix.lower() in AUDIO and (ROOT / p).exists()]
 
 
+def todo():
+    listed = any(not s.get("url") for s in read(LIBRARY)["sounds"]) or any(s.get("file") for s in read(CATALOG)["sounds"])
+    moved = {r["path"] for r in read(BACKUP)["files"]} if BACKUP.exists() else set()
+    print("work=" + ("true" if listed or moved & set(audio_files()) else "false"))
+
+
 def clean():
     verify()
     lib, cat = read(LIBRARY), read(CATALOG)
@@ -209,4 +219,4 @@ def clean():
 
 
 if __name__ == "__main__":
-    {"plan": plan, "upload": upload, "verify": verify, "link": link, "clean": clean}[sys.argv[1]]()
+    {"todo": todo, "plan": plan, "upload": upload, "verify": verify, "link": link, "clean": clean}[sys.argv[1]]()

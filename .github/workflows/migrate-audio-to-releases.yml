@@ -16,7 +16,7 @@ jobs:
   migrate:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 60  # a full first run takes well under this; a stopped run can be started again
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
@@ -30,14 +30,23 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - name: Is there anything to move?
+        id: todo
+        run: python scripts/migrate_to_releases.py todo >> "$GITHUB_OUTPUT"
       - name: Back up all current links and paths
+        if: steps.todo.outputs.work == 'true'
+        timeout-minutes: 5
         run: |
           python scripts/migrate_to_releases.py plan
           git add catalog/backup
           git diff --cached --quiet || { git commit -m "Back up all sound links before the move to releases"; git pull --rebase origin main; git push origin HEAD:main; }
       - name: Upload to the releases
+        if: steps.todo.outputs.work == 'true'
+        timeout-minutes: 40
         run: python -u scripts/migrate_to_releases.py upload
       - name: Check every file and put the new links in the lists
+        if: steps.todo.outputs.work == 'true'
+        timeout-minutes: 10
         run: |
           python scripts/migrate_to_releases.py link
           python scripts/validate_catalog.py
@@ -47,9 +56,17 @@ jobs:
           git pull --rebase origin main
           git push origin HEAD:main
           curl -fsS "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/catalog/index.json" || true
-      - name: Wait until the apps can see the new lists
-        run: sleep 600
+      - name: Wait until the apps can see the new lists (up to 10 minutes)
+        if: steps.todo.outputs.work == 'true'
+        timeout-minutes: 12
+        run: |
+          # GitHub keeps serving the old lists for some minutes, and they still point to the old files.
+          age=$(( $(date +%s) - $(git log -1 --format=%ct -- sfx-library/sounds.json catalog/index.json) ))
+          left=$(( 600 - age ))
+          if [ "$left" -gt 0 ]; then echo "Waiting $left seconds"; sleep "$left"; else echo "No wait needed"; fi
       - name: Check again and delete the old files from the repository
+        if: steps.todo.outputs.work == 'true'
+        timeout-minutes: 10
         run: |
           git pull --rebase origin main
           python scripts/migrate_to_releases.py clean
