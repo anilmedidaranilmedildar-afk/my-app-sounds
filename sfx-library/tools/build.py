@@ -1,12 +1,16 @@
 #!/usr/bin/env python3
-"""Renders sfx-library/ with earshot: every sound of sounds.txt as a small mono .ogg, then sounds.json.
+"""Adds new sounds to sfx-library/ with earshot: sounds of sounds.txt that were never built before, as small mono .ogg.
 
-    python sfx-library/tools/build.py --base-url https://raw.githubusercontent.com/<owner>/<repo>/<branch>/sfx-library/
+ADD-ONLY. Uploads and deletions made with Dharmaraj Asset Manager are kept:
+- no audio file is deleted or replaced, and no entry of sounds.json is changed or removed;
+- a sound built before (listed in build_report.json) is never built again, so a deleted sound stays deleted.
+
+    python sfx-library/tools/build.py
 
 A sound that earshot cannot make, or that fails the checks (silent, clipped, too short, unreadable, a copy of
 another one), is left out and listed in build_report.json. Nothing is ever replaced by a placeholder.
 """
-import argparse, datetime, hashlib, json, os, re, shutil, subprocess, sys, tempfile
+import argparse, datetime, hashlib, json, os, re, subprocess, sys, tempfile
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
@@ -77,52 +81,82 @@ def render(job):
         return {**item, "error": f"{type(e).__name__}: {e}"[:400]}
 
 
+def load(name):
+    """The live file. A missing or broken one stops the build: starting from nothing would lose sounds."""
+    try:
+        return json.loads((ROOT / name).read_text("utf-8"))
+    except (OSError, ValueError) as e:
+        sys.exit(f"{name} can't be read ({e}): nothing written")
+
+
+def to_build(items, catalog, report):
+    """The sounds of the list that are neither in the library nor were ever built before."""
+    ids = {s["id"] for s in catalog["sounds"]}
+    names = {(s["category"], s["name"].strip().lower()) for s in catalog["sounds"]}
+    before = set(report["sources"]) | {x["id"] for x in report["left_out"]}
+    return [i for i in items if i["id"] not in ids and i["id"] not in before
+            and (i["category"], i["name"].strip().lower()) not in names and not (ROOT / i["file"]).exists()]
+
+
+def add(catalog, report, done, kn):
+    """Appends the good sounds to both files' data; everything already there stays as it is. Returns the added ones."""
+    seen = {s["sha256"]: s["id"] for s in catalog["sounds"] if s.get("sha256")}
+    added = []
+    for d in done:
+        if "error" not in d and d["sha256"] in seen:
+            d["error"] = f"same audio as {seen[d['sha256']]}"
+        if "error" in d:
+            report["left_out"].append({k: d[k] for k in ("id", "source", "error")})
+            print("LEFT OUT", d["id"], d["source"], d["error"])
+            continue
+        seen[d["sha256"]] = d["id"]
+        report["sources"][d["id"]] = d["source"]
+        tags = list(dict.fromkeys(d["tags"] + [w for t in d["tags"] for w in kn.get(t, [])]))
+        catalog["sounds"].append({"id": d["id"], "name": d["name"], "category": d["category"], "file": d["file"],
+                                  "duration_ms": d["duration_ms"], "size_kb": d["size_kb"], "loop": d["loop"],
+                                  "tags": tags, "sha256": d["sha256"]})
+        added.append(d)
+    known = {c["id"] for c in catalog["categories"]}
+    for c in dict.fromkeys(d["category"] for d in added):
+        if c not in known:
+            catalog["categories"].append({"id": c, "name": NAMES[c]})
+    for c in catalog["categories"]:
+        c["count"] = sum(s["category"] == c["id"] for s in catalog["sounds"])
+    return added
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--base-url", required=True)
     ap.add_argument("--earshot-commit", default="")
     ap.add_argument("--jobs", type=int, default=os.cpu_count())
     a = ap.parse_args()
-    items = read_list()
+    catalog, report = load("sounds.json"), load("build_report.json")
     kn = json.loads((HERE / "keywords_kn.json").read_text("utf-8"))
+    items = to_build(read_list(), catalog, report)
+    if not items:
+        print("No new sounds in sounds.txt: nothing to do.")
+        return
+    if "/releases/download/" in catalog["base_url"]:
+        sys.exit("The library is in GitHub Releases now and this build writes into the repository: nothing written. "
+                 "Add new sounds with Dharmaraj Asset Manager.")
     with tempfile.TemporaryDirectory() as tmp:
         with ProcessPoolExecutor(a.jobs) as pool:
             done = list(pool.map(render, [(i, tmp) for i in items]))
-        good, failed, seen = [], [], {}
-        for d in done:
-            if "error" not in d and d["sha256"] in seen:
-                d["error"] = f"same audio as {seen[d['sha256']]}"
-            if "error" in d:
-                failed.append({k: d[k] for k in ("id", "source", "error")})
-                print("LEFT OUT", d["id"], d["source"], d["error"])
-            else:
-                seen[d["sha256"]] = d["id"]
-                good.append(d)
-        if len(good) < 0.8 * len(items):
-            sys.exit(f"only {len(good)} of {len(items)} sounds were made: nothing written")
-        for c in NAMES:
-            shutil.rmtree(ROOT / c, ignore_errors=True)
-        for d in good:
-            (ROOT / d["file"]).parent.mkdir(exist_ok=True)
-            shutil.copyfile(Path(tmp) / d["file"], ROOT / d["file"])
-    sounds = []
-    for d in good:
-        tags = list(dict.fromkeys(d["tags"] + [w for t in d["tags"] for w in kn.get(t, [])]))
-        sounds.append({"id": d["id"], "name": d["name"], "category": d["category"], "file": d["file"],
-                       "duration_ms": d["duration_ms"], "size_kb": d["size_kb"], "loop": d["loop"], "tags": tags,
-                       "sha256": d["sha256"]})
-    now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    catalog = {"version": 1, "updated_at": now, "base_url": a.base_url,
-               "categories": [{"id": c, "name": n, "count": sum(s["category"] == c for s in sounds)}
-                              for c, n in NAMES.items()],
-               "sounds": sounds}
+        added = add(catalog, report, done, kn)
+        for d in added:
+            dst = ROOT / d["file"]
+            dst.parent.mkdir(exist_ok=True)
+            with open(dst, "xb") as f:  # "x": fails instead of replacing a file
+                f.write((Path(tmp) / d["file"]).read_bytes())
+    report.update(earshot_commit=a.earshot_commit, asked=len(report["sources"]) + len(report["left_out"]),
+                  made=len(report["sources"]))
+    report["total_kb"] = round(report["total_kb"] + sum(d["size_kb"] for d in added), 1)
     dump = lambda name, x: (ROOT / name).write_text(json.dumps(x, ensure_ascii=False, indent=1) + "\n", "utf-8")
-    dump("sounds.json", catalog)
-    dump("build_report.json", {"earshot_commit": a.earshot_commit, "asked": len(items), "made": len(good),
-                               "total_kb": round(sum(s["size_kb"] for s in sounds), 1), "left_out": failed,
-                               "sources": {d["id"]: d["source"] for d in good}})
-    print(json.dumps(catalog["categories"]), f"{len(good)}/{len(items)} sounds,",
-          f"{sum(s['size_kb'] for s in sounds) / 1024:.2f} MB")
+    if added:
+        catalog["updated_at"] = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        dump("sounds.json", catalog)
+    dump("build_report.json", report)
+    print(f"{len(added)} of {len(items)} new sounds added, {len(catalog['sounds'])} in the library.")
 
 
 if __name__ == "__main__":

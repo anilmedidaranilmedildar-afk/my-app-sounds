@@ -1,12 +1,10 @@
 name: Build SFX library
 
-# Renders sfx-library/ once with earshot (MIT) and commits the .ogg files and sounds.json to the same branch.
-# It runs again only when the sound list, the script or this file changes, or when it is started by hand.
+# Adds sounds that are new in sfx-library/tools/sounds.txt, rendered with earshot (MIT). Runs only when started by hand.
+# ADD-ONLY: it never changes or removes a file or a sounds.json entry that is already there, and never rebuilds a
+# sound that was built before, so uploads and deletions made with Dharmaraj Asset Manager are kept.
+# If the library changes while it runs, the push is refused and nothing is lost: just run it again. Never use --force.
 on:
-  push:
-    paths:
-      - "sfx-library/tools/**"
-      - ".github/workflows/build-sfx-library.yml"
   workflow_dispatch:
 
 permissions:
@@ -33,15 +31,15 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg
           pip install -q "earshot @ git+https://github.com/Leonxlnx/earshot@${EARSHOT_COMMIT}"
-      - name: Render and check the sounds
+      - name: Render and check the new sounds
         run: |
-          python sfx-library/tools/build.py --earshot-commit "$EARSHOT_COMMIT" \
-            --base-url "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/${GITHUB_REF_NAME}/sfx-library/"
-      - name: Commit the library
+          python sfx-library/tools/build.py --earshot-commit "$EARSHOT_COMMIT"
+      - name: Commit the new sounds
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add sfx-library
           git diff --cached --quiet && exit 0
-          git commit -m "Build the SFX library with earshot"
+          python sfx-library/tools/check_add_only.py
+          git commit -m "Add new sounds to the SFX library with earshot"
           git push origin "HEAD:${GITHUB_REF_NAME}"

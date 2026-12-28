@@ -11,6 +11,24 @@ Both apps read `catalog/index.json` at runtime. New sounds and new categories sh
 
 ---
 
+## Where the audio is: GitHub Releases
+
+Audio is kept in **GitHub Releases**, not in the repository. The lists stay in the repository.
+
+| Release tag | Sounds | Listed in |
+|---|---|---|
+| `sfx-<category>` (`sfx-comedy`, `sfx-ui-tech`, ...) | SFX library | `sfx-library/sounds.json` |
+| `sfx-legacy` | older sound effects | `catalog/index.json` (`url` + `asset`) |
+| `bgm-<category>` | music over 60 seconds | `catalog/index.json` (`url` + `asset`) |
+| `audio-assets` | the first music upload | `catalog/index.json` |
+
+- A release holds at most 1,000 files. From 950 files on, new ones go to `<tag>-2`, `<tag>-3` and so on. The number is **only** in the tag: `category` always stays the plain name.
+- In `sounds.json` the link is `base_url` + `file`; `url` holds the same full link.
+- `version` goes up by one with every change of a list.
+- `catalog/backup/before_releases.json` lists every sound's old path, old link and sha256. It is written by the workflow **Move audio to GitHub Releases** (started by hand), which deletes the old files only after every release file was checked.
+
+The notes below about `sounds/` folders and `part_N` describe the older layout, before the move.
+
 ## Repository layout
 
 ```
@@ -89,7 +107,7 @@ Recommended app behaviour (tuned for 3–4 GB RAM phones):
 
 | Field | Rule |
 |---|---|
-| `version` | Schema version (integer). Bump only for breaking changes. |
+| `version` | Integer, goes up by one with every change. |
 | `updatedAt` | ISO-8601 UTC time of the last catalog change, e.g. `2026-12-21T05:36:37Z`. |
 | `id` | Unique, lowercase `snake_case`. Normally the file name without its extension. |
 | `type` | `sfx` or `music`. |
