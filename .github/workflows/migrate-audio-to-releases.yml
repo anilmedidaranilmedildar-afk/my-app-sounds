@@ -1,0 +1,56 @@
+name: Move audio to GitHub Releases
+
+# Runs only when started by hand. Order: backup, upload, check every file (HTTP 200 + sha256), new links in the
+# lists, a pause so the apps get the new lists, and only then are the old files deleted from the repository.
+# If anything does not match it stops before that step. It is safe to run again. Never use --force.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sfx-library-${{ github.ref }}
+
+jobs:
+  migrate:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Set the commit author
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - name: Back up all current links and paths
+        run: |
+          python scripts/migrate_to_releases.py plan
+          git add catalog/backup
+          git diff --cached --quiet || { git commit -m "Back up all sound links before the move to releases"; git push origin HEAD:main; }
+      - name: Upload to the releases
+        run: python -u scripts/migrate_to_releases.py upload
+      - name: Check every file and put the new links in the lists
+        run: |
+          python scripts/migrate_to_releases.py link
+          python scripts/validate_catalog.py
+          git add sfx-library/sounds.json catalog/index.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Link all sounds to GitHub Releases"
+          git push origin HEAD:main
+          curl -fsS "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/catalog/index.json" || true
+      - name: Wait until the apps can see the new lists
+        run: sleep 600
+      - name: Check again and delete the old files from the repository
+        run: |
+          git pull --rebase origin main
+          python scripts/migrate_to_releases.py clean
+          git add -A sounds sfx-library
+          git diff --cached --quiet && exit 0
+          git commit -m "Remove audio that is now in GitHub Releases"
+          git push origin HEAD:main

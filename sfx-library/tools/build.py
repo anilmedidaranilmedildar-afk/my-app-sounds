@@ -136,6 +136,9 @@ def main():
     if not items:
         print("No new sounds in sounds.txt: nothing to do.")
         return
+    if "/releases/download/" in catalog["base_url"]:
+        sys.exit("The library is in GitHub Releases now and this build writes into the repository: nothing written. "
+                 "Add new sounds with Dharmaraj Asset Manager.")
     with tempfile.TemporaryDirectory() as tmp:
         with ProcessPoolExecutor(a.jobs) as pool:
             done = list(pool.map(render, [(i, tmp) for i in items]))

@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""Validate catalog/index.json, catalog/settings.json and the sounds/ tree.
+"""Validate catalog/index.json, sfx-library/sounds.json, catalog/settings.json and the sounds/ tree.
+
+Sounds live in GitHub Releases ("url" + "asset"). Entries with "file" are still in the repository.
 
 Standard library only. Run from the repository root:
 
@@ -22,6 +24,10 @@ SETTINGS_PATH = os.path.join(ROOT, "catalog", "settings.json")
 SNAKE = re.compile(r"^[a-z0-9]+(?:_[a-z0-9]+)*$")
 PART = re.compile(r"^part_([1-9][0-9]*)$")
 SHA256 = re.compile(r"^[0-9a-f]{64}$")
+LIBRARY_PATH = os.path.join(ROOT, "sfx-library", "sounds.json")
+DOWNLOAD = "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/"
+RELEASE_FILE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*/[A-Za-z0-9._-]+\.(?:ogg|m4a|mp3|wav)$")
+OVERFLOW = re.compile(r"-[0-9]+$")
 ISO_UTC = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?Z$")
 
 SETTINGS_REQUIRED = {
@@ -157,7 +163,14 @@ def validate_index(index, settings):
             continue
         if "id" in item:
             where = f"sounds[{i}] (id={item['id']!r})"
-        if not check_fields(item, SOUND_REQUIRED, where):
+        released = "url" in item
+        required = {k: t for k, t in SOUND_REQUIRED.items() if not (released and k in ("file", "license"))}
+        if not check_fields(item, required, where):
+            continue
+        if released:
+            validate_released(item, where)
+            ids[item["id"]] += 1
+            hashes[item["sha256"]].append(item["id"])
             continue
 
         ids[item["id"]] += 1
@@ -239,6 +252,46 @@ def validate_index(index, settings):
     return listed_files
 
 
+def validate_released(item, where):
+    url = item["url"]
+    if not isinstance(url, str) or not url.startswith(DOWNLOAD) or not RELEASE_FILE.match(url[len(DOWNLOAD):]):
+        err(f"{where}: 'url' {url!r} is not a release file of this repository")
+    elif url.rsplit("/", 1)[1] != item.get("asset"):
+        err(f"{where}: 'asset' is not the file name in 'url'")
+    if item["type"] not in ("sfx", "music", "bgm"):
+        err(f"{where}: unknown 'type' {item['type']!r}")
+    if OVERFLOW.search(item["category"]):
+        err(f"{where}: 'category' {item['category']!r} has a release number; use the plain name")
+    if not SHA256.match(item["sha256"]):
+        err(f"{where}: 'sha256' must be 64 lowercase hex characters")
+    if item["durationMs"] <= 0 or item["sizeBytes"] <= 0:
+        err(f"{where}: 'durationMs' and 'sizeBytes' must be > 0")
+
+
+def validate_library():
+    lib = load_json(LIBRARY_PATH)
+    if not isinstance(lib, dict) or not isinstance(lib.get("sounds"), list):
+        err("sfx-library/sounds.json: 'sounds' must be a list")
+        return
+    released = lib.get("base_url") == DOWNLOAD
+    names = {c.get("id") for c in lib.get("categories", [])}
+    ids = Counter(s.get("id") for s in lib["sounds"])
+    for s in lib["sounds"]:
+        where = f"sounds.json (id={s.get('id')!r})"
+        if ids[s.get("id")] > 1:
+            err(f"{where}: duplicate id")
+        if s.get("category") not in names or OVERFLOW.search(str(s.get("category"))):
+            err(f"{where}: category {s.get('category')!r} is not one of the categories")
+        if not SHA256.match(str(s.get("sha256"))):
+            err(f"{where}: 'sha256' must be 64 lowercase hex characters")
+        file = str(s.get("file"))
+        if released:
+            if s.get("url") != DOWNLOAD + file or not RELEASE_FILE.match(file):
+                err(f"{where}: base_url + 'file' must be the release link in 'url'")
+        elif not os.path.isfile(os.path.join(ROOT, "sfx-library", file)):
+            err(f"{where}: listed file does not exist: {file}")
+
+
 def validate_tree(listed_files, settings):
     sounds_root = os.path.join(ROOT, "sounds")
     if not os.path.isdir(sounds_root):
@@ -310,6 +363,7 @@ def main():
     if settings is not None and index is not None:
         listed = validate_index(index, settings)
         validate_tree(listed, settings)
+    validate_library()
     scan_for_secrets()
 
     for w in warnings:
