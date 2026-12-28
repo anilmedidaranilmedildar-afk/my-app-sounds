@@ -143,19 +143,19 @@ def upload():
 def check(r):
     """Reads the public link without signing in, exactly as the apps do."""
     err = ""
-    for i in range(3):
+    for i in range(6):
         try:
             with urllib.request.urlopen(r["new_url"], timeout=60) as f:
                 if f.status == 200 and sha(f.read()) == r["sha256"]: return None
                 err = f"HTTP {f.status} or wrong sha256"
         except Exception as e: err = str(e)
-        time.sleep(3 * (i + 1))
+        time.sleep(5 * (i + 1))
     return f"{r['new_url']}: {err}"
 
 
 def verify():
     rows = read(BACKUP)["files"]
-    with ThreadPoolExecutor(12) as pool: bad = [x for x in pool.map(check, rows) if x]
+    with ThreadPoolExecutor(8) as pool: bad = [x for x in pool.map(check, rows) if x]
     print(f"{len(rows) - len(bad)} of {len(rows)} release files answer 200 and match their sha256")
     if bad: sys.exit("\n".join(bad))
 
