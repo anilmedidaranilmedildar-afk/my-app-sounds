@@ -1,0 +1,7476 @@
+{
+ "version": 1,
+ "updated_at": "2026-12-28T03:11:57Z",
+ "base_url": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/claude/gracious-cannon-0rn1h9/sfx-library/",
+ "categories": [
+  {
+   "id": "content_creator",
+   "name": "Content Creator",
+   "count": 104
+  },
+  {
+   "id": "comedy",
+   "name": "Comedy",
+   "count": 87
+  },
+  {
+   "id": "horror",
+   "name": "Horror",
+   "count": 65
+  },
+  {
+   "id": "cinematic",
+   "name": "Cinematic",
+   "count": 96
+  },
+  {
+   "id": "ui_tech",
+   "name": "UI & Tech",
+   "count": 99
+  }
+ ],
+ "sounds": [
+  {
+   "id": "content_creator_soft_pop",
+   "name": "Soft Pop",
+   "category": "content_creator",
+   "file": "content_creator/soft_pop.ogg",
+   "duration_ms": 264,
+   "size_kb": 5.6,
+   "loop": false,
+   "tags": [
+    "pop"
+   ],
+   "sha256": "204d3fe33c4aa31034e78706d3e71c33db7991f1916f339a6355cd09dbcf82f2"
+  },
+  {
+   "id": "content_creator_bubble_pop",
+   "name": "Bubble Pop",
+   "category": "content_creator",
+   "file": "content_creator/bubble_pop.ogg",
+   "duration_ms": 308,
+   "size_kb": 5.8,
+   "loop": false,
+   "tags": [
+    "pop",
+    "bubble",
+    "ಗುಳ್ಳೆ"
+   ],
+   "sha256": "12a096beb6e40d61e0f167fbe07b7828543aeb19e6dbbb975304e77e824f1e6f"
+  },
+  {
+   "id": "content_creator_pluck_pop",
+   "name": "Pluck Pop",
+   "category": "content_creator",
+   "file": "content_creator/pluck_pop.ogg",
+   "duration_ms": 287,
+   "size_kb": 5.7,
+   "loop": false,
+   "tags": [
+    "pop"
+   ],
+   "sha256": "90e523449ebb967248708272c45afaacf5ce071c975b77677688114b0579abe0"
+  },
+  {
+   "id": "content_creator_boop_pop",
+   "name": "Boop Pop",
+   "category": "content_creator",
+   "file": "content_creator/boop_pop.ogg",
+   "duration_ms": 189,
+   "size_kb": 5.0,
+   "loop": false,
+   "tags": [
+    "pop"
+   ],
+   "sha256": "32589efee8c45b1b99723281e40fa80fafc134f8c2b602c5e3b6193453f962a6"
+  },
+  {
+   "id": "content_creator_falling_pop",
+   "name": "Falling Pop",
+   "category": "content_creator",
+   "file": "content_creator/falling_pop.ogg",
+   "duration_ms": 201,
+   "size_kb": 4.7,
+   "loop": false,
+   "tags": [
+    "pop"
+   ],
+   "sha256": "1e0bdd35228a5c5eec9f17b478060422e359faf3425d8e74c1fce29c1214665f"
+  },
+  {
+   "id": "content_creator_wide_pop",
+   "name": "Wide Pop",
+   "category": "content_creator",
+   "file": "content_creator/wide_pop.ogg",
+   "duration_ms": 181,
+   "size_kb": 4.9,
+   "loop": false,
+   "tags": [
+    "pop"
+   ],
+   "sha256": "3e0de2b9a78af34bec85692f82fe66901c0e095e8b0dc41a74fe23bf889231a3"
+  },
+  {
+   "id": "content_creator_step_pop",
+   "name": "Step Pop",
+   "category": "content_creator",
+   "file": "content_creator/step_pop.ogg",
+   "duration_ms": 181,
+   "size_kb": 4.6,
+   "loop": false,
+   "tags": [
+    "pop"
+   ],
+   "sha256": "596899b85fcd3254e954db56f068009f7aff8b041253ab47d3313fa5a12cce65"
+  },
+  {
+   "id": "content_creator_bloop_pop",
+   "name": "Bloop Pop",
+   "category": "content_creator",
+   "file": "content_creator/bloop_pop.ogg",
+   "duration_ms": 123,
+   "size_kb": 4.3,
+   "loop": false,
+   "tags": [
+    "pop"
+   ],
+   "sha256": "e4da46e8a701bc028ddad51de307338a0d443544c4fc34904aee112e1d400cbd"
+  },
+  {
+   "id": "content_creator_chirp_pop",
+   "name": "Chirp Pop",
+   "category": "content_creator",
+   "file": "content_creator/chirp_pop.ogg",
+   "duration_ms": 167,
+   "size_kb": 4.9,
+   "loop": false,
+   "tags": [
+    "pop"
+   ],
+   "sha256": "a4aa871616927cec06e9c6505d3494f40cbcbc0f5f9db847aa0542196c2e94d9"
+  },
+  {
+   "id": "content_creator_double_pop",
+   "name": "Double Pop",
+   "category": "content_creator",
+   "file": "content_creator/double_pop.ogg",
+   "duration_ms": 156,
+   "size_kb": 4.4,
+   "loop": false,
+   "tags": [
+    "pop"
+   ],
+   "sha256": "c1c01ea1b557c13b35bd01fe2cdddd401c1bb448dceeae4f67d2852360d4d708"
+  },
+  {
+   "id": "content_creator_round_pop_in",
+   "name": "Round Pop In",
+   "category": "content_creator",
+   "file": "content_creator/round_pop_in.ogg",
+   "duration_ms": 172,
+   "size_kb": 4.8,
+   "loop": false,
+   "tags": [
+    "pop",
+    "appear",
+    "ಕಾಣಿಸು"
+   ],
+   "sha256": "8654a6fa0179fda967164bfe4c2d7eea24ae71fb6876a21da96d98389c5d78c6"
+  },
+  {
+   "id": "content_creator_airy_pop_in",
+   "name": "Airy Pop In",
+   "category": "content_creator",
+   "file": "content_creator/airy_pop_in.ogg",
+   "duration_ms": 170,
+   "size_kb": 4.8,
+   "loop": false,
+   "tags": [
+    "pop",
+    "appear",
+    "ಕಾಣಿಸು"
+   ],
+   "sha256": "2e9368a5e374dc35b8f5991d9ec1201494775f9342bc91842111665cfdb67863"
+  },
+  {
+   "id": "content_creator_deep_pop_in",
+   "name": "Deep Pop In",
+   "category": "content_creator",
+   "file": "content_creator/deep_pop_in.ogg",
+   "duration_ms": 176,
+   "size_kb": 4.5,
+   "loop": false,
+   "tags": [
+    "pop",
+    "appear",
+    "ಕಾಣಿಸು"
+   ],
+   "sha256": "741c58bc4a448fd9a11ce5f693763887f95a5de0f6bfbd5573e281e01a2fe2e1"
+  },
+  {
+   "id": "content_creator_like_pop",
+   "name": "Like Pop",
+   "category": "content_creator",
+   "file": "content_creator/like_pop.ogg",
+   "duration_ms": 328,
+   "size_kb": 6.2,
+   "loop": false,
+   "tags": [
+    "like",
+    "pop",
+    "ಲೈಕ್",
+    "ಇಷ್ಟ"
+   ],
+   "sha256": "aaa116999746a46b8934a8a93d88914ffc8aed088ecb54a03fc73a9ef391be0d"
+  },
+  {
+   "id": "content_creator_mouse_click",
+   "name": "Mouse Click",
+   "category": "content_creator",
+   "file": "content_creator/mouse_click.ogg",
+   "duration_ms": 360,
+   "size_kb": 6.7,
+   "loop": false,
+   "tags": [
+    "click",
+    "mouse",
+    "computer",
+    "ಕ್ಲಿಕ್",
+    "ಕಂಪ್ಯೂಟರ್"
+   ],
+   "sha256": "6f5a209deaa41c52021c00001b00d3043c8d370061964e69b98b2c11387e54db"
+  },
+  {
+   "id": "content_creator_cursor_click",
+   "name": "Cursor Click",
+   "category": "content_creator",
+   "file": "content_creator/cursor_click.ogg",
+   "duration_ms": 129,
+   "size_kb": 4.6,
+   "loop": false,
+   "tags": [
+    "click",
+    "mouse",
+    "ಕ್ಲಿಕ್"
+   ],
+   "sha256": "dbccf3841e416779d05e4f34e4c29f1bbb580b7ab2feb69f1cde362552e74fdc"
+  },
+  {
+   "id": "content_creator_double_click",
+   "name": "Double Click",
+   "category": "content_creator",
+   "file": "content_creator/double_click.ogg",
+   "duration_ms": 103,
+   "size_kb": 4.3,
+   "loop": false,
+   "tags": [
+    "click",
+    "mouse",
+    "ಕ್ಲಿಕ್"
+   ],
+   "sha256": "a913768e9eb9eb8a005fca51e6d5b590020e5fc6f15c5364096176aa29068efb"
+  },
+  {
+   "id": "content_creator_thock_click",
+   "name": "Thock Click",
+   "category": "content_creator",
+   "file": "content_creator/thock_click.ogg",
+   "duration_ms": 103,
+   "size_kb": 4.2,
+   "loop": false,
+   "tags": [
+    "click",
+    "ಕ್ಲಿಕ್"
+   ],
+   "sha256": "3e0fa9da8b03b17ff1e7f3b2e476f52d8ed891423c8295f00a194ea493924515"
+  },
+  {
+   "id": "content_creator_pen_click",
+   "name": "Pen Click",
+   "category": "content_creator",
+   "file": "content_creator/pen_click.ogg",
+   "duration_ms": 199,
+   "size_kb": 5.2,
+   "loop": false,
+   "tags": [
+    "click",
+    "pen",
+    "ಕ್ಲಿಕ್",
+    "ಪೆನ್ನು"
+   ],
+   "sha256": "d44c57618c86e427c8d1877cc7bacf62722910d4def6fd659b78e870b3609ae9"
+  },
+  {
+   "id": "content_creator_finger_snap",
+   "name": "Finger Snap",
+   "category": "content_creator",
+   "file": "content_creator/finger_snap.ogg",
+   "duration_ms": 164,
+   "size_kb": 4.9,
+   "loop": false,
+   "tags": [
+    "snap"
+   ],
+   "sha256": "fe7b38471d558d435c2e74ae8c9e5974e2577cb7f77b8829ec42dd0e3e8906db"
+  },
+  {
+   "id": "content_creator_single_clap",
+   "name": "Single Clap",
+   "category": "content_creator",
+   "file": "content_creator/single_clap.ogg",
+   "duration_ms": 286,
+   "size_kb": 5.9,
+   "loop": false,
+   "tags": [
+    "clap",
+    "ಚಪ್ಪಾಳೆ"
+   ],
+   "sha256": "df03d234e582e4fa741eb25419687a497819bd24c5ed7d54be9e9f11630bf2b6"
+  },
+  {
+   "id": "content_creator_small_audience_applause",
+   "name": "Small Audience Applause",
+   "category": "content_creator",
+   "file": "content_creator/small_audience_applause.ogg",
+   "duration_ms": 2661,
+   "size_kb": 25.6,
+   "loop": false,
+   "tags": [
+    "applause",
+    "clap",
+    "congratulations",
+    "ಚಪ್ಪಾಳೆ",
+    "ಅಭಿನಂದನೆ"
+   ],
+   "sha256": "34b3d86821c19bb336b1222a84507ea72902980ec9dc8f4dd8fde3bfcbcb3594"
+  },
+  {
+   "id": "content_creator_crowd_cheer",
+   "name": "Crowd Cheer",
+   "category": "content_creator",
+   "file": "content_creator/crowd_cheer.ogg",
+   "duration_ms": 4531,
+   "size_kb": 42.0,
+   "loop": false,
+   "tags": [
+    "cheer",
+    "crowd",
+    "win",
+    "ಜನ",
+    "ಗೆಲುವು"
+   ],
+   "sha256": "3616cf3acc3871528d4c09967c39e7395a2bd822fc06922efdaa18e09faa41d3"
+  },
+  {
+   "id": "content_creator_film_clapperboard",
+   "name": "Film Clapperboard",
+   "category": "content_creator",
+   "file": "content_creator/film_clapperboard.ogg",
+   "duration_ms": 356,
+   "size_kb": 6.4,
+   "loop": false,
+   "tags": [
+    "film",
+    "start",
+    "action",
+    "ಸಿನಿಮಾ",
+    "ಚಿತ್ರ",
+    "ಆರಂಭ",
+    "ಶುರು",
+    "ಆಕ್ಷನ್"
+   ],
+   "sha256": "9d803d197ffccbfa04df9195b4461d55828c16c950fa528a27773ce92f1aeb23"
+  },
+  {
+   "id": "content_creator_film_camera_shutter",
+   "name": "Film Camera Shutter",
+   "category": "content_creator",
+   "file": "content_creator/film_camera_shutter.ogg",
+   "duration_ms": 752,
+   "size_kb": 10.0,
+   "loop": false,
+   "tags": [
+    "camera",
+    "photo",
+    "ಕ್ಯಾಮೆರಾ",
+    "ಫೋಟೋ"
+   ],
+   "sha256": "0ed19882d018d2b8ce4e3c8df19e44ef182b8b16f469da7c05119dcd87499a51"
+  },
+  {
+   "id": "content_creator_dslr_shutter",
+   "name": "DSLR Shutter",
+   "category": "content_creator",
+   "file": "content_creator/dslr_shutter.ogg",
+   "duration_ms": 232,
+   "size_kb": 5.0,
+   "loop": false,
+   "tags": [
+    "camera",
+    "photo",
+    "ಕ್ಯಾಮೆರಾ",
+    "ಫೋಟೋ"
+   ],
+   "sha256": "466fb6262ccffded2142359c6a2fe29420e53ede31b07fe60452699f97e10de8"
+  },
+  {
+   "id": "content_creator_mirror_shutter",
+   "name": "Mirror Shutter",
+   "category": "content_creator",
+   "file": "content_creator/mirror_shutter.ogg",
+   "duration_ms": 349,
+   "size_kb": 5.7,
+   "loop": false,
+   "tags": [
+    "camera",
+    "photo",
+    "ಕ್ಯಾಮೆರಾ",
+    "ಫೋಟೋ"
+   ],
+   "sha256": "c7d71413b373467df450e9561adc6d910357e7c846edb1bebe4d918796d4bc15"
+  },
+  {
+   "id": "content_creator_classic_shutter",
+   "name": "Classic Shutter",
+   "category": "content_creator",
+   "file": "content_creator/classic_shutter.ogg",
+   "duration_ms": 295,
+   "size_kb": 5.3,
+   "loop": false,
+   "tags": [
+    "camera",
+    "photo",
+    "ಕ್ಯಾಮೆರಾ",
+    "ಫೋಟೋ"
+   ],
+   "sha256": "0b0b68da6634c654ecda7b9fc6457b1a4f6982fe63b1804a51b002766d05c09a"
+  },
+  {
+   "id": "content_creator_quick_shutter",
+   "name": "Quick Shutter",
+   "category": "content_creator",
+   "file": "content_creator/quick_shutter.ogg",
+   "duration_ms": 154,
+   "size_kb": 4.6,
+   "loop": false,
+   "tags": [
+    "camera",
+    "photo",
+    "ಕ್ಯಾಮೆರಾ",
+    "ಫೋಟೋ"
+   ],
+   "sha256": "0e4d4522636f648fee3f26be1db9bb6dd9f8e2946fd5ce48d396ab197ca3d375"
+  },
+  {
+   "id": "content_creator_big_camera_shutter",
+   "name": "Big Camera Shutter",
+   "category": "content_creator",
+   "file": "content_creator/big_camera_shutter.ogg",
+   "duration_ms": 590,
+   "size_kb": 8.9,
+   "loop": false,
+   "tags": [
+    "camera",
+    "photo",
+    "ಕ್ಯಾಮೆರಾ",
+    "ಫೋಟೋ"
+   ],
+   "sha256": "46a25ae57c6ed900f05815fda2c1bb2f0e4d591af68dab8afed3495be7eef1f7"
+  },
+  {
+   "id": "content_creator_fast_whoosh",
+   "name": "Fast Whoosh",
+   "category": "content_creator",
+   "file": "content_creator/fast_whoosh.ogg",
+   "duration_ms": 239,
+   "size_kb": 5.1,
+   "loop": false,
+   "tags": [
+    "whoosh",
+    "transition",
+    "fast",
+    "ವೇಗ"
+   ],
+   "sha256": "befcad8cbaab8ba3a1035e75cbbf8ccfbfe665c5fc409c8a835e0c5afac10db4"
+  },
+  {
+   "id": "content_creator_soft_whoosh",
+   "name": "Soft Whoosh",
+   "category": "content_creator",
+   "file": "content_creator/soft_whoosh.ogg",
+   "duration_ms": 375,
+   "size_kb": 6.4,
+   "loop": false,
+   "tags": [
+    "whoosh",
+    "transition"
+   ],
+   "sha256": "c5006dec4c789a924e920bad42dfdc215f0afad85a560e22107965296269cb01"
+  },
+  {
+   "id": "content_creator_airy_whoosh",
+   "name": "Airy Whoosh",
+   "category": "content_creator",
+   "file": "content_creator/airy_whoosh.ogg",
+   "duration_ms": 440,
+   "size_kb": 6.9,
+   "loop": false,
+   "tags": [
+    "whoosh",
+    "transition"
+   ],
+   "sha256": "1ddcd8b7eeb1a2166c26746db7aef0269430017809334ad6289d4e3339ddca97"
+  },
+  {
+   "id": "content_creator_heavy_whoosh",
+   "name": "Heavy Whoosh",
+   "category": "content_creator",
+   "file": "content_creator/heavy_whoosh.ogg",
+   "duration_ms": 825,
+   "size_kb": 10.1,
+   "loop": false,
+   "tags": [
+    "whoosh",
+    "transition"
+   ],
+   "sha256": "37e97728c792e0b2fddbb50b26296932ba13ab95159c6808e3b10b0267cd4f44"
+  },
+  {
+   "id": "content_creator_stick_whoosh",
+   "name": "Stick Whoosh",
+   "category": "content_creator",
+   "file": "content_creator/stick_whoosh.ogg",
+   "duration_ms": 316,
+   "size_kb": 6.0,
+   "loop": false,
+   "tags": [
+    "whoosh",
+    "fast",
+    "ವೇಗ"
+   ],
+   "sha256": "1ab850b752bc296d32fccb064f539d1f38a3fb3ea7d60bb216211a5c51be4523"
+  },
+  {
+   "id": "content_creator_gentle_sweep_whoosh",
+   "name": "Gentle Sweep Whoosh",
+   "category": "content_creator",
+   "file": "content_creator/gentle_sweep_whoosh.ogg",
+   "duration_ms": 417,
+   "size_kb": 6.1,
+   "loop": false,
+   "tags": [
+    "whoosh",
+    "transition"
+   ],
+   "sha256": "83e69d6cf654771495d0bbc78b2286403386dc74a4d60f76ff3ef8927af681ba"
+  },
+  {
+   "id": "content_creator_cloth_whoosh",
+   "name": "Cloth Whoosh",
+   "category": "content_creator",
+   "file": "content_creator/cloth_whoosh.ogg",
+   "duration_ms": 390,
+   "size_kb": 7.1,
+   "loop": false,
+   "tags": [
+    "whoosh",
+    "transition"
+   ],
+   "sha256": "61d99b49afce1441a70b3d72aae053496c63fce3259fae4301f10786e54a395a"
+  },
+  {
+   "id": "content_creator_pass_by_whoosh",
+   "name": "Pass-By Whoosh",
+   "category": "content_creator",
+   "file": "content_creator/pass_by_whoosh.ogg",
+   "duration_ms": 1515,
+   "size_kb": 15.7,
+   "loop": false,
+   "tags": [
+    "whoosh",
+    "transition"
+   ],
+   "sha256": "1f21cc40d2d8a698ed17ec2c84fd21c0852eb4481730815a321506d53f03bf78"
+  },
+  {
+   "id": "content_creator_crisp_whoosh",
+   "name": "Crisp Whoosh",
+   "category": "content_creator",
+   "file": "content_creator/crisp_whoosh.ogg",
+   "duration_ms": 1043,
+   "size_kb": 11.8,
+   "loop": false,
+   "tags": [
+    "whoosh",
+    "transition",
+    "fast",
+    "ವೇಗ"
+   ],
+   "sha256": "0726d1de68e89cf3a269ffa5db75d255f3e19b038a5d320eec21e5a0ff2019e6"
+  },
+  {
+   "id": "content_creator_tight_whoosh",
+   "name": "Tight Whoosh",
+   "category": "content_creator",
+   "file": "content_creator/tight_whoosh.ogg",
+   "duration_ms": 480,
+   "size_kb": 7.4,
+   "loop": false,
+   "tags": [
+    "whoosh",
+    "transition",
+    "fast",
+    "ವೇಗ"
+   ],
+   "sha256": "92898a41ab663a360f462ade495d7a6a2c6ffe5b993e7216a709ab6ced920db1"
+  },
+  {
+   "id": "content_creator_whip_whoosh",
+   "name": "Whip Whoosh",
+   "category": "content_creator",
+   "file": "content_creator/whip_whoosh.ogg",
+   "duration_ms": 935,
+   "size_kb": 11.0,
+   "loop": false,
+   "tags": [
+    "whoosh",
+    "transition",
+    "fast",
+    "ವೇಗ"
+   ],
+   "sha256": "3bc110e94ec7bae2ed930a715aca54cfd7b6e2f53732fc1e482aa7534921d1e3"
+  },
+  {
+   "id": "content_creator_whistle_whoosh",
+   "name": "Whistle Whoosh",
+   "category": "content_creator",
+   "file": "content_creator/whistle_whoosh.ogg",
+   "duration_ms": 1053,
+   "size_kb": 10.9,
+   "loop": false,
+   "tags": [
+    "whoosh",
+    "transition",
+    "fast",
+    "ವೇಗ"
+   ],
+   "sha256": "ba399e7142ab11c874d1490aee5d5883646247a088c6cb519ac98c8e2d45599e"
+  },
+  {
+   "id": "content_creator_reverse_whoosh",
+   "name": "Reverse Whoosh",
+   "category": "content_creator",
+   "file": "content_creator/reverse_whoosh.ogg",
+   "duration_ms": 758,
+   "size_kb": 8.4,
+   "loop": false,
+   "tags": [
+    "whoosh",
+    "transition",
+    "reverse"
+   ],
+   "sha256": "6b251d6fe3d43bfaac4ee35577185a96ecceebf06d419343c06f2a172ab5e29d"
+  },
+  {
+   "id": "content_creator_sleeve_whoosh",
+   "name": "Sleeve Whoosh",
+   "category": "content_creator",
+   "file": "content_creator/sleeve_whoosh.ogg",
+   "duration_ms": 1064,
+   "size_kb": 11.4,
+   "loop": false,
+   "tags": [
+    "whoosh",
+    "transition"
+   ],
+   "sha256": "c2fafd3d9a1e9d140b903e496786c3f6f566c8e154009808e895eb4d7379abf9"
+  },
+  {
+   "id": "content_creator_swoosh_in",
+   "name": "Swoosh In",
+   "category": "content_creator",
+   "file": "content_creator/swoosh_in.ogg",
+   "duration_ms": 416,
+   "size_kb": 6.7,
+   "loop": false,
+   "tags": [
+    "swoosh",
+    "transition",
+    "appear",
+    "ಕಾಣಿಸು"
+   ],
+   "sha256": "7ed5d8ff989135bc7591c0b13f7cd81d160c1e85d244f5b9fe1f613acf194809"
+  },
+  {
+   "id": "content_creator_swoosh_out",
+   "name": "Swoosh Out",
+   "category": "content_creator",
+   "file": "content_creator/swoosh_out.ogg",
+   "duration_ms": 606,
+   "size_kb": 8.3,
+   "loop": false,
+   "tags": [
+    "swoosh",
+    "transition",
+    "disappear"
+   ],
+   "sha256": "1a7ce4f4c9557c2712f2aabba1fcc9ff5e7a5d87075442a07b3881dc2e4ef78e"
+  },
+  {
+   "id": "content_creator_send_swoosh",
+   "name": "Send Swoosh",
+   "category": "content_creator",
+   "file": "content_creator/send_swoosh.ogg",
+   "duration_ms": 339,
+   "size_kb": 6.1,
+   "loop": false,
+   "tags": [
+    "swoosh",
+    "message",
+    "ಸಂದೇಶ",
+    "ಮೆಸೇಜ್"
+   ],
+   "sha256": "b70e4de596a7a66f553a2e12a73d28b568c9c35f7db51ec63ae8260f908b34ad"
+  },
+  {
+   "id": "content_creator_bright_swish",
+   "name": "Bright Swish",
+   "category": "content_creator",
+   "file": "content_creator/bright_swish.ogg",
+   "duration_ms": 329,
+   "size_kb": 5.8,
+   "loop": false,
+   "tags": [
+    "swoosh",
+    "fast",
+    "ವೇಗ"
+   ],
+   "sha256": "fba1805a228b32ac9bbbc4e6a1dfbe3d44f418fb89c0dbc50e870992815a8c8c"
+  },
+  {
+   "id": "content_creator_soft_swish",
+   "name": "Soft Swish",
+   "category": "content_creator",
+   "file": "content_creator/soft_swish.ogg",
+   "duration_ms": 811,
+   "size_kb": 10.2,
+   "loop": false,
+   "tags": [
+    "swoosh"
+   ],
+   "sha256": "71bfd0f9031d3d5cc6b7c088b9070fa8837b42e7d749e387f45f690aedb728e3"
+  },
+  {
+   "id": "content_creator_zing_swish",
+   "name": "Zing Swish",
+   "category": "content_creator",
+   "file": "content_creator/zing_swish.ogg",
+   "duration_ms": 552,
+   "size_kb": 7.3,
+   "loop": false,
+   "tags": [
+    "swoosh",
+    "fast",
+    "highlight",
+    "ವೇಗ",
+    "ಮುಖ್ಯ"
+   ],
+   "sha256": "a97bf8022a0ca63fb2856d8b44b11490b135919094b37836c24672d7d3a39098"
+  },
+  {
+   "id": "content_creator_hand_swipe",
+   "name": "Hand Swipe",
+   "category": "content_creator",
+   "file": "content_creator/hand_swipe.ogg",
+   "duration_ms": 478,
+   "size_kb": 7.3,
+   "loop": false,
+   "tags": [
+    "swipe",
+    "transition"
+   ],
+   "sha256": "09421a5f4b6bc3727c67be86de6708207077035f148fc9f8256ebe1aaadea12b"
+  },
+  {
+   "id": "content_creator_flick_swipe",
+   "name": "Flick Swipe",
+   "category": "content_creator",
+   "file": "content_creator/flick_swipe.ogg",
+   "duration_ms": 711,
+   "size_kb": 10.5,
+   "loop": false,
+   "tags": [
+    "swipe",
+    "transition"
+   ],
+   "sha256": "3e0489ae5bc64ac9ffc4ac04c3d870af292419f67a0e3425a274e0a738a6b0bf"
+  },
+  {
+   "id": "content_creator_glide_swipe",
+   "name": "Glide Swipe",
+   "category": "content_creator",
+   "file": "content_creator/glide_swipe.ogg",
+   "duration_ms": 674,
+   "size_kb": 8.9,
+   "loop": false,
+   "tags": [
+    "swipe",
+    "transition"
+   ],
+   "sha256": "28f238a5c8c7bb693fba85c8c6b336c27508461808b208e6ed1d3d94469acca2"
+  },
+  {
+   "id": "content_creator_paper_swipe",
+   "name": "Paper Swipe",
+   "category": "content_creator",
+   "file": "content_creator/paper_swipe.ogg",
+   "duration_ms": 618,
+   "size_kb": 8.7,
+   "loop": false,
+   "tags": [
+    "swipe",
+    "paper",
+    "transition",
+    "ಕಾಗದ"
+   ],
+   "sha256": "bd561158d041077f21ca87ed06b37480a39fc0bd995c0ace94a5a38b9b418147"
+  },
+  {
+   "id": "content_creator_velvet_swipe",
+   "name": "Velvet Swipe",
+   "category": "content_creator",
+   "file": "content_creator/velvet_swipe.ogg",
+   "duration_ms": 1132,
+   "size_kb": 14.1,
+   "loop": false,
+   "tags": [
+    "swipe",
+    "transition"
+   ],
+   "sha256": "d5d195e21d436d65e96ec4be8bea2fb035426f9af01c6e6460ad1cb235536a14"
+  },
+  {
+   "id": "content_creator_panel_slide",
+   "name": "Panel Slide",
+   "category": "content_creator",
+   "file": "content_creator/panel_slide.ogg",
+   "duration_ms": 555,
+   "size_kb": 8.5,
+   "loop": false,
+   "tags": [
+    "slide",
+    "transition"
+   ],
+   "sha256": "be8531f1b6b4f30fa51d1eb7d7e904c76e7668d83b60a547b0dbf848659c3024"
+  },
+  {
+   "id": "content_creator_paper_slide",
+   "name": "Paper Slide",
+   "category": "content_creator",
+   "file": "content_creator/paper_slide.ogg",
+   "duration_ms": 319,
+   "size_kb": 6.1,
+   "loop": false,
+   "tags": [
+    "slide",
+    "paper",
+    "ಕಾಗದ"
+   ],
+   "sha256": "14bb0474028cb7fa121a48c36606d79240cbe51d25b022b7146ca8049efe1457"
+  },
+  {
+   "id": "content_creator_page_turn",
+   "name": "Page Turn",
+   "category": "content_creator",
+   "file": "content_creator/page_turn.ogg",
+   "duration_ms": 500,
+   "size_kb": 7.9,
+   "loop": false,
+   "tags": [
+    "page",
+    "book",
+    "transition",
+    "ಪುಟ",
+    "ಪುಸ್ತಕ"
+   ],
+   "sha256": "4e628f4f0ba26ae2efed91801c217c326744a30a25526c575fbb102a80b3a59c"
+  },
+  {
+   "id": "content_creator_quick_page_flick",
+   "name": "Quick Page Flick",
+   "category": "content_creator",
+   "file": "content_creator/quick_page_flick.ogg",
+   "duration_ms": 537,
+   "size_kb": 8.1,
+   "loop": false,
+   "tags": [
+    "page",
+    "book",
+    "next",
+    "ಪುಟ",
+    "ಪುಸ್ತಕ",
+    "ಮುಂದೆ"
+   ],
+   "sha256": "2d2edda878a68bbbdbd7bca4cfbe5e89e733b19aa30249ca07f78a38f73d14d7"
+  },
+  {
+   "id": "content_creator_paper_tear",
+   "name": "Paper Tear",
+   "category": "content_creator",
+   "file": "content_creator/paper_tear.ogg",
+   "duration_ms": 693,
+   "size_kb": 12.1,
+   "loop": false,
+   "tags": [
+    "paper",
+    "transition",
+    "ಕಾಗದ"
+   ],
+   "sha256": "a383e3772cddd0153a0a03a628769a6d0851d26521f3d9dfe71beaa6a739a9f9"
+  },
+  {
+   "id": "content_creator_zip_up",
+   "name": "Zip Up",
+   "category": "content_creator",
+   "file": "content_creator/zip_up.ogg",
+   "duration_ms": 343,
+   "size_kb": 6.0,
+   "loop": false,
+   "tags": [
+    "zip",
+    "transition",
+    "up",
+    "ಮೇಲೆ"
+   ],
+   "sha256": "ac123253d5e4dc6d29e045112a51795820d975a47d2e66bc052b66f91e270fc4"
+  },
+  {
+   "id": "content_creator_zip_down",
+   "name": "Zip Down",
+   "category": "content_creator",
+   "file": "content_creator/zip_down.ogg",
+   "duration_ms": 287,
+   "size_kb": 5.4,
+   "loop": false,
+   "tags": [
+    "zip",
+    "transition",
+    "down",
+    "ಕೆಳಗೆ"
+   ],
+   "sha256": "e4e194990c4435feff4de1b96ffd728f400dc4ca0c1fe9dd6182023cbf7d3843"
+  },
+  {
+   "id": "content_creator_zip_arc",
+   "name": "Zip Arc",
+   "category": "content_creator",
+   "file": "content_creator/zip_arc.ogg",
+   "duration_ms": 457,
+   "size_kb": 6.6,
+   "loop": false,
+   "tags": [
+    "zip",
+    "transition"
+   ],
+   "sha256": "a2bfdfa765fe624c0f9e6a53130dcafa43f21dc4baf3aedf6f271d825aa5219a"
+  },
+  {
+   "id": "content_creator_shine_highlight",
+   "name": "Shine Highlight",
+   "category": "content_creator",
+   "file": "content_creator/shine_highlight.ogg",
+   "duration_ms": 440,
+   "size_kb": 7.0,
+   "loop": false,
+   "tags": [
+    "shine",
+    "highlight",
+    "ಹೊಳಪು",
+    "ಮುಖ್ಯ"
+   ],
+   "sha256": "61db0bded70a5947a15c57ac7bfd8674cadf0beb357339c09bd454d30a35c854"
+  },
+  {
+   "id": "content_creator_glint_highlight",
+   "name": "Glint Highlight",
+   "category": "content_creator",
+   "file": "content_creator/glint_highlight.ogg",
+   "duration_ms": 1104,
+   "size_kb": 11.3,
+   "loop": false,
+   "tags": [
+    "shine",
+    "highlight",
+    "star",
+    "ಹೊಳಪು",
+    "ಮುಖ್ಯ",
+    "ನಕ್ಷತ್ರ",
+    "ಸ್ಟಾರ್"
+   ],
+   "sha256": "23211dd20d099cd54bb8b310e1bab0d249dd0ace1be4dbb6d3abbf1b05348b21"
+  },
+  {
+   "id": "content_creator_shimmer_sweep",
+   "name": "Shimmer Sweep",
+   "category": "content_creator",
+   "file": "content_creator/shimmer_sweep.ogg",
+   "duration_ms": 1705,
+   "size_kb": 17.6,
+   "loop": false,
+   "tags": [
+    "shine",
+    "highlight",
+    "ಹೊಳಪು",
+    "ಮುಖ್ಯ"
+   ],
+   "sha256": "7a6cba6ae0ce56c0a2ce5f3aea0e94d822d16043308dabfaa09cea9a57e7f3b2"
+  },
+  {
+   "id": "content_creator_blade_shine",
+   "name": "Blade Shine",
+   "category": "content_creator",
+   "file": "content_creator/blade_shine.ogg",
+   "duration_ms": 355,
+   "size_kb": 6.3,
+   "loop": false,
+   "tags": [
+    "shine",
+    "highlight",
+    "ಹೊಳಪು",
+    "ಮುಖ್ಯ"
+   ],
+   "sha256": "5aeb252b5bc4ed43d9411be9ee4ac79c1cabd20dd70a8bad2873b0deef7a417e"
+  },
+  {
+   "id": "content_creator_sparkle_burst",
+   "name": "Sparkle Burst",
+   "category": "content_creator",
+   "file": "content_creator/sparkle_burst.ogg",
+   "duration_ms": 686,
+   "size_kb": 9.1,
+   "loop": false,
+   "tags": [
+    "sparkle",
+    "highlight",
+    "star",
+    "ಮಿಂಚು",
+    "ಮುಖ್ಯ",
+    "ನಕ್ಷತ್ರ",
+    "ಸ್ಟಾರ್"
+   ],
+   "sha256": "4b09199616ed9fc977212283626f2b4568d377b3a9bf57c16e31609f9be79f64"
+  },
+  {
+   "id": "content_creator_gem_sparkle",
+   "name": "Gem Sparkle",
+   "category": "content_creator",
+   "file": "content_creator/gem_sparkle.ogg",
+   "duration_ms": 1019,
+   "size_kb": 10.8,
+   "loop": false,
+   "tags": [
+    "sparkle",
+    "diamond",
+    "gift",
+    "ಮಿಂಚು",
+    "ವಜ್ರ",
+    "ಉಡುಗೊರೆ"
+   ],
+   "sha256": "c0d36c7798ebf358a6ae0ac82a845a8739c875824c68a5dfd77bb55d2324c194"
+  },
+  {
+   "id": "content_creator_whiteboard_marker",
+   "name": "Whiteboard Marker",
+   "category": "content_creator",
+   "file": "content_creator/whiteboard_marker.ogg",
+   "duration_ms": 3923,
+   "size_kb": 36.5,
+   "loop": false,
+   "tags": [
+    "write",
+    "ಬರೆಯಿರಿ"
+   ],
+   "sha256": "1ba1c8b7f4d0ba944228bc4988032c61090f417cd89a40c1301c2a4d79792445"
+  },
+  {
+   "id": "content_creator_pencil_writing",
+   "name": "Pencil Writing",
+   "category": "content_creator",
+   "file": "content_creator/pencil_writing.ogg",
+   "duration_ms": 2760,
+   "size_kb": 27.8,
+   "loop": false,
+   "tags": [
+    "write",
+    "ಬರೆಯಿರಿ"
+   ],
+   "sha256": "8c517fc97b45adf8392874bbcc7189371f515b180af76c2c8ba1ee8e88c3862a"
+  },
+  {
+   "id": "content_creator_two_note_notification",
+   "name": "Two Note Notification",
+   "category": "content_creator",
+   "file": "content_creator/two_note_notification.ogg",
+   "duration_ms": 1904,
+   "size_kb": 18.1,
+   "loop": false,
+   "tags": [
+    "notification",
+    "bell",
+    "message",
+    "ನೋಟಿಫಿಕೇಶನ್",
+    "ಗಂಟೆ",
+    "ಬೆಲ್",
+    "ಸಂದೇಶ",
+    "ಮೆಸೇಜ್"
+   ],
+   "sha256": "b67773745651f4ae8a10a54115bd1330c773586ff05ac80d8066f36b42e4663c"
+  },
+  {
+   "id": "content_creator_lift_notification",
+   "name": "Lift Notification",
+   "category": "content_creator",
+   "file": "content_creator/lift_notification.ogg",
+   "duration_ms": 1293,
+   "size_kb": 13.5,
+   "loop": false,
+   "tags": [
+    "notification",
+    "bell",
+    "message",
+    "ನೋಟಿಫಿಕೇಶನ್",
+    "ಗಂಟೆ",
+    "ಬೆಲ್",
+    "ಸಂದೇಶ",
+    "ಮೆಸೇಜ್"
+   ],
+   "sha256": "26794e8bac48d7b0b747ec7a4e6efa1d6d10a41ee793dcf64fb7c576407c72d9"
+  },
+  {
+   "id": "content_creator_melody_notification",
+   "name": "Melody Notification",
+   "category": "content_creator",
+   "file": "content_creator/melody_notification.ogg",
+   "duration_ms": 2668,
+   "size_kb": 24.3,
+   "loop": false,
+   "tags": [
+    "notification",
+    "bell",
+    "subscribe",
+    "ನೋಟಿಫಿಕೇಶನ್",
+    "ಗಂಟೆ",
+    "ಬೆಲ್",
+    "ಸಬ್‌ಸ್ಕ್ರೈಬ್"
+   ],
+   "sha256": "9017094c06e2e1d1c22f8b2344a6f44b3798145bd791e35eb9784abaabaef07e"
+  },
+  {
+   "id": "content_creator_single_bell_notification",
+   "name": "Single Bell Notification",
+   "category": "content_creator",
+   "file": "content_creator/single_bell_notification.ogg",
+   "duration_ms": 1302,
+   "size_kb": 13.1,
+   "loop": false,
+   "tags": [
+    "notification",
+    "bell",
+    "ನೋಟಿಫಿಕೇಶನ್",
+    "ಗಂಟೆ",
+    "ಬೆಲ್"
+   ],
+   "sha256": "25413a02453d419736cb86c56d9e17ea2a05fd8049e96ba6b7d1c94dadd46c27"
+  },
+  {
+   "id": "content_creator_pop_notification",
+   "name": "Pop Notification",
+   "category": "content_creator",
+   "file": "content_creator/pop_notification.ogg",
+   "duration_ms": 541,
+   "size_kb": 7.9,
+   "loop": false,
+   "tags": [
+    "notification",
+    "pop",
+    "ನೋಟಿಫಿಕೇಶನ್"
+   ],
+   "sha256": "63fbfe2202b32b7ddff8d6ac79f14fe47187090d4f3fe1a71fbed2f67342b8a9"
+  },
+  {
+   "id": "content_creator_tine_notification",
+   "name": "Tine Notification",
+   "category": "content_creator",
+   "file": "content_creator/tine_notification.ogg",
+   "duration_ms": 414,
+   "size_kb": 4.6,
+   "loop": false,
+   "tags": [
+    "notification",
+    "bell",
+    "ನೋಟಿಫಿಕೇಶನ್",
+    "ಗಂಟೆ",
+    "ಬೆಲ್"
+   ],
+   "sha256": "edaff59f624ffb02a4a8eab7bc780f0599ae84f0d940fec8bf41cfe3b3609f60"
+  },
+  {
+   "id": "content_creator_desk_bell_ding",
+   "name": "Desk Bell Ding",
+   "category": "content_creator",
+   "file": "content_creator/desk_bell_ding.ogg",
+   "duration_ms": 2447,
+   "size_kb": 21.2,
+   "loop": false,
+   "tags": [
+    "bell",
+    "ding",
+    "subscribe",
+    "ಗಂಟೆ",
+    "ಬೆಲ್",
+    "ಸಬ್‌ಸ್ಕ್ರೈಬ್"
+   ],
+   "sha256": "9ab974f28faf5a867d0e0cbfeebd607bc271fc2b2f3ba41ad18cc42b105f3e55"
+  },
+  {
+   "id": "content_creator_bike_bell_ring",
+   "name": "Bike Bell Ring",
+   "category": "content_creator",
+   "file": "content_creator/bike_bell_ring.ogg",
+   "duration_ms": 1635,
+   "size_kb": 15.9,
+   "loop": false,
+   "tags": [
+    "bell",
+    "subscribe",
+    "bicycle",
+    "ಗಂಟೆ",
+    "ಬೆಲ್",
+    "ಸಬ್‌ಸ್ಕ್ರೈಬ್",
+    "ಸೈಕಲ್"
+   ],
+   "sha256": "786ae4912d96190a684f0a9d94974206a03495dd8304fbf68f551de61223f8c6"
+  },
+  {
+   "id": "content_creator_subscribe_bell_ring",
+   "name": "Subscribe Bell Ring",
+   "category": "content_creator",
+   "file": "content_creator/subscribe_bell_ring.ogg",
+   "duration_ms": 3928,
+   "size_kb": 35.4,
+   "loop": false,
+   "tags": [
+    "bell",
+    "subscribe",
+    "bicycle",
+    "ಗಂಟೆ",
+    "ಬೆಲ್",
+    "ಸಬ್‌ಸ್ಕ್ರೈಬ್",
+    "ಸೈಕಲ್"
+   ],
+   "sha256": "127f8bfed6867426120413a2635c8df9ca156c81255a651127fca7474bf970b6"
+  },
+  {
+   "id": "content_creator_elevator_ding",
+   "name": "Elevator Ding",
+   "category": "content_creator",
+   "file": "content_creator/elevator_ding.ogg",
+   "duration_ms": 1723,
+   "size_kb": 17.0,
+   "loop": false,
+   "tags": [
+    "ding",
+    "bell",
+    "arrive",
+    "ಗಂಟೆ",
+    "ಬೆಲ್"
+   ],
+   "sha256": "d0fffc8e5905f069e7bfcbcfe48788547b30191923bfa53544c51d0cc4ff3566"
+  },
+  {
+   "id": "content_creator_glockenspiel_ding",
+   "name": "Glockenspiel Ding",
+   "category": "content_creator",
+   "file": "content_creator/glockenspiel_ding.ogg",
+   "duration_ms": 422,
+   "size_kb": 5.3,
+   "loop": false,
+   "tags": [
+    "ding",
+    "bell",
+    "ಗಂಟೆ",
+    "ಬೆಲ್"
+   ],
+   "sha256": "03f51bade051108eb2377466cba168984ee73248005af0f462c97629dce9d66c"
+  },
+  {
+   "id": "content_creator_glockenspiel_flourish",
+   "name": "Glockenspiel Flourish",
+   "category": "content_creator",
+   "file": "content_creator/glockenspiel_flourish.ogg",
+   "duration_ms": 462,
+   "size_kb": 5.2,
+   "loop": false,
+   "tags": [
+    "ding",
+    "highlight",
+    "ಮುಖ್ಯ"
+   ],
+   "sha256": "2c805a69fd17508aba8eaf35384ec08d1269d312ef65fbe3affb97f33225a3b8"
+  },
+  {
+   "id": "content_creator_triangle_ding",
+   "name": "Triangle Ding",
+   "category": "content_creator",
+   "file": "content_creator/triangle_ding.ogg",
+   "duration_ms": 5082,
+   "size_kb": 44.2,
+   "loop": false,
+   "tags": [
+    "ding",
+    "bell",
+    "ಗಂಟೆ",
+    "ಬೆಲ್"
+   ],
+   "sha256": "d4d34385fb08543c046d0a0bbd970fee5046fda15b8539b1ff630e30687b3050"
+  },
+  {
+   "id": "content_creator_cash_register",
+   "name": "Cash Register",
+   "category": "content_creator",
+   "file": "content_creator/cash_register.ogg",
+   "duration_ms": 1906,
+   "size_kb": 20.3,
+   "loop": false,
+   "tags": [
+    "money",
+    "sale",
+    "business",
+    "ಹಣ",
+    "ದುಡ್ಡು",
+    "ಮಾರಾಟ",
+    "ವ್ಯಾಪಾರ",
+    "ಬಿಸಿನೆಸ್"
+   ],
+   "sha256": "67e2c1a8419fd74f97efce311b81cd5ce69596777bcc3d54277ef2f0c9c75abc"
+  },
+  {
+   "id": "content_creator_handful_of_coins",
+   "name": "Handful Of Coins",
+   "category": "content_creator",
+   "file": "content_creator/handful_of_coins.ogg",
+   "duration_ms": 640,
+   "size_kb": 9.9,
+   "loop": false,
+   "tags": [
+    "money",
+    "coin",
+    "ಹಣ",
+    "ದುಡ್ಡು",
+    "ನಾಣ್ಯ"
+   ],
+   "sha256": "dee6ee4e97f6aa332b18480fe21d9d59808c31c777b33c19e12074eb0e7bfe98"
+  },
+  {
+   "id": "content_creator_coin_drop",
+   "name": "Coin Drop",
+   "category": "content_creator",
+   "file": "content_creator/coin_drop.ogg",
+   "duration_ms": 965,
+   "size_kb": 11.2,
+   "loop": false,
+   "tags": [
+    "money",
+    "coin",
+    "ಹಣ",
+    "ದುಡ್ಡು",
+    "ನಾಣ್ಯ"
+   ],
+   "sha256": "2fa2c3cd2aa1c5ea0744632893fb53e5a586196357e18980b1c071c063b38f38"
+  },
+  {
+   "id": "content_creator_coin_flip",
+   "name": "Coin Flip",
+   "category": "content_creator",
+   "file": "content_creator/coin_flip.ogg",
+   "duration_ms": 735,
+   "size_kb": 9.0,
+   "loop": false,
+   "tags": [
+    "money",
+    "coin",
+    "ಹಣ",
+    "ದುಡ್ಡು",
+    "ನಾಣ್ಯ"
+   ],
+   "sha256": "0322f1ab673caaf6fd9f31094f6eb01ddb75660ecaf49041809a48ad3ef487cf"
+  },
+  {
+   "id": "content_creator_like_twinkle",
+   "name": "Like Twinkle",
+   "category": "content_creator",
+   "file": "content_creator/like_twinkle.ogg",
+   "duration_ms": 1731,
+   "size_kb": 17.3,
+   "loop": false,
+   "tags": [
+    "like",
+    "sparkle",
+    "ಲೈಕ್",
+    "ಇಷ್ಟ",
+    "ಮಿಂಚು"
+   ],
+   "sha256": "f0b4b7591c46d00468e9abc08609db80baff8377c1f843afb6dac611ea535308"
+  },
+  {
+   "id": "content_creator_tape_stop",
+   "name": "Tape Stop",
+   "category": "content_creator",
+   "file": "content_creator/tape_stop.ogg",
+   "duration_ms": 1337,
+   "size_kb": 8.5,
+   "loop": false,
+   "tags": [
+    "stop",
+    "transition",
+    "ನಿಲ್ಲು",
+    "ನಿಲ್ಲಿಸು"
+   ],
+   "sha256": "997431fd0b95865b4cc4d648e575263e06467360f1271a418977fedc5131370d"
+  },
+  {
+   "id": "content_creator_record_scratch",
+   "name": "Record Scratch",
+   "category": "content_creator",
+   "file": "content_creator/record_scratch.ogg",
+   "duration_ms": 594,
+   "size_kb": 8.3,
+   "loop": false,
+   "tags": [
+    "stop",
+    "funny",
+    "music",
+    "ನಿಲ್ಲು",
+    "ನಿಲ್ಲಿಸು",
+    "ತಮಾಷೆ",
+    "ಹಾಸ್ಯ",
+    "ಸಂಗೀತ"
+   ],
+   "sha256": "81b055ca7e1aa4f917f1dc275356ea0e14c38af4981418673ebd9a9f765a6d9b"
+  },
+  {
+   "id": "content_creator_party_popper",
+   "name": "Party Popper",
+   "category": "content_creator",
+   "file": "content_creator/party_popper.ogg",
+   "duration_ms": 643,
+   "size_kb": 9.1,
+   "loop": false,
+   "tags": [
+    "party",
+    "celebration",
+    "birthday",
+    "ಪಾರ್ಟಿ",
+    "ಸಂಭ್ರಮ",
+    "ಆಚರಣೆ",
+    "ಹುಟ್ಟುಹಬ್ಬ"
+   ],
+   "sha256": "4d78085ba4438d89af8824d8d7726da6b1c808ec50608eef059f5aa0eaf104d8"
+  },
+  {
+   "id": "content_creator_clock_tick",
+   "name": "Clock Tick",
+   "category": "content_creator",
+   "file": "content_creator/clock_tick.ogg",
+   "duration_ms": 164,
+   "size_kb": 4.8,
+   "loop": false,
+   "tags": [
+    "clock",
+    "time",
+    "ಗಡಿಯಾರ",
+    "ಸಮಯ"
+   ],
+   "sha256": "b7d02a59b75f767bcff5987f217f9dee7e305b6fa87b5309adafb36573519562"
+  },
+  {
+   "id": "content_creator_clock_tick_tock_loop",
+   "name": "Clock Tick Tock Loop",
+   "category": "content_creator",
+   "file": "content_creator/clock_tick_tock_loop.ogg",
+   "duration_ms": 2000,
+   "size_kb": 20.0,
+   "loop": true,
+   "tags": [
+    "clock",
+    "time",
+    "wait",
+    "ಗಡಿಯಾರ",
+    "ಸಮಯ",
+    "ಕಾಯಿರಿ"
+   ],
+   "sha256": "1d371e8c5c61f4a9b6797288083c3b26b1bb9f1ac79f3c9590ca65b14cca2402"
+  },
+  {
+   "id": "content_creator_stopwatch",
+   "name": "Stopwatch",
+   "category": "content_creator",
+   "file": "content_creator/stopwatch.ogg",
+   "duration_ms": 296,
+   "size_kb": 6.2,
+   "loop": false,
+   "tags": [
+    "clock",
+    "time",
+    "ಗಡಿಯಾರ",
+    "ಸಮಯ"
+   ],
+   "sha256": "19889f735d7fe33241f8f8c95b0c184cdb07044f2493fd7832eb4db7ed5cea9a"
+  },
+  {
+   "id": "content_creator_spark_logo_sting",
+   "name": "Spark Logo Sting",
+   "category": "content_creator",
+   "file": "content_creator/spark_logo_sting.ogg",
+   "duration_ms": 1727,
+   "size_kb": 13.1,
+   "loop": false,
+   "tags": [
+    "logo",
+    "intro"
+   ],
+   "sha256": "81d8e319d0f3bc79ab02c2d7ee23eb64c0cb9b52e6623ee4f143b98deab29b1e"
+  },
+  {
+   "id": "content_creator_soft_bloom_logo_sting",
+   "name": "Soft Bloom Logo Sting",
+   "category": "content_creator",
+   "file": "content_creator/soft_bloom_logo_sting.ogg",
+   "duration_ms": 1862,
+   "size_kb": 15.2,
+   "loop": false,
+   "tags": [
+    "logo",
+    "intro"
+   ],
+   "sha256": "941e8699c8ab8bbd3540c5015d70bb39cf01cb36235e121c2f418dcec74067e7"
+  },
+  {
+   "id": "content_creator_glass_logo_sting",
+   "name": "Glass Logo Sting",
+   "category": "content_creator",
+   "file": "content_creator/glass_logo_sting.ogg",
+   "duration_ms": 1759,
+   "size_kb": 15.3,
+   "loop": false,
+   "tags": [
+    "logo",
+    "intro",
+    "whoosh"
+   ],
+   "sha256": "1495f1d90126adde939c5ac5e95cca8f39f8497652e016610ae989c62ffbf9f2"
+  },
+  {
+   "id": "content_creator_two_note_logo",
+   "name": "Two Note Logo",
+   "category": "content_creator",
+   "file": "content_creator/two_note_logo.ogg",
+   "duration_ms": 2506,
+   "size_kb": 22.1,
+   "loop": false,
+   "tags": [
+    "logo",
+    "intro"
+   ],
+   "sha256": "bdc8b84dfca297547355a1f4d776f3ec189d71da0e58d3f8d5f396f9af3c88b5"
+  },
+  {
+   "id": "content_creator_four_note_logo",
+   "name": "Four Note Logo",
+   "category": "content_creator",
+   "file": "content_creator/four_note_logo.ogg",
+   "duration_ms": 2066,
+   "size_kb": 19.1,
+   "loop": false,
+   "tags": [
+    "logo",
+    "intro"
+   ],
+   "sha256": "7d6c16653727155681cb3663698e13fb99fec87a6c09a6ef57158bc1be247f99"
+  },
+  {
+   "id": "content_creator_calm_intro_rise",
+   "name": "Calm Intro Rise",
+   "category": "content_creator",
+   "file": "content_creator/calm_intro_rise.ogg",
+   "duration_ms": 1828,
+   "size_kb": 17.0,
+   "loop": false,
+   "tags": [
+    "intro",
+    "start",
+    "ಆರಂಭ",
+    "ಶುರು"
+   ],
+   "sha256": "e2aaac6cb93c1ee3646316105c9c228786c9e10984c1cdf24a87c97504dc991d"
+  },
+  {
+   "id": "content_creator_calm_outro_fall",
+   "name": "Calm Outro Fall",
+   "category": "content_creator",
+   "file": "content_creator/calm_outro_fall.ogg",
+   "duration_ms": 3150,
+   "size_kb": 27.9,
+   "loop": false,
+   "tags": [
+    "outro",
+    "end",
+    "ಕೊನೆ",
+    "ಮುಕ್ತಾಯ"
+   ],
+   "sha256": "95093495edc0b657cbbb03b0adeaf86cceda89a35f69b8bc384f3702a30e8188"
+  },
+  {
+   "id": "content_creator_vinyl_crackle_loop",
+   "name": "Vinyl Crackle Loop",
+   "category": "content_creator",
+   "file": "content_creator/vinyl_crackle_loop.ogg",
+   "duration_ms": 12000,
+   "size_kb": 105.2,
+   "loop": true,
+   "tags": [
+    "music",
+    "old",
+    "ಸಂಗೀತ",
+    "ಹಳೆಯ"
+   ],
+   "sha256": "912a8eddba22e1b5eedbea2f5b8e5b8cbe379176ed414dd669bba4b8ccb46e3a"
+  },
+  {
+   "id": "content_creator_film_projector",
+   "name": "Film Projector",
+   "category": "content_creator",
+   "file": "content_creator/film_projector.ogg",
+   "duration_ms": 3026,
+   "size_kb": 42.3,
+   "loop": false,
+   "tags": [
+    "film",
+    "old",
+    "ಸಿನಿಮಾ",
+    "ಚಿತ್ರ",
+    "ಹಳೆಯ"
+   ],
+   "sha256": "738c95b918536fceafcfdf2ef30db7de3c6f1a092ddb8df6efb946c37f05d0a9"
+  },
+  {
+   "id": "comedy_spring_boing",
+   "name": "Spring Boing",
+   "category": "comedy",
+   "file": "comedy/spring_boing.ogg",
+   "duration_ms": 714,
+   "size_kb": 8.9,
+   "loop": false,
+   "tags": [
+    "boing",
+    "spring",
+    "jump",
+    "funny",
+    "ಸ್ಪ್ರಿಂಗ್",
+    "ಜಿಗಿತ",
+    "ತಮಾಷೆ",
+    "ಹಾಸ್ಯ"
+   ],
+   "sha256": "9c5cd2cb7fc5554632f307890d589426b01021e5501283db9b2e1add7b4158ee"
+  },
+  {
+   "id": "comedy_mouth_pop",
+   "name": "Mouth Pop",
+   "category": "comedy",
+   "file": "comedy/mouth_pop.ogg",
+   "duration_ms": 639,
+   "size_kb": 8.6,
+   "loop": false,
+   "tags": [
+    "pop",
+    "mouth",
+    "funny",
+    "ಬಾಯಿ",
+    "ತಮಾಷೆ",
+    "ಹಾಸ್ಯ"
+   ],
+   "sha256": "bbf95a8b82b11764c781ca3f4ff0cbc38c98523f1a8ab160e8cad3a6e389bb75"
+  },
+  {
+   "id": "comedy_cork_pop",
+   "name": "Cork Pop",
+   "category": "comedy",
+   "file": "comedy/cork_pop.ogg",
+   "duration_ms": 547,
+   "size_kb": 8.4,
+   "loop": false,
+   "tags": [
+    "pop",
+    "bottle",
+    "funny",
+    "ಬಾಟಲಿ",
+    "ತಮಾಷೆ",
+    "ಹಾಸ್ಯ"
+   ],
+   "sha256": "7b8805ee825241754eeb7047dc97f327abadf070041e2a614cfdf8fbdb409554"
+  },
+  {
+   "id": "comedy_hollow_cork_pop",
+   "name": "Hollow Cork Pop",
+   "category": "comedy",
+   "file": "comedy/hollow_cork_pop.ogg",
+   "duration_ms": 566,
+   "size_kb": 8.0,
+   "loop": false,
+   "tags": [
+    "pop",
+    "bottle",
+    "funny",
+    "ಬಾಟಲಿ",
+    "ತಮಾಷೆ",
+    "ಹಾಸ್ಯ"
+   ],
+   "sha256": "18d5abb4b4ee8337f500754b9dc158f69c2a9184652e002752924e2ef459bded"
+  },
+  {
+   "id": "comedy_tiny_cork_plop",
+   "name": "Tiny Cork Plop",
+   "category": "comedy",
+   "file": "comedy/tiny_cork_plop.ogg",
+   "duration_ms": 411,
+   "size_kb": 6.8,
+   "loop": false,
+   "tags": [
+    "pop",
+    "funny",
+    "ತಮಾಷೆ",
+    "ಹಾಸ್ಯ"
+   ],
+   "sha256": "785c961d7755fccdc4746aeace1b554568660ccdc7b327db55ee74a27fc7890f"
+  },
+  {
+   "id": "comedy_balloon_burst",
+   "name": "Balloon Burst",
+   "category": "comedy",
+   "file": "comedy/balloon_burst.ogg",
+   "duration_ms": 356,
+   "size_kb": 6.4,
+   "loop": false,
+   "tags": [
+    "balloon",
+    "pop",
+    "birthday",
+    "ಬಲೂನ್",
+    "ಹುಟ್ಟುಹಬ್ಬ"
+   ],
+   "sha256": "316a4fe4b8f4d8f46c42c17829e1ce79daf882a6c196d1891b6b868faab1429b"
+  },
+  {
+   "id": "comedy_bubble_wrap_pop",
+   "name": "Bubble Wrap Pop",
+   "category": "comedy",
+   "file": "comedy/bubble_wrap_pop.ogg",
+   "duration_ms": 352,
+   "size_kb": 6.4,
+   "loop": false,
+   "tags": [
+    "pop",
+    "bubble",
+    "ಗುಳ್ಳೆ"
+   ],
+   "sha256": "dacfe33761ffebe519d1995120955135f8a800f9d3a4d683e986b4b7b878a425"
+  },
+  {
+   "id": "comedy_rising_bubbles",
+   "name": "Rising Bubbles",
+   "category": "comedy",
+   "file": "comedy/rising_bubbles.ogg",
+   "duration_ms": 892,
+   "size_kb": 10.4,
+   "loop": false,
+   "tags": [
+    "bubble",
+    "water",
+    "funny",
+    "ಗುಳ್ಳೆ",
+    "ನೀರು",
+    "ತಮಾಷೆ",
+    "ಹಾಸ್ಯ"
+   ],
+   "sha256": "a6a9f7f713d292a268afe212f1098713773e9c1787328aa424dc281792fc93ff"
+  },
+  {
+   "id": "comedy_straw_bubbles",
+   "name": "Straw Bubbles",
+   "category": "comedy",
+   "file": "comedy/straw_bubbles.ogg",
+   "duration_ms": 1887,
+   "size_kb": 23.0,
+   "loop": false,
+   "tags": [
+    "bubble",
+    "water",
+    "funny",
+    "ಗುಳ್ಳೆ",
+    "ನೀರು",
+    "ತಮಾಷೆ",
+    "ಹಾಸ್ಯ"
+   ],
+   "sha256": "310d2d5d71852fac14626e7cd952693729eb78fd23b8c650240884902a48389b"
+  },
+  {
+   "id": "comedy_water_bloop",
+   "name": "Water Bloop",
+   "category": "comedy",
+   "file": "comedy/water_bloop.ogg",
+   "duration_ms": 371,
+   "size_kb": 6.1,
+   "loop": false,
+   "tags": [
+    "water",
+    "drop",
+    "funny",
+    "ನೀರು",
+    "ಬೀಳು",
+    "ತಮಾಷೆ",
+    "ಹಾಸ್ಯ"
+   ],
+   "sha256": "3c0a2cc61426ad0d369bb87359ffa1370c1d597b24810e61129f0e171361dbbd"
+  },
+  {
+   "id": "comedy_water_plink",
+   "name": "Water Plink",
+   "category": "comedy",
+   "file": "comedy/water_plink.ogg",
+   "duration_ms": 266,
+   "size_kb": 5.1,
+   "loop": false,
+   "tags": [
+    "water",
+    "drop",
+    "ನೀರು",
+    "ಬೀಳು"
+   ],
+   "sha256": "3987799e36e463c31afe19dfbfc4ef7309cb2ce8be01964db8f977bbbd93bc13"
+  },
+  {
+   "id": "comedy_water_plop",
+   "name": "Water Plop",
+   "category": "comedy",
+   "file": "comedy/water_plop.ogg",
+   "duration_ms": 1239,
+   "size_kb": 15.7,
+   "loop": false,
+   "tags": [
+    "water",
+    "drop",
+    "funny",
+    "ನೀರು",
+    "ಬೀಳು",
+    "ತಮಾಷೆ",
+    "ಹಾಸ್ಯ"
+   ],
+   "sha256": "ef656ad7730468533e47b620b86ecd2c0cb2e4e33c18837e1da797f991ed687d"
+  },
+  {
+   "id": "comedy_rubber_toy_squeak",
+   "name": "Rubber Toy Squeak",
+   "category": "comedy",
+   "file": "comedy/rubber_toy_squeak.ogg",
+   "duration_ms": 491,
+   "size_kb": 7.4,
+   "loop": false,
+   "tags": [
+    "squeak",
+    "toy",
+    "funny",
+    "ಆಟಿಕೆ",
+    "ತಮಾಷೆ",
+    "ಹಾಸ್ಯ"
+   ],
+   "sha256": "630dac8e8522e20bc6817c009d18e8310a129aa0a4e55f7588fd46e4f3baa09b"
+  },
+  {
+   "id": "comedy_mouse_squeak",
+   "name": "Mouse Squeak",
+   "category": "comedy",
+   "file": "comedy/mouse_squeak.ogg",
+   "duration_ms": 479,
+   "size_kb": 7.7,
+   "loop": false,
+   "tags": [
+    "squeak",
+    "animal",
+    "funny",
+    "ಪ್ರಾಣಿ",
+    "ತಮಾಷೆ",
+    "ಹಾಸ್ಯ"
+   ],
+   "sha256": "da0251ffe8878c4be32cfe427c2f3dd30f8304654b2b555aa646025926fb9028"
+  },
+  {
+   "id": "comedy_ball_bounce",
+   "name": "Ball Bounce",
+   "category": "comedy",
+   "file": "comedy/ball_bounce.ogg",
+   "duration_ms": 275,
+   "size_kb": 5.7,
+   "loop": false,
+   "tags": [
+    "ball",
+    "bounce",
+    "ಚೆಂಡು"
+   ],
+   "sha256": "abea4f58b347fe4169b6290ba13edf4d48138e1ec9f0cc118102d47c81a238f4"
+  },
+  {
+   "id": "comedy_ball_kick",
+   "name": "Ball Kick",
+   "category": "comedy",
+   "file": "comedy/ball_kick.ogg",
+   "duration_ms": 425,
+   "size_kb": 6.9,
+   "loop": false,
+   "tags": [
+    "ball",
+    "kick",
+    "ಚೆಂಡು",
+    "ಒದೆ"
+   ],
+   "sha256": "2cccc862de2eb9d129db126d922e38f6631a2f4b5f98ea807fe0e2b5ac1cc005"
+  },
+  {
+   "id": "comedy_ping_pong_rally",
+   "name": "Ping Pong Rally",
+   "category": "comedy",
+   "file": "comedy/ping_pong_rally.ogg",
+   "duration_ms": 2288,
+   "size_kb": 22.5,
+   "loop": false,
+   "tags": [
+    "ball",
+    "game",
+    "ಚೆಂಡು",
+    "ಆಟ",
+    "ಗೇಮ್"
+   ],
+   "sha256": "4bbf340c96a1fe8da8516d1fb2b5d35f5ae9397549c80eae98fea57fb5a996fd"
+  },
+  {
+   "id": "comedy_basketball_bounce",
+   "name": "Basketball Bounce",
+   "category": "comedy",
+   "file": "comedy/basketball_bounce.ogg",
+   "duration_ms": 3536,
+   "size_kb": 32.7,
+   "loop": false,
+   "tags": [
+    "ball",
+    "bounce",
+    "game",
+    "ಚೆಂಡು",
+    "ಆಟ",
+    "ಗೇಮ್"
+   ],
+   "sha256": "9f9e6c496cfd6df3364fc6e27a16044c8d19bf9e4008f79abf71293bec5f40c1"
+  },
+  {
+   "id": "comedy_slap",
+   "name": "Slap",
+   "category": "comedy",
+   "file": "comedy/slap.ogg",
+   "duration_ms": 208,
+   "size_kb": 5.0,
+   "loop": false,
+   "tags": [
+    "slap",
+    "hit",
+    "funny",
+    "ಕಪಾಳಮೋಕ್ಷ",
+    "ಹೊಡೆತ",
+    "ತಮಾಷೆ",
+    "ಹಾಸ್ಯ"
+   ],
+   "sha256": "3f5e377af96e2529fc2c98341f1da488074750db9e17aa907eead2cdd9cf7899"
+  },
+  {
+   "id": "comedy_slapstick_crack",
+   "name": "Slapstick Crack",
+   "category": "comedy",
+   "file": "comedy/slapstick_crack.ogg",
+   "duration_ms": 490,
+   "size_kb": 7.5,
+   "loop": false,
+   "tags": [
+    "slap",
+    "hit",
+    "funny",
+    "ಕಪಾಳಮೋಕ್ಷ",
+    "ಹೊಡೆತ",
+    "ತಮಾಷೆ",
+    "ಹಾಸ್ಯ"
+   ],
+   "sha256": "31276bc1aaea4fc0b54040aecfd4a5765bade26078b6a023435be47a89bca8f4"
+  },
+  {
+   "id": "comedy_comic_punch",
+   "name": "Comic Punch",
+   "category": "comedy",
+   "file": "comedy/comic_punch.ogg",
+   "duration_ms": 499,
+   "size_kb": 7.4,
+   "loop": false,
+   "tags": [
+    "punch",
+    "hit",
+    "fight",
+    "ಗುದ್ದು",
+    "ಹೊಡೆತ",
+    "ಜಗಳ",
+    "ಹೋರಾಟ"
+   ],
+   "sha256": "ac49fc884b04b4586402cbbdab4da5d1952cc700afbd6c2816cf10b3056dd060"
+  },
+  {
+   "id": "comedy_person_falling_down",
+   "name": "Person Falling Down",
+   "category": "comedy",
+   "file": "comedy/person_falling_down.ogg",
+   "duration_ms": 1051,
+   "size_kb": 11.9,
+   "loop": false,
+   "tags": [
+    "fall",
+    "funny",
+    "ಬೀಳು",
+    "ತಮಾಷೆ",
+    "ಹಾಸ್ಯ"
+   ],
+   "sha256": "356cf723f566479a9a76c7b9868787623b918e5a7d55b8fcee1c9f2e89af4c05"
+  },
+  {
+   "id": "comedy_heavy_bag_drop",
+   "name": "Heavy Bag Drop",
+   "category": "comedy",
+   "file": "comedy/heavy_bag_drop.ogg",
+   "duration_ms": 216,
+   "size_kb": 5.3,
+   "loop": false,
+   "tags": [
+    "fall",
+    "drop",
+    "ಬೀಳು"
+   ],
+   "sha256": "8487a865a5b306b8d973cfab02e7c3a71ed796a79936cf0cde163b4c217b0c89"
+  },
+  {
+   "id": "comedy_saucepan_bonk",
+   "name": "Saucepan Bonk",
+   "category": "comedy",
+   "file": "comedy/saucepan_bonk.ogg",
+   "duration_ms": 1206,
+   "size_kb": 12.8,
+   "loop": false,
+   "tags": [
+    "hit",
+    "kitchen",
+    "funny",
+    "ಹೊಡೆತ",
+    "ಅಡುಗೆಮನೆ",
+    "ತಮಾಷೆ",
+    "ಹಾಸ್ಯ"
+   ],
+   "sha256": "a27f119c28622296c53c139bce8caeffc55e916f867552f2e0314b1c2c9fc283"
+  },
+  {
+   "id": "comedy_pot_clang",
+   "name": "Pot Clang",
+   "category": "comedy",
+   "file": "comedy/pot_clang.ogg",
+   "duration_ms": 983,
+   "size_kb": 11.7,
+   "loop": false,
+   "tags": [
+    "hit",
+    "kitchen",
+    "funny",
+    "ಹೊಡೆತ",
+    "ಅಡುಗೆಮನೆ",
+    "ತಮಾಷೆ",
+    "ಹಾಸ್ಯ"
+   ],
+   "sha256": "ca273378d38fda2031880d034d61e270969e3d846265de509d79820d1865b8b2"
+  },
+  {
+   "id": "comedy_tin_can_drop",
+   "name": "Tin Can Drop",
+   "category": "comedy",
+   "file": "comedy/tin_can_drop.ogg",
+   "duration_ms": 885,
+   "size_kb": 10.9,
+   "loop": false,
+   "tags": [
+    "fall",
+    "drop",
+    "funny",
+    "ಬೀಳು",
+    "ತಮಾಷೆ",
+    "ಹಾಸ್ಯ"
+   ],
+   "sha256": "17b8ff11eef05c788beb74800d29ca70939367ee9794826a0bcf133d487cdd91"
+  },
+  {
+   "id": "comedy_cowbell_bonk",
+   "name": "Cowbell Bonk",
+   "category": "comedy",
+   "file": "comedy/cowbell_bonk.ogg",
+   "duration_ms": 502,
+   "size_kb": 7.5,
+   "loop": false,
+   "tags": [
+    "bell",
+    "hit",
+    "funny",
+    "ಗಂಟೆ",
+    "ಬೆಲ್",
+    "ಹೊಡೆತ",
+    "ತಮಾಷೆ",
+    "ಹಾಸ್ಯ"
+   ],
+   "sha256": "06e474e1534ecd8dec9e75ba01b4f589a16b766ca5629384aa82e721deefd333"
+  },
+  {
+   "id": "comedy_wood_block_tock",
+   "name": "Wood Block Tock",
+   "category": "comedy",
+   "file": "comedy/wood_block_tock.ogg",
+   "duration_ms": 229,
+   "size_kb": 5.3,
+   "loop": false,
+   "tags": [
+    "hit",
+    "funny",
+    "ಹೊಡೆತ",
+    "ತಮಾಷೆ",
+    "ಹಾಸ್ಯ"
+   ],
+   "sha256": "7dd6670e6cde36496c89fb709aa6c8ab461fda4c7ceaafd25013310ae407ba3e"
+  },
+  {
+   "id": "comedy_xylophone_plink",
+   "name": "Xylophone Plink",
+   "category": "comedy",
+   "file": "comedy/xylophone_plink.ogg",
+   "duration_ms": 417,
+   "size_kb": 6.6,
+   "loop": false,
+   "tags": [
+    "music",
+    "funny",
+    "ಸಂಗೀತ",
+    "ತಮಾಷೆ",
+    "ಹಾಸ್ಯ"
+   ],
+   "sha256": "49271f80a18862cb36ce721a80b879405409ac22787d534059d8dc0aae015148"
+  },
+  {
+   "id": "comedy_xylophone_run_up",
+   "name": "Xylophone Run Up",
+   "category": "comedy",
+   "file": "comedy/xylophone_run_up.ogg",
+   "duration_ms": 744,
+   "size_kb": 6.8,
+   "loop": false,
+   "tags": [
+    "music",
+    "funny",
+    "up",
+    "ಸಂಗೀತ",
+    "ತಮಾಷೆ",
+    "ಹಾಸ್ಯ",
+    "ಮೇಲೆ"
+   ],
+   "sha256": "839e6d8942bd599b9cb5e7883d84a60a1b7e74087326f856318643df4c79a613"
+  },
+  {
+   "id": "comedy_burp",
+   "name": "Burp",
+   "category": "comedy",
+   "file": "comedy/burp.ogg",
+   "duration_ms": 444,
+   "size_kb": 7.9,
+   "loop": false,
+   "tags": [
+    "burp",
+    "food",
+    "funny",
+    "ಊಟ",
+    "ಆಹಾರ",
+    "ತಮಾಷೆ",
+    "ಹಾಸ್ಯ"
+   ],
+   "sha256": "1d09370533522b55478ba5cf59e64a29a2e6f2891705cc100814be49227c0ef0"
+  },
+  {
+   "id": "comedy_hiccup",
+   "name": "Hiccup",
+   "category": "comedy",
+   "file": "comedy/hiccup.ogg",
+   "duration_ms": 1369,
+   "size_kb": 16.0,
+   "loop": false,
+   "tags": [
+    "hiccup",
+    "funny",
+    "ತಮಾಷೆ",
+    "ಹಾಸ್ಯ"
+   ],
+   "sha256": "3c1252ceaa124986905e28269160173b79172dd4ffe2748a36a68c881fdd2a84"
+  },
+  {
+   "id": "comedy_sneeze",
+   "name": "Sneeze",
+   "category": "comedy",
+   "file": "comedy/sneeze.ogg",
+   "duration_ms": 1206,
+   "size_kb": 13.5,
+   "loop": false,
+   "tags": [
+    "sneeze",
+    "sick",
+    "funny",
+    "ಸೀನು",
+    "ಅನಾರೋಗ್ಯ",
+    "ತಮಾಷೆ",
+    "ಹಾಸ್ಯ"
+   ],
+   "sha256": "7b3d9930e651a1cefe5937e50bf2fb58aa0834e19f1c01f826dc05814e34b11b"
+  },
+  {
+   "id": "comedy_snoring",
+   "name": "Snoring",
+   "category": "comedy",
+   "file": "comedy/snoring.ogg",
+   "duration_ms": 4167,
+   "size_kb": 37.5,
+   "loop": false,
+   "tags": [
+    "sleep",
+    "snore",
+    "funny",
+    "ನಿದ್ದೆ",
+    "ಗೊರಕೆ",
+    "ತಮಾಷೆ",
+    "ಹಾಸ್ಯ"
+   ],
+   "sha256": "d1a616624b1e677c8bc438ef7bc7047dc2fa33fcabde23c75043a0b190488229"
+  },
+  {
+   "id": "comedy_yawn",
+   "name": "Yawn",
+   "category": "comedy",
+   "file": "comedy/yawn.ogg",
+   "duration_ms": 3031,
+   "size_kb": 27.9,
+   "loop": false,
+   "tags": [
+    "sleep",
+    "tired",
+    "yawn",
+    "ನಿದ್ದೆ",
+    "ಸುಸ್ತು",
+    "ಆಕಳಿಕೆ"
+   ],
+   "sha256": "f89ca350609b9a0e12066ae70ae0ae52d98cddb9172e0a48dbb45843df3366a6"
+  },
+  {
+   "id": "comedy_cough",
+   "name": "Cough",
+   "category": "comedy",
+   "file": "comedy/cough.ogg",
+   "duration_ms": 1351,
+   "size_kb": 14.5,
+   "loop": false,
+   "tags": [
+    "cough",
+    "sick",
+    "ಕೆಮ್ಮು",
+    "ಅನಾರೋಗ್ಯ"
+   ],
+   "sha256": "6782e95dd1eb4417aec08c51ab81d5d3d053ba70b660ca9f8a3fca41362a7149"
+  },
+  {
+   "id": "comedy_sigh",
+   "name": "Sigh",
+   "category": "comedy",
+   "file": "comedy/sigh.ogg",
+   "duration_ms": 2587,
+   "size_kb": 24.4,
+   "loop": false,
+   "tags": [
+    "sigh",
+    "sad",
+    "tired",
+    "ದುಃಖ",
+    "ಬೇಸರ",
+    "ಸುಸ್ತು"
+   ],
+   "sha256": "03f136e32cb09cf4beae1eda7d744deadeea49665cfcddb943ccb45967bf5471"
+  },
+  {
+   "id": "comedy_surprised_gasp",
+   "name": "Surprised Gasp",
+   "category": "comedy",
+   "file": "comedy/surprised_gasp.ogg",
+   "duration_ms": 852,
+   "size_kb": 10.5,
+   "loop": false,
+   "tags": [
+    "surprise",
+    "shock",
+    "ಆಶ್ಚರ್ಯ",
+    "ಆಘಾತ",
+    "ಶಾಕ್"
+   ],
+   "sha256": "cc953db9e5c34079e89ba4e01b2e296391a3d37b1ee8b7c964d84002f4c655e2"
+  },
+  {
+   "id": "comedy_kiss",
+   "name": "Kiss",
+   "category": "comedy",
+   "file": "comedy/kiss.ogg",
+   "duration_ms": 258,
+   "size_kb": 6.0,
+   "loop": false,
+   "tags": [
+    "kiss",
+    "love",
+    "ಮುತ್ತು",
+    "ಪ್ರೀತಿ"
+   ],
+   "sha256": "abf376da07fd76df285df2560b26e78e660a407dab009909c5c168b334f14b0d"
+  },
+  {
+   "id": "comedy_person_laughing",
+   "name": "Person Laughing",
+   "category": "comedy",
+   "file": "comedy/person_laughing.ogg",
+   "duration_ms": 3484,
+   "size_kb": 32.3,
+   "loop": false,
+   "tags": [
+    "laugh",
+    "funny",
+    "happy",
+    "ನಗು",
+    "ತಮಾಷೆ",
+    "ಹಾಸ್ಯ",
+    "ಸಂತೋಷ",
+    "ಖುಷಿ"
+   ],
+   "sha256": "8a11fa1681de0976fea616dfe6f432bdb68f5cfffee4ae5d5c45d830f83a3af5"
+  },
+  {
+   "id": "comedy_group_laughing",
+   "name": "Group Laughing",
+   "category": "comedy",
+   "file": "comedy/group_laughing.ogg",
+   "duration_ms": 3090,
+   "size_kb": 28.5,
+   "loop": false,
+   "tags": [
+    "laugh",
+    "funny",
+    "happy",
+    "crowd",
+    "ನಗು",
+    "ತಮಾಷೆ",
+    "ಹಾಸ್ಯ",
+    "ಸಂತೋಷ",
+    "ಖುಷಿ",
+    "ಜನ"
+   ],
+   "sha256": "5ef2998c87b5d15da916c768f2e051fae01da54f1e232bf360466b2d86592dbd"
+  },
+  {
+   "id": "comedy_baby_crying",
+   "name": "Baby Crying",
+   "category": "comedy",
+   "file": "comedy/baby_crying.ogg",
+   "duration_ms": 2244,
+   "size_kb": 22.5,
+   "loop": false,
+   "tags": [
+    "baby",
+    "cry",
+    "sad",
+    "ಮಗು",
+    "ಅಳು",
+    "ದುಃಖ",
+    "ಬೇಸರ"
+   ],
+   "sha256": "df74284d156a30789dc5506206e5d76d1194d3c05963d6270e1274d29b03f796"
+  },
+  {
+   "id": "comedy_crowd_boo",
+   "name": "Crowd Boo",
+   "category": "comedy",
+   "file": "comedy/crowd_boo.ogg",
+   "duration_ms": 4022,
+   "size_kb": 36.0,
+   "loop": false,
+   "tags": [
+    "crowd",
+    "lose",
+    "bad",
+    "ಜನ",
+    "ಸೋಲು",
+    "ಕೆಟ್ಟ"
+   ],
+   "sha256": "a150914c21252c123b8a301f31b78ac98971ad9a48d0a690c9848af063d17bc3"
+  },
+  {
+   "id": "comedy_finger_whistle",
+   "name": "Finger Whistle",
+   "category": "comedy",
+   "file": "comedy/finger_whistle.ogg",
+   "duration_ms": 1039,
+   "size_kb": 12.2,
+   "loop": false,
+   "tags": [
+    "whistle",
+    "call",
+    "ಶಿಳ್ಳೆ",
+    "ಕರೆ"
+   ],
+   "sha256": "0e94186ff209ca605fef63e21375f3d16225c4c3cb7f5fdfbef95166bae0f644"
+  },
+  {
+   "id": "comedy_teeth_chatter",
+   "name": "Teeth Chatter",
+   "category": "comedy",
+   "file": "comedy/teeth_chatter.ogg",
+   "duration_ms": 4087,
+   "size_kb": 38.7,
+   "loop": false,
+   "tags": [
+    "cold",
+    "fear",
+    "funny",
+    "ಚಳಿ",
+    "ಭಯ",
+    "ಹೆದರಿಕೆ",
+    "ತಮಾಷೆ",
+    "ಹಾಸ್ಯ"
+   ],
+   "sha256": "d99f274e99044c2b490ef6ed674fd77e557b5d0fc3aeca5a91656a3fc72fd69e"
+  },
+  {
+   "id": "comedy_stomach_growl",
+   "name": "Stomach Growl",
+   "category": "comedy",
+   "file": "comedy/stomach_growl.ogg",
+   "duration_ms": 3725,
+   "size_kb": 25.8,
+   "loop": false,
+   "tags": [
+    "hungry",
+    "food",
+    "funny",
+    "ಹಸಿವು",
+    "ಊಟ",
+    "ಆಹಾರ",
+    "ತಮಾಷೆ",
+    "ಹಾಸ್ಯ"
+   ],
+   "sha256": "75b9f83d0e417b235222d7860fdc08479c557fe051c0c65f479f0103aba817f8"
+  },
+  {
+   "id": "comedy_crunchy_apple_bite",
+   "name": "Crunchy Apple Bite",
+   "category": "comedy",
+   "file": "comedy/crunchy_apple_bite.ogg",
+   "duration_ms": 1040,
+   "size_kb": 13.1,
+   "loop": false,
+   "tags": [
+    "eat",
+    "food",
+    "fruit",
+    "ತಿನ್ನು",
+    "ಊಟ",
+    "ಆಹಾರ",
+    "ಹಣ್ಣು"
+   ],
+   "sha256": "893d1c7d783710e0eeb62061888f08474f31fd16940d8b2c3334f598ce148bdd"
+  },
+  {
+   "id": "comedy_toilet_flush",
+   "name": "Toilet Flush",
+   "category": "comedy",
+   "file": "comedy/toilet_flush.ogg",
+   "duration_ms": 4010,
+   "size_kb": 36.3,
+   "loop": false,
+   "tags": [
+    "toilet",
+    "water",
+    "funny",
+    "ಶೌಚಾಲಯ",
+    "ನೀರು",
+    "ತಮಾಷೆ",
+    "ಹಾಸ್ಯ"
+   ],
+   "sha256": "97e798d86ca302ebd8a44c5713708e75fd768b83b9c8ecf3c53a965d4cf3cb2a"
+  },
+  {
+   "id": "comedy_duck_quack",
+   "name": "Duck Quack",
+   "category": "comedy",
+   "file": "comedy/duck_quack.ogg",
+   "duration_ms": 422,
+   "size_kb": 7.2,
+   "loop": false,
+   "tags": [
+    "duck",
+    "animal",
+    "funny",
+    "ಬಾತುಕೋಳಿ",
+    "ಪ್ರಾಣಿ",
+    "ತಮಾಷೆ",
+    "ಹಾಸ್ಯ"
+   ],
+   "sha256": "2947cad61f52e00b36acce3f7c2150cf5fa2e4398c6fced9b2e8db414f2524b5"
+  },
+  {
+   "id": "comedy_chicken_cluck",
+   "name": "Chicken Cluck",
+   "category": "comedy",
+   "file": "comedy/chicken_cluck.ogg",
+   "duration_ms": 686,
+   "size_kb": 9.2,
+   "loop": false,
+   "tags": [
+    "chicken",
+    "animal",
+    "funny",
+    "ಕೋಳಿ",
+    "ಪ್ರಾಣಿ",
+    "ತಮಾಷೆ",
+    "ಹಾಸ್ಯ"
+   ],
+   "sha256": "aa682a06fc57ede9e28944aea5c9814ef7ace9e144e832022f7489b44b6e44bc"
+  },
+  {
+   "id": "comedy_rooster_crow",
+   "name": "Rooster Crow",
+   "category": "comedy",
+   "file": "comedy/rooster_crow.ogg",
+   "duration_ms": 1946,
+   "size_kb": 18.7,
+   "loop": false,
+   "tags": [
+    "chicken",
+    "animal",
+    "morning",
+    "ಕೋಳಿ",
+    "ಪ್ರಾಣಿ",
+    "ಬೆಳಿಗ್ಗೆ"
+   ],
+   "sha256": "63f327d31e545f331e6947defbb09de77c92347d5e92b7b5ab381fa2e1b94ae2"
+  },
+  {
+   "id": "comedy_cow_moo",
+   "name": "Cow Moo",
+   "category": "comedy",
+   "file": "comedy/cow_moo.ogg",
+   "duration_ms": 3574,
+   "size_kb": 32.4,
+   "loop": false,
+   "tags": [
+    "cow",
+    "animal",
+    "ಹಸು",
+    "ಪ್ರಾಣಿ"
+   ],
+   "sha256": "010fa8585629ce4f21b8ee1f48448728300040cf44a6910fa07e44ad1db75f26"
+  },
+  {
+   "id": "comedy_goat_bleat",
+   "name": "Goat Bleat",
+   "category": "comedy",
+   "file": "comedy/goat_bleat.ogg",
+   "duration_ms": 1490,
+   "size_kb": 15.6,
+   "loop": false,
+   "tags": [
+    "goat",
+    "animal",
+    "funny",
+    "ಮೇಕೆ",
+    "ಪ್ರಾಣಿ",
+    "ತಮಾಷೆ",
+    "ಹಾಸ್ಯ"
+   ],
+   "sha256": "2e44682b170482eaf3eba05233c6bebbc42f68ffed3f65b6b76f899bc8ccebc6"
+  },
+  {
+   "id": "comedy_sheep_baa",
+   "name": "Sheep Baa",
+   "category": "comedy",
+   "file": "comedy/sheep_baa.ogg",
+   "duration_ms": 868,
+   "size_kb": 10.3,
+   "loop": false,
+   "tags": [
+    "sheep",
+    "animal",
+    "ಕುರಿ",
+    "ಪ್ರಾಣಿ"
+   ],
+   "sha256": "3692a05038d1c5939329b15b1ab45aa825883f8780d928cd6ccafc7caf7583b5"
+  },
+  {
+   "id": "comedy_pig_oink",
+   "name": "Pig Oink",
+   "category": "comedy",
+   "file": "comedy/pig_oink.ogg",
+   "duration_ms": 357,
+   "size_kb": 6.9,
+   "loop": false,
+   "tags": [
+    "pig",
+    "animal",
+    "funny",
+    "ಹಂದಿ",
+    "ಪ್ರಾಣಿ",
+    "ತಮಾಷೆ",
+    "ಹಾಸ್ಯ"
+   ],
+   "sha256": "c51d3e87578691639a8c1ec7e62c61f81c095e3ac10d293466eebb176279c899"
+  },
+  {
+   "id": "comedy_donkey_hee_haw",
+   "name": "Donkey Hee-Haw",
+   "category": "comedy",
+   "file": "comedy/donkey_hee_haw.ogg",
+   "duration_ms": 5686,
+   "size_kb": 49.6,
+   "loop": false,
+   "tags": [
+    "donkey",
+    "animal",
+    "funny",
+    "ಕತ್ತೆ",
+    "ಪ್ರಾಣಿ",
+    "ತಮಾಷೆ",
+    "ಹಾಸ್ಯ"
+   ],
+   "sha256": "0382460a640a044bddfcf5e6dd7233d3ffc89a3c2d4f606acf0cf1323d91aa38"
+  },
+  {
+   "id": "comedy_dog_bark",
+   "name": "Dog Bark",
+   "category": "comedy",
+   "file": "comedy/dog_bark.ogg",
+   "duration_ms": 470,
+   "size_kb": 7.2,
+   "loop": false,
+   "tags": [
+    "dog",
+    "animal",
+    "ನಾಯಿ",
+    "ಪ್ರಾಣಿ"
+   ],
+   "sha256": "aa5c17976627cd98d5075c59bf939a873b2f6d5eb8e89acd790977b7b5141ae8"
+  },
+  {
+   "id": "comedy_small_dog_yap",
+   "name": "Small Dog Yap",
+   "category": "comedy",
+   "file": "comedy/small_dog_yap.ogg",
+   "duration_ms": 601,
+   "size_kb": 8.4,
+   "loop": false,
+   "tags": [
+    "dog",
+    "animal",
+    "funny",
+    "ನಾಯಿ",
+    "ಪ್ರಾಣಿ",
+    "ತಮಾಷೆ",
+    "ಹಾಸ್ಯ"
+   ],
+   "sha256": "5dbe8396eb4ce4afdd4e540ab591124cb7010431beb3dc6a496c765eebe5300d"
+  },
+  {
+   "id": "comedy_puppy_whimper",
+   "name": "Puppy Whimper",
+   "category": "comedy",
+   "file": "comedy/puppy_whimper.ogg",
+   "duration_ms": 2188,
+   "size_kb": 21.3,
+   "loop": false,
+   "tags": [
+    "dog",
+    "animal",
+    "sad",
+    "ನಾಯಿ",
+    "ಪ್ರಾಣಿ",
+    "ದುಃಖ",
+    "ಬೇಸರ"
+   ],
+   "sha256": "0ab23f968c492a77b27c2ca5009a388a971bc031c5aeebbee1def856cf39303d"
+  },
+  {
+   "id": "comedy_cat_meow",
+   "name": "Cat Meow",
+   "category": "comedy",
+   "file": "comedy/cat_meow.ogg",
+   "duration_ms": 1656,
+   "size_kb": 18.0,
+   "loop": false,
+   "tags": [
+    "cat",
+    "animal",
+    "ಬೆಕ್ಕು",
+    "ಪ್ರಾಣಿ"
+   ],
+   "sha256": "0599f9626ba7eac91e363edb7ae7cda8baec88a6178a04538d429eb09417ea86"
+  },
+  {
+   "id": "comedy_frog_croak",
+   "name": "Frog Croak",
+   "category": "comedy",
+   "file": "comedy/frog_croak.ogg",
+   "duration_ms": 901,
+   "size_kb": 10.8,
+   "loop": false,
+   "tags": [
+    "frog",
+    "animal",
+    "funny",
+    "ಕಪ್ಪೆ",
+    "ಪ್ರಾಣಿ",
+    "ತಮಾಷೆ",
+    "ಹಾಸ್ಯ"
+   ],
+   "sha256": "5748e559df0c604e5104e510392936994391831ea820e3cddbded26d6356421b"
+  },
+  {
+   "id": "comedy_monkey_screech",
+   "name": "Monkey Screech",
+   "category": "comedy",
+   "file": "comedy/monkey_screech.ogg",
+   "duration_ms": 6063,
+   "size_kb": 54.8,
+   "loop": false,
+   "tags": [
+    "monkey",
+    "animal",
+    "funny",
+    "ಮಂಗ",
+    "ಕೋತಿ",
+    "ಪ್ರಾಣಿ",
+    "ತಮಾಷೆ",
+    "ಹಾಸ್ಯ"
+   ],
+   "sha256": "3985af802c99ea618178c026370bfb6fa9b0858bd4fcd8b50b47ea9f322bab6b"
+  },
+  {
+   "id": "comedy_elephant_trumpet",
+   "name": "Elephant Trumpet",
+   "category": "comedy",
+   "file": "comedy/elephant_trumpet.ogg",
+   "duration_ms": 1531,
+   "size_kb": 15.0,
+   "loop": false,
+   "tags": [
+    "elephant",
+    "animal",
+    "ಆನೆ",
+    "ಪ್ರಾಣಿ"
+   ],
+   "sha256": "282900fe80e1fd9d61d8cc8498da26ff2afa748a33cc30ec31edbfeb1370f21b"
+  },
+  {
+   "id": "comedy_horse_neigh",
+   "name": "Horse Neigh",
+   "category": "comedy",
+   "file": "comedy/horse_neigh.ogg",
+   "duration_ms": 2259,
+   "size_kb": 22.2,
+   "loop": false,
+   "tags": [
+    "horse",
+    "animal",
+    "ಕುದುರೆ",
+    "ಪ್ರಾಣಿ"
+   ],
+   "sha256": "03940cf8d7a3152b49a48efad2043a957bce5b10dc13e1decd69f35c396e23e2"
+  },
+  {
+   "id": "comedy_parrot_squawk",
+   "name": "Parrot Squawk",
+   "category": "comedy",
+   "file": "comedy/parrot_squawk.ogg",
+   "duration_ms": 2539,
+   "size_kb": 25.4,
+   "loop": false,
+   "tags": [
+    "bird",
+    "animal",
+    "funny",
+    "ಹಕ್ಕಿ",
+    "ಪಕ್ಷಿ",
+    "ಪ್ರಾಣಿ",
+    "ತಮಾಷೆ",
+    "ಹಾಸ್ಯ"
+   ],
+   "sha256": "4fee84c76af8f403b232db87e1705dfda0d0778ca3c4a91d83f0c1e6e9d461a8"
+  },
+  {
+   "id": "comedy_fly_buzz",
+   "name": "Fly Buzz",
+   "category": "comedy",
+   "file": "comedy/fly_buzz.ogg",
+   "duration_ms": 4052,
+   "size_kb": 37.9,
+   "loop": false,
+   "tags": [
+    "insect",
+    "funny",
+    "ಕೀಟ",
+    "ತಮಾಷೆ",
+    "ಹಾಸ್ಯ"
+   ],
+   "sha256": "04a8806291f0f55d783ab3f4b9939f3516086d6563c2da5e3d734a0c74653fe5"
+  },
+  {
+   "id": "comedy_mosquito_buzz",
+   "name": "Mosquito Buzz",
+   "category": "comedy",
+   "file": "comedy/mosquito_buzz.ogg",
+   "duration_ms": 5170,
+   "size_kb": 31.3,
+   "loop": false,
+   "tags": [
+    "insect",
+    "funny",
+    "ಕೀಟ",
+    "ತಮಾಷೆ",
+    "ಹಾಸ್ಯ"
+   ],
+   "sha256": "496d5393bbdce00dedea96348f5c8f5574d5d72dc014ec8b9f1b1eee2f20e12b"
+  },
+  {
+   "id": "comedy_car_horn_honk",
+   "name": "Car Horn Honk",
+   "category": "comedy",
+   "file": "comedy/car_horn_honk.ogg",
+   "duration_ms": 597,
+   "size_kb": 8.6,
+   "loop": false,
+   "tags": [
+    "car",
+    "horn",
+    "ಕಾರು",
+    "ಹಾರ್ನ್"
+   ],
+   "sha256": "174fd81be60c2b3cab93c4acc24a9515051a0d1c69953f1c62a008bc09358535"
+  },
+  {
+   "id": "comedy_losing_tune",
+   "name": "Losing Tune",
+   "category": "comedy",
+   "file": "comedy/losing_tune.ogg",
+   "duration_ms": 3421,
+   "size_kb": 29.5,
+   "loop": false,
+   "tags": [
+    "lose",
+    "sad",
+    "fail",
+    "ಸೋಲು",
+    "ದುಃಖ",
+    "ಬೇಸರ",
+    "ವಿಫಲ"
+   ],
+   "sha256": "44bd81e2cdd2801da96576d443bc7c85e004fd990961a4e4ace755514193c0d1"
+  },
+  {
+   "id": "comedy_retro_game_over",
+   "name": "Retro Game Over",
+   "category": "comedy",
+   "file": "comedy/retro_game_over.ogg",
+   "duration_ms": 1780,
+   "size_kb": 21.3,
+   "loop": false,
+   "tags": [
+    "lose",
+    "game",
+    "fail",
+    "ಸೋಲು",
+    "ಆಟ",
+    "ಗೇಮ್",
+    "ವಿಫಲ"
+   ],
+   "sha256": "3cb6386ffd67b03c07add55156b8af1d5eb0d12c811f311e14355f03f9b806ef"
+  },
+  {
+   "id": "comedy_retro_hurt",
+   "name": "Retro Hurt",
+   "category": "comedy",
+   "file": "comedy/retro_hurt.ogg",
+   "duration_ms": 275,
+   "size_kb": 5.6,
+   "loop": false,
+   "tags": [
+    "hurt",
+    "game",
+    "ನೋವು",
+    "ಆಟ",
+    "ಗೇಮ್"
+   ],
+   "sha256": "9401128cb28f48f945c40adca0900ad4447ce0abbef61303ee765b04192d77e5"
+  },
+  {
+   "id": "comedy_retro_jump",
+   "name": "Retro Jump",
+   "category": "comedy",
+   "file": "comedy/retro_jump.ogg",
+   "duration_ms": 357,
+   "size_kb": 6.6,
+   "loop": false,
+   "tags": [
+    "jump",
+    "game",
+    "ಜಿಗಿತ",
+    "ಆಟ",
+    "ಗೇಮ್"
+   ],
+   "sha256": "934f3b370f8a39af277e7e2fd2850a0acba1c3c78c68a95cd5a4bafd83197b36"
+  },
+  {
+   "id": "comedy_retro_double_jump",
+   "name": "Retro Double Jump",
+   "category": "comedy",
+   "file": "comedy/retro_double_jump.ogg",
+   "duration_ms": 454,
+   "size_kb": 7.0,
+   "loop": false,
+   "tags": [
+    "jump",
+    "game",
+    "ಜಿಗಿತ",
+    "ಆಟ",
+    "ಗೇಮ್"
+   ],
+   "sha256": "c65fac2ab447acca8f0bd8999028ec15c7d0e6cad92beced86abc1b4cb8731d5"
+  },
+  {
+   "id": "comedy_retro_teleport",
+   "name": "Retro Teleport",
+   "category": "comedy",
+   "file": "comedy/retro_teleport.ogg",
+   "duration_ms": 926,
+   "size_kb": 11.4,
+   "loop": false,
+   "tags": [
+    "game",
+    "disappear",
+    "transition",
+    "ಆಟ",
+    "ಗೇಮ್"
+   ],
+   "sha256": "23bd5d7bd26bf351f1d00227238832a3f28704ec58e6943a63dc83c9e1c80ab8"
+  },
+  {
+   "id": "comedy_retro_footstep",
+   "name": "Retro Footstep",
+   "category": "comedy",
+   "file": "comedy/retro_footstep.ogg",
+   "duration_ms": 194,
+   "size_kb": 4.9,
+   "loop": false,
+   "tags": [
+    "walk",
+    "game",
+    "ನಡಿಗೆ",
+    "ಹೆಜ್ಜೆ",
+    "ಆಟ",
+    "ಗೇಮ್"
+   ],
+   "sha256": "f508a1af8d794c464a8cb3807f3bc57d24ccb99b0457cb4484f287f57041bac5"
+  },
+  {
+   "id": "comedy_small_splash",
+   "name": "Small Splash",
+   "category": "comedy",
+   "file": "comedy/small_splash.ogg",
+   "duration_ms": 566,
+   "size_kb": 8.4,
+   "loop": false,
+   "tags": [
+    "water",
+    "splash",
+    "ನೀರು"
+   ],
+   "sha256": "70791fdecf39bc1561530014f9bedc01af0221ed8f413b0c2bb2e97e23bb5d33"
+  },
+  {
+   "id": "comedy_big_splash",
+   "name": "Big Splash",
+   "category": "comedy",
+   "file": "comedy/big_splash.ogg",
+   "duration_ms": 1332,
+   "size_kb": 15.6,
+   "loop": false,
+   "tags": [
+    "water",
+    "splash",
+    "fall",
+    "ನೀರು",
+    "ಬೀಳು"
+   ],
+   "sha256": "7be2c1072fe59f44ead46d233ea5be5a5fd97390ce37aaa875da82aedf2987e3"
+  },
+  {
+   "id": "comedy_suck_and_pop",
+   "name": "Suck And Pop",
+   "category": "comedy",
+   "file": "comedy/suck_and_pop.ogg",
+   "duration_ms": 632,
+   "size_kb": 8.5,
+   "loop": false,
+   "tags": [
+    "pop",
+    "disappear",
+    "transition"
+   ],
+   "sha256": "94a9a901d1a9bfbc779f8c77b0c764b3500bdcbcb700a1b528ee90ede4d24002"
+  },
+  {
+   "id": "comedy_magic_pop_in",
+   "name": "Magic Pop In",
+   "category": "comedy",
+   "file": "comedy/magic_pop_in.ogg",
+   "duration_ms": 1217,
+   "size_kb": 13.5,
+   "loop": false,
+   "tags": [
+    "magic",
+    "pop",
+    "appear",
+    "transition",
+    "ಮ್ಯಾಜಿಕ್",
+    "ಜಾದೂ",
+    "ಕಾಣಿಸು"
+   ],
+   "sha256": "959082a3a6ea3bbd40d3cdbc2152cdca479d1830aa67bb34ceb25cfd4e6657ad"
+  },
+  {
+   "id": "comedy_drum_roll",
+   "name": "Drum Roll",
+   "category": "comedy",
+   "file": "comedy/drum_roll.ogg",
+   "duration_ms": 3026,
+   "size_kb": 27.3,
+   "loop": false,
+   "tags": [
+    "drum",
+    "wait",
+    "surprise",
+    "ಡ್ರಮ್",
+    "ಕಾಯಿರಿ",
+    "ಆಶ್ಚರ್ಯ"
+   ],
+   "sha256": "aa12589166dcf7c97e78750a3ab2f113dd5d7149a9c53cbbb81096cbd4d70690"
+  },
+  {
+   "id": "comedy_pinball_machine",
+   "name": "Pinball Machine",
+   "category": "comedy",
+   "file": "comedy/pinball_machine.ogg",
+   "duration_ms": 5970,
+   "size_kb": 52.8,
+   "loop": false,
+   "tags": [
+    "game",
+    "funny",
+    "ಆಟ",
+    "ಗೇಮ್",
+    "ತಮಾಷೆ",
+    "ಹಾಸ್ಯ"
+   ],
+   "sha256": "a810da0308098f8e0ea46e34686097d76ceec521ea0c034e82a2d8f3fe04da27"
+  },
+  {
+   "id": "comedy_wind_up_toy",
+   "name": "Wind-Up Toy",
+   "category": "comedy",
+   "file": "comedy/wind_up_toy.ogg",
+   "duration_ms": 2700,
+   "size_kb": 29.1,
+   "loop": false,
+   "tags": [
+    "toy",
+    "funny",
+    "ಆಟಿಕೆ",
+    "ತಮಾಷೆ",
+    "ಹಾಸ್ಯ"
+   ],
+   "sha256": "98d224f1b110d1f210707845f6bc6ed3acdacf3bcd0f5af8e100a663fe53d970"
+  },
+  {
+   "id": "comedy_bowling_strike",
+   "name": "Bowling Strike",
+   "category": "comedy",
+   "file": "comedy/bowling_strike.ogg",
+   "duration_ms": 2514,
+   "size_kb": 25.0,
+   "loop": false,
+   "tags": [
+    "ball",
+    "game",
+    "win",
+    "ಚೆಂಡು",
+    "ಆಟ",
+    "ಗೇಮ್",
+    "ಗೆಲುವು"
+   ],
+   "sha256": "c69c2da9f6a587caa6879b585499cfaa8fc5b52e4df3a46b51011a072848fe9e"
+  },
+  {
+   "id": "comedy_measuring_tape_snap",
+   "name": "Measuring Tape Snap",
+   "category": "comedy",
+   "file": "comedy/measuring_tape_snap.ogg",
+   "duration_ms": 758,
+   "size_kb": 10.2,
+   "loop": false,
+   "tags": [
+    "snap",
+    "funny",
+    "ತಮಾಷೆ",
+    "ಹಾಸ್ಯ"
+   ],
+   "sha256": "8bc7c569e3dea3c86ff84be0af303e849e44860c180b952aaf3863443d3db407"
+  },
+  {
+   "id": "comedy_slot_machine",
+   "name": "Slot Machine",
+   "category": "comedy",
+   "file": "comedy/slot_machine.ogg",
+   "duration_ms": 4040,
+   "size_kb": 38.7,
+   "loop": false,
+   "tags": [
+    "money",
+    "game",
+    "win",
+    "ಹಣ",
+    "ದುಡ್ಡು",
+    "ಆಟ",
+    "ಗೇಮ್",
+    "ಗೆಲುವು"
+   ],
+   "sha256": "c6d458a7b22a2ad634439e7b5e059c9c64b611293adc24b90b9e16f547461da0"
+  },
+  {
+   "id": "comedy_plate_break",
+   "name": "Plate Break",
+   "category": "comedy",
+   "file": "comedy/plate_break.ogg",
+   "duration_ms": 1111,
+   "size_kb": 13.6,
+   "loop": false,
+   "tags": [
+    "break",
+    "kitchen",
+    "ಒಡೆಯು",
+    "ಅಡುಗೆಮನೆ"
+   ],
+   "sha256": "ba0e2745cb5eea1fe1fb7e4a990edffef544a03ecc66d198715ac8a0e51cb273"
+  },
+  {
+   "id": "comedy_playful_tune_loop",
+   "name": "Playful Tune Loop",
+   "category": "comedy",
+   "file": "comedy/playful_tune_loop.ogg",
+   "duration_ms": 16000,
+   "size_kb": 137.2,
+   "loop": true,
+   "tags": [
+    "music",
+    "funny",
+    "happy",
+    "ಸಂಗೀತ",
+    "ತಮಾಷೆ",
+    "ಹಾಸ್ಯ",
+    "ಸಂತೋಷ",
+    "ಖುಷಿ"
+   ],
+   "sha256": "ebb3460e3883c1b653ad5fb3b88ce5db4ff28d6f46a2da7d15d6274b4efdf87b"
+  },
+  {
+   "id": "horror_dark_drone",
+   "name": "Dark Drone",
+   "category": "horror",
+   "file": "horror/dark_drone.ogg",
+   "duration_ms": 8648,
+   "size_kb": 25.1,
+   "loop": false,
+   "tags": [
+    "drone",
+    "dark",
+    "horror",
+    "ಕತ್ತಲೆ",
+    "ಭಯಾನಕ"
+   ],
+   "sha256": "c8dd74cf54d361a068e2ee7f1e8ed441e6b3b0063a13b29d4faa81ff451f438f"
+  },
+  {
+   "id": "horror_dark_metal_swell",
+   "name": "Dark Metal Swell",
+   "category": "horror",
+   "file": "horror/dark_metal_swell.ogg",
+   "duration_ms": 5867,
+   "size_kb": 51.3,
+   "loop": false,
+   "tags": [
+    "dark",
+    "horror",
+    "tension",
+    "ಕತ್ತಲೆ",
+    "ಭಯಾನಕ"
+   ],
+   "sha256": "3c0246702c9aebb422551c92c89692bbce1af77a9710858188755ee2c9e54967"
+  },
+  {
+   "id": "horror_dark_reverse_swell",
+   "name": "Dark Reverse Swell",
+   "category": "horror",
+   "file": "horror/dark_reverse_swell.ogg",
+   "duration_ms": 919,
+   "size_kb": 9.6,
+   "loop": false,
+   "tags": [
+    "reverse",
+    "horror",
+    "tension",
+    "ಭಯಾನಕ"
+   ],
+   "sha256": "49e9540034d1726ea7685a098df0cb691bb4584cbd5640eb0731a11eba0f5bd3"
+  },
+  {
+   "id": "horror_earthquake_rumble_loop",
+   "name": "Earthquake Rumble Loop",
+   "category": "horror",
+   "file": "horror/earthquake_rumble_loop.ogg",
+   "duration_ms": 2000,
+   "size_kb": 22.9,
+   "loop": true,
+   "tags": [
+    "rumble",
+    "earthquake",
+    "ಭೂಕಂಪ"
+   ],
+   "sha256": "11a11951b89baeda27feb35f2e055d60c4f03e91e224bcd1ce3187a9c0e86b26"
+  },
+  {
+   "id": "horror_rumble_hit",
+   "name": "Rumble Hit",
+   "category": "horror",
+   "file": "horror/rumble_hit.ogg",
+   "duration_ms": 1386,
+   "size_kb": 16.7,
+   "loop": false,
+   "tags": [
+    "rumble",
+    "hit",
+    "ಹೊಡೆತ"
+   ],
+   "sha256": "7e05b2e72ed934ae95b270f0035aabbe18412b1520a8a71cbc2327b2e925e4a9"
+  },
+  {
+   "id": "horror_low_rumble_impact",
+   "name": "Low Rumble Impact",
+   "category": "horror",
+   "file": "horror/low_rumble_impact.ogg",
+   "duration_ms": 989,
+   "size_kb": 12.5,
+   "loop": false,
+   "tags": [
+    "rumble",
+    "hit",
+    "ಹೊಡೆತ"
+   ],
+   "sha256": "6e76030b68b25dab2f6eaa1807b4e0afd34519b610648fab762910216f2d2394"
+  },
+  {
+   "id": "horror_dark_riser",
+   "name": "Dark Riser",
+   "category": "horror",
+   "file": "horror/dark_riser.ogg",
+   "duration_ms": 947,
+   "size_kb": 11.0,
+   "loop": false,
+   "tags": [
+    "riser",
+    "tension",
+    "horror",
+    "ಭಯಾನಕ"
+   ],
+   "sha256": "3ad75ab407f41c1332be783e7abf286429a2397b7c51a62ef8b4dc3d7a1dd694"
+  },
+  {
+   "id": "horror_tension_riser",
+   "name": "Tension Riser",
+   "category": "horror",
+   "file": "horror/tension_riser.ogg",
+   "duration_ms": 2800,
+   "size_kb": 24.2,
+   "loop": false,
+   "tags": [
+    "riser",
+    "tension"
+   ],
+   "sha256": "86643520234746c541b30eaf7f4eaf2218b9acd0e6224ab493af4ff23bd034a3"
+  },
+  {
+   "id": "horror_endless_tension_riser",
+   "name": "Endless Tension Riser",
+   "category": "horror",
+   "file": "horror/endless_tension_riser.ogg",
+   "duration_ms": 3708,
+   "size_kb": 26.6,
+   "loop": false,
+   "tags": [
+    "riser",
+    "tension"
+   ],
+   "sha256": "bac9d70745444848831563e8280c35ff7c29a74baa3c3cf3295cbabdda6a3239"
+  },
+  {
+   "id": "horror_drum_tension_rise",
+   "name": "Drum Tension Rise",
+   "category": "horror",
+   "file": "horror/drum_tension_rise.ogg",
+   "duration_ms": 4014,
+   "size_kb": 35.7,
+   "loop": false,
+   "tags": [
+    "riser",
+    "tension",
+    "drum",
+    "ಡ್ರಮ್"
+   ],
+   "sha256": "8801227932f4ac4783fb9829ecc146a98bc6105f0a67bb538d9dc6e847dd79b7"
+  },
+  {
+   "id": "horror_backwards_door_riser",
+   "name": "Backwards Door Riser",
+   "category": "horror",
+   "file": "horror/backwards_door_riser.ogg",
+   "duration_ms": 1199,
+   "size_kb": 13.0,
+   "loop": false,
+   "tags": [
+    "riser",
+    "reverse",
+    "door",
+    "ಬಾಗಿಲು"
+   ],
+   "sha256": "cfbfa04a50dce8638b429bbe8b5f5a2513843ce2ebecaea656098f98d99d19b0"
+  },
+  {
+   "id": "horror_reverse_whoosh_rise",
+   "name": "Reverse Whoosh Rise",
+   "category": "horror",
+   "file": "horror/reverse_whoosh_rise.ogg",
+   "duration_ms": 1489,
+   "size_kb": 12.8,
+   "loop": false,
+   "tags": [
+    "riser",
+    "reverse"
+   ],
+   "sha256": "b3e05da2010a0a88b2c720ff662ef9afea99568aabf2f40585d0beea19bee155"
+  },
+  {
+   "id": "horror_sub_bass_swell",
+   "name": "Sub Bass Swell",
+   "category": "horror",
+   "file": "horror/sub_bass_swell.ogg",
+   "duration_ms": 2837,
+   "size_kb": 17.3,
+   "loop": false,
+   "tags": [
+    "tension",
+    "dark",
+    "ಕತ್ತಲೆ"
+   ],
+   "sha256": "50c353b3b3a52a6b722c54231dcf473554091fcb49dfe6f48710e0170dec5448"
+  },
+  {
+   "id": "horror_endless_falling_tone",
+   "name": "Endless Falling Tone",
+   "category": "horror",
+   "file": "horror/endless_falling_tone.ogg",
+   "duration_ms": 4066,
+   "size_kb": 27.3,
+   "loop": false,
+   "tags": [
+    "fall",
+    "tension",
+    "horror",
+    "ಬೀಳು",
+    "ಭಯಾನಕ"
+   ],
+   "sha256": "bcd1d58e51bf2d06a969774dfe7056f4aa5fe3bbd298df14dedb33d32aacf854"
+  },
+  {
+   "id": "horror_reveal_sting",
+   "name": "Reveal Sting",
+   "category": "horror",
+   "file": "horror/reveal_sting.ogg",
+   "duration_ms": 884,
+   "size_kb": 8.9,
+   "loop": false,
+   "tags": [
+    "sting",
+    "shock",
+    "surprise",
+    "ಆಘಾತ",
+    "ಶಾಕ್",
+    "ಆಶ್ಚರ್ಯ"
+   ],
+   "sha256": "9d3fa12a9851a46fa91247b4605c97a79c2f70cc2e279c754be7f3484733ad00"
+  },
+  {
+   "id": "horror_suck_and_hit",
+   "name": "Suck And Hit",
+   "category": "horror",
+   "file": "horror/suck_and_hit.ogg",
+   "duration_ms": 1001,
+   "size_kb": 10.4,
+   "loop": false,
+   "tags": [
+    "shock",
+    "hit",
+    "horror",
+    "ಆಘಾತ",
+    "ಶಾಕ್",
+    "ಹೊಡೆತ",
+    "ಭಯಾನಕ"
+   ],
+   "sha256": "551425e823676dc2233470d6f0da421d0e5f228ecd4d19a6be3a0d17a7450d6d"
+  },
+  {
+   "id": "horror_punchy_slam",
+   "name": "Punchy Slam",
+   "category": "horror",
+   "file": "horror/punchy_slam.ogg",
+   "duration_ms": 505,
+   "size_kb": 7.0,
+   "loop": false,
+   "tags": [
+    "shock",
+    "hit",
+    "ಆಘಾತ",
+    "ಶಾಕ್",
+    "ಹೊಡೆತ"
+   ],
+   "sha256": "f5c6043b781d7a57555e5c9620b2e3ef428b1bc191d42a58b15a3425f6658aee"
+  },
+  {
+   "id": "horror_dark_door_slam",
+   "name": "Dark Door Slam",
+   "category": "horror",
+   "file": "horror/dark_door_slam.ogg",
+   "duration_ms": 547,
+   "size_kb": 7.9,
+   "loop": false,
+   "tags": [
+    "door",
+    "shock",
+    "hit",
+    "ಬಾಗಿಲು",
+    "ಆಘಾತ",
+    "ಶಾಕ್",
+    "ಹೊಡೆತ"
+   ],
+   "sha256": "f11cb49730ccabd997fa1cf00804eb5ceab4686df507571d0556dd285d6d56d4"
+  },
+  {
+   "id": "horror_heavy_door_slam",
+   "name": "Heavy Door Slam",
+   "category": "horror",
+   "file": "horror/heavy_door_slam.ogg",
+   "duration_ms": 733,
+   "size_kb": 9.6,
+   "loop": false,
+   "tags": [
+    "door",
+    "shock",
+    "ಬಾಗಿಲು",
+    "ಆಘಾತ",
+    "ಶಾಕ್"
+   ],
+   "sha256": "f3178529251fa26d9bc4e81b606216f0c14b5a0fb87388155c009ae275bc0e11"
+  },
+  {
+   "id": "horror_door_slam_in_hall",
+   "name": "Door Slam In Hall",
+   "category": "horror",
+   "file": "horror/door_slam_in_hall.ogg",
+   "duration_ms": 2662,
+   "size_kb": 25.0,
+   "loop": false,
+   "tags": [
+    "door",
+    "shock",
+    "horror",
+    "ಬಾಗಿಲು",
+    "ಆಘಾತ",
+    "ಶಾಕ್",
+    "ಭಯಾನಕ"
+   ],
+   "sha256": "56d629f2bda9cc3f06dcdea61d98cde1e690a49877d55e978a5e208776bb4c6f"
+  },
+  {
+   "id": "horror_creaking_door",
+   "name": "Creaking Door",
+   "category": "horror",
+   "file": "horror/creaking_door.ogg",
+   "duration_ms": 863,
+   "size_kb": 10.4,
+   "loop": false,
+   "tags": [
+    "door",
+    "horror",
+    "ಬಾಗಿಲು",
+    "ಭಯಾನಕ"
+   ],
+   "sha256": "5175b4ba1cee019c070f544a7481a4e9765c279d3e5a82e6abcfc0d21c17bd63"
+  },
+  {
+   "id": "horror_creaking_floor",
+   "name": "Creaking Floor",
+   "category": "horror",
+   "file": "horror/creaking_floor.ogg",
+   "duration_ms": 984,
+   "size_kb": 11.7,
+   "loop": false,
+   "tags": [
+    "walk",
+    "horror",
+    "house",
+    "ನಡಿಗೆ",
+    "ಹೆಜ್ಜೆ",
+    "ಭಯಾನಕ",
+    "ಮನೆ"
+   ],
+   "sha256": "28353776dc7f4af198f5c561668665dd77327faedf9e20a3f855d42deb2e72b9"
+  },
+  {
+   "id": "horror_creaking_swing",
+   "name": "Creaking Swing",
+   "category": "horror",
+   "file": "horror/creaking_swing.ogg",
+   "duration_ms": 6122,
+   "size_kb": 55.0,
+   "loop": false,
+   "tags": [
+    "horror",
+    "ಭಯಾನಕ"
+   ],
+   "sha256": "82304be5f396f1c415b0925fdebce18b1bace3925d151799ba8bc262851234f4"
+  },
+  {
+   "id": "horror_creaking_bed",
+   "name": "Creaking Bed",
+   "category": "horror",
+   "file": "horror/creaking_bed.ogg",
+   "duration_ms": 4043,
+   "size_kb": 37.4,
+   "loop": false,
+   "tags": [
+    "horror",
+    "ಭಯಾನಕ"
+   ],
+   "sha256": "cb06f436ce95be93d3b2e9a071b94fa20517af06fae9835635d4526c052aa539"
+  },
+  {
+   "id": "horror_metal_gate_slam",
+   "name": "Metal Gate Slam",
+   "category": "horror",
+   "file": "horror/metal_gate_slam.ogg",
+   "duration_ms": 1848,
+   "size_kb": 18.0,
+   "loop": false,
+   "tags": [
+    "door",
+    "horror",
+    "ಬಾಗಿಲು",
+    "ಭಯಾನಕ"
+   ],
+   "sha256": "6fc4f4ecc7bcb361f70d6f9e398bddebe8670669d9af4213f5f6961735b4c430"
+  },
+  {
+   "id": "horror_chain_rattle",
+   "name": "Chain Rattle",
+   "category": "horror",
+   "file": "horror/chain_rattle.ogg",
+   "duration_ms": 1744,
+   "size_kb": 19.0,
+   "loop": false,
+   "tags": [
+    "chain",
+    "horror",
+    "ಸರಪಳಿ",
+    "ಭಯಾನಕ"
+   ],
+   "sha256": "e1fc103242eb43d13e367eba3bc66a8d600c58dfd390f9013d6a02eab685ede9"
+  },
+  {
+   "id": "horror_knock_on_door",
+   "name": "Knock On Door",
+   "category": "horror",
+   "file": "horror/knock_on_door.ogg",
+   "duration_ms": 337,
+   "size_kb": 6.2,
+   "loop": false,
+   "tags": [
+    "door",
+    "knock",
+    "ಬಾಗಿಲು"
+   ],
+   "sha256": "cf62791f645d3ecb3fbd27517eed9590bfb6d92ac2312a9b445a1d1ec2625578"
+  },
+  {
+   "id": "horror_three_door_knocks",
+   "name": "Three Door Knocks",
+   "category": "horror",
+   "file": "horror/three_door_knocks.ogg",
+   "duration_ms": 674,
+   "size_kb": 9.0,
+   "loop": false,
+   "tags": [
+    "door",
+    "knock",
+    "ಬಾಗಿಲು"
+   ],
+   "sha256": "46f8dba04bc35bb7a98935f67e5a293ecac0608796b4bb24538e60b1bee3252a"
+  },
+  {
+   "id": "horror_close_heartbeat",
+   "name": "Close Heartbeat",
+   "category": "horror",
+   "file": "horror/close_heartbeat.ogg",
+   "duration_ms": 3455,
+   "size_kb": 30.1,
+   "loop": false,
+   "tags": [
+    "heartbeat",
+    "fear",
+    "heart",
+    "ಹೃದಯ ಬಡಿತ",
+    "ಭಯ",
+    "ಹೆದರಿಕೆ",
+    "ಹೃದಯ"
+   ],
+   "sha256": "e5def10812aea6af7df4474e6bbdc921a75658bd81b113a2c001a3aade826641"
+  },
+  {
+   "id": "horror_heartbeat_loop",
+   "name": "Heartbeat Loop",
+   "category": "horror",
+   "file": "horror/heartbeat_loop.ogg",
+   "duration_ms": 1000,
+   "size_kb": 11.6,
+   "loop": true,
+   "tags": [
+    "heartbeat",
+    "fear",
+    "heart",
+    "ಹೃದಯ ಬಡಿತ",
+    "ಭಯ",
+    "ಹೆದರಿಕೆ",
+    "ಹೃದಯ"
+   ],
+   "sha256": "a9a23fe748ee91d2777db035bb988f54d84ef1bc0c5a84cbbf3835a6174b9f1a"
+  },
+  {
+   "id": "horror_panting_breath",
+   "name": "Panting Breath",
+   "category": "horror",
+   "file": "horror/panting_breath.ogg",
+   "duration_ms": 6063,
+   "size_kb": 53.8,
+   "loop": false,
+   "tags": [
+    "breath",
+    "fear",
+    "run",
+    "ಉಸಿರು",
+    "ಭಯ",
+    "ಹೆದರಿಕೆ",
+    "ಓಡು"
+   ],
+   "sha256": "df8d3f43179f9b7d0613691a81753ddd572f2609d68f4a000831b1d49fff09d1"
+  },
+  {
+   "id": "horror_fearful_scream",
+   "name": "Fearful Scream",
+   "category": "horror",
+   "file": "horror/fearful_scream.ogg",
+   "duration_ms": 1670,
+   "size_kb": 17.7,
+   "loop": false,
+   "tags": [
+    "scream",
+    "fear",
+    "horror",
+    "ಕಿರುಚು",
+    "ಭಯ",
+    "ಹೆದರಿಕೆ",
+    "ಭಯಾನಕ"
+   ],
+   "sha256": "f5ab012e139edcce10909d74b835172e3eb8c9e2d13349048126746829025fa1"
+  },
+  {
+   "id": "horror_evil_laugh",
+   "name": "Evil Laugh",
+   "category": "horror",
+   "file": "horror/evil_laugh.ogg",
+   "duration_ms": 7084,
+   "size_kb": 60.6,
+   "loop": false,
+   "tags": [
+    "laugh",
+    "evil",
+    "horror",
+    "ನಗು",
+    "ದುಷ್ಟ",
+    "ಭಯಾನಕ"
+   ],
+   "sha256": "39eea4e17f9ef50336b91d081ad8ca732ec9f99341babe6513f8106d8dfdccbe"
+  },
+  {
+   "id": "horror_ghost_passing_by",
+   "name": "Ghost Passing By",
+   "category": "horror",
+   "file": "horror/ghost_passing_by.ogg",
+   "duration_ms": 6124,
+   "size_kb": 52.8,
+   "loop": false,
+   "tags": [
+    "ghost",
+    "horror",
+    "ದೆವ್ವ",
+    "ಭೂತ",
+    "ಭಯಾನಕ"
+   ],
+   "sha256": "c051cdf3b741dd5b23f8351a014576bf4002092206cd7f6caf2a1d2537f6d29f"
+  },
+  {
+   "id": "horror_monster_growl",
+   "name": "Monster Growl",
+   "category": "horror",
+   "file": "horror/monster_growl.ogg",
+   "duration_ms": 3341,
+   "size_kb": 28.6,
+   "loop": false,
+   "tags": [
+    "monster",
+    "horror",
+    "ರಾಕ್ಷಸ",
+    "ಭಯಾನಕ"
+   ],
+   "sha256": "2711e7af81534811d7e43e856797c9c51c795d49b800a8db2c2d8851b3ab20c4"
+  },
+  {
+   "id": "horror_zombie_groan",
+   "name": "Zombie Groan",
+   "category": "horror",
+   "file": "horror/zombie_groan.ogg",
+   "duration_ms": 4827,
+   "size_kb": 41.5,
+   "loop": false,
+   "tags": [
+    "zombie",
+    "horror",
+    "ಭಯಾನಕ"
+   ],
+   "sha256": "3ea60899fff5c589073a294c206c71e958381370468ec4b9aea8bd1827ae266e"
+  },
+  {
+   "id": "horror_zombie_horde",
+   "name": "Zombie Horde",
+   "category": "horror",
+   "file": "horror/zombie_horde.ogg",
+   "duration_ms": 6361,
+   "size_kb": 54.3,
+   "loop": false,
+   "tags": [
+    "zombie",
+    "horror",
+    "ಭಯಾನಕ"
+   ],
+   "sha256": "b1fc260e6df46724ac8776305178cac9822f33f3d6fa8577b378734fe7974f89"
+  },
+  {
+   "id": "horror_werewolf_howl",
+   "name": "Werewolf Howl",
+   "category": "horror",
+   "file": "horror/werewolf_howl.ogg",
+   "duration_ms": 7636,
+   "size_kb": 60.9,
+   "loop": false,
+   "tags": [
+    "wolf",
+    "horror",
+    "night",
+    "ತೋಳ",
+    "ಭಯಾನಕ",
+    "ರಾತ್ರಿ"
+   ],
+   "sha256": "2efb01c92f711ab191d952848c0273665f7bdbedc1d28869eb266b2644e7caf4"
+  },
+  {
+   "id": "horror_alien_growl",
+   "name": "Alien Growl",
+   "category": "horror",
+   "file": "horror/alien_growl.ogg",
+   "duration_ms": 2130,
+   "size_kb": 19.4,
+   "loop": false,
+   "tags": [
+    "monster",
+    "horror",
+    "ರಾಕ್ಷಸ",
+    "ಭಯಾನಕ"
+   ],
+   "sha256": "d237d68633b243aaae79dd6fc9f4da6694482a68e075565fcef7256286ce17e3"
+  },
+  {
+   "id": "horror_goblin_cackle",
+   "name": "Goblin Cackle",
+   "category": "horror",
+   "file": "horror/goblin_cackle.ogg",
+   "duration_ms": 2238,
+   "size_kb": 22.2,
+   "loop": false,
+   "tags": [
+    "laugh",
+    "evil",
+    "horror",
+    "ನಗು",
+    "ದುಷ್ಟ",
+    "ಭಯಾನಕ"
+   ],
+   "sha256": "d4c35021554a1a4108d3d459ca385561d4ec4df880af0a4cb7b1efd678be8163"
+  },
+  {
+   "id": "horror_goblin_shriek",
+   "name": "Goblin Shriek",
+   "category": "horror",
+   "file": "horror/goblin_shriek.ogg",
+   "duration_ms": 1562,
+   "size_kb": 16.4,
+   "loop": false,
+   "tags": [
+    "scream",
+    "monster",
+    "horror",
+    "ಕಿರುಚು",
+    "ರಾಕ್ಷಸ",
+    "ಭಯಾನಕ"
+   ],
+   "sha256": "4c6ba692d48c96198d4db46f46c7eea8377144dc66df36a87f0488b6112e628f"
+  },
+  {
+   "id": "horror_giant_footsteps",
+   "name": "Giant Footsteps",
+   "category": "horror",
+   "file": "horror/giant_footsteps.ogg",
+   "duration_ms": 5634,
+   "size_kb": 48.5,
+   "loop": false,
+   "tags": [
+    "walk",
+    "monster",
+    "horror",
+    "ನಡಿಗೆ",
+    "ಹೆಜ್ಜೆ",
+    "ರಾಕ್ಷಸ",
+    "ಭಯಾನಕ"
+   ],
+   "sha256": "954118c11e371f1425816bc9f0a2a301e84a4959cc7e7e8bdd0f497f0c54c6c5"
+  },
+  {
+   "id": "horror_dog_growl",
+   "name": "Dog Growl",
+   "category": "horror",
+   "file": "horror/dog_growl.ogg",
+   "duration_ms": 2526,
+   "size_kb": 21.2,
+   "loop": false,
+   "tags": [
+    "dog",
+    "fear",
+    "animal",
+    "ನಾಯಿ",
+    "ಭಯ",
+    "ಹೆದರಿಕೆ",
+    "ಪ್ರಾಣಿ"
+   ],
+   "sha256": "65c7c55d1e67766c0d5d5aa857c1b2f0e9f2d00e0da97a114e73b8cdfc85d085"
+  },
+  {
+   "id": "horror_bear_growl",
+   "name": "Bear Growl",
+   "category": "horror",
+   "file": "horror/bear_growl.ogg",
+   "duration_ms": 5962,
+   "size_kb": 51.3,
+   "loop": false,
+   "tags": [
+    "bear",
+    "fear",
+    "animal",
+    "ಕರಡಿ",
+    "ಭಯ",
+    "ಹೆದರಿಕೆ",
+    "ಪ್ರಾಣಿ"
+   ],
+   "sha256": "92ee9e4adcca8c49d7843de55d42f8bf5a0a6475b8d8218ef77648330c53e6a1"
+  },
+  {
+   "id": "horror_lion_roar",
+   "name": "Lion Roar",
+   "category": "horror",
+   "file": "horror/lion_roar.ogg",
+   "duration_ms": 1987,
+   "size_kb": 17.7,
+   "loop": false,
+   "tags": [
+    "lion",
+    "fear",
+    "animal",
+    "ಸಿಂಹ",
+    "ಭಯ",
+    "ಹೆದರಿಕೆ",
+    "ಪ್ರಾಣಿ"
+   ],
+   "sha256": "daa6f990437b183de3a31880983067dcb78fa3cbca4276cfccbd389117d708ad"
+  },
+  {
+   "id": "horror_wolf_howl",
+   "name": "Wolf Howl",
+   "category": "horror",
+   "file": "horror/wolf_howl.ogg",
+   "duration_ms": 4471,
+   "size_kb": 36.3,
+   "loop": false,
+   "tags": [
+    "wolf",
+    "night",
+    "horror",
+    "ತೋಳ",
+    "ರಾತ್ರಿ",
+    "ಭಯಾನಕ"
+   ],
+   "sha256": "d3d4300bf53a34d5860f801edbddea16e07154a701f52b7cac40dadf46c6c6a8"
+  },
+  {
+   "id": "horror_owl_hoot",
+   "name": "Owl Hoot",
+   "category": "horror",
+   "file": "horror/owl_hoot.ogg",
+   "duration_ms": 1131,
+   "size_kb": 12.3,
+   "loop": false,
+   "tags": [
+    "owl",
+    "night",
+    "ಗೂಬೆ",
+    "ರಾತ್ರಿ"
+   ],
+   "sha256": "cc97ff1aa5e2886e814f146d86bcd68fc2040a6ebb6afcef55315cb8478a2a36"
+  },
+  {
+   "id": "horror_crow_caw",
+   "name": "Crow Caw",
+   "category": "horror",
+   "file": "horror/crow_caw.ogg",
+   "duration_ms": 405,
+   "size_kb": 7.3,
+   "loop": false,
+   "tags": [
+    "crow",
+    "bird",
+    "horror",
+    "ಕಾಗೆ",
+    "ಹಕ್ಕಿ",
+    "ಪಕ್ಷಿ",
+    "ಭಯಾನಕ"
+   ],
+   "sha256": "c93a2dc29fbdc40ecb846c0b02b4c550bcf219168b59cefcd79af453138eb276"
+  },
+  {
+   "id": "horror_cat_hiss",
+   "name": "Cat Hiss",
+   "category": "horror",
+   "file": "horror/cat_hiss.ogg",
+   "duration_ms": 1428,
+   "size_kb": 15.0,
+   "loop": false,
+   "tags": [
+    "cat",
+    "fear",
+    "animal",
+    "ಬೆಕ್ಕು",
+    "ಭಯ",
+    "ಹೆದರಿಕೆ",
+    "ಪ್ರಾಣಿ"
+   ],
+   "sha256": "ff14100eb9eecd957263f4cb2d6cfc1b5b5cafe66ee3fd02b92d3433e21b0005"
+  },
+  {
+   "id": "horror_rattlesnake",
+   "name": "Rattlesnake",
+   "category": "horror",
+   "file": "horror/rattlesnake.ogg",
+   "duration_ms": 1386,
+   "size_kb": 14.8,
+   "loop": false,
+   "tags": [
+    "snake",
+    "fear",
+    "animal",
+    "ಹಾವು",
+    "ಭಯ",
+    "ಹೆದರಿಕೆ",
+    "ಪ್ರಾಣಿ"
+   ],
+   "sha256": "1d876e4b3f5ed4de8f7966d00e2eec5d3954a56c094615ef42f3bc91b82300b4"
+  },
+  {
+   "id": "horror_night_crickets_loop",
+   "name": "Night Crickets Loop",
+   "category": "horror",
+   "file": "horror/night_crickets_loop.ogg",
+   "duration_ms": 20000,
+   "size_kb": 187.7,
+   "loop": true,
+   "tags": [
+    "night",
+    "insect",
+    "ambience",
+    "ರಾತ್ರಿ",
+    "ಕೀಟ"
+   ],
+   "sha256": "a744509c40f30d1feb92988f682ec4be7ec53b3bab84054c59c5131dec4305ef"
+  },
+  {
+   "id": "horror_night_jungle_loop",
+   "name": "Night Jungle Loop",
+   "category": "horror",
+   "file": "horror/night_jungle_loop.ogg",
+   "duration_ms": 20000,
+   "size_kb": 173.1,
+   "loop": true,
+   "tags": [
+    "night",
+    "forest",
+    "ambience",
+    "ರಾತ್ರಿ",
+    "ಕಾಡು"
+   ],
+   "sha256": "17afaa9b18575f9034c4ea235cc0cb38d409c537c0b397a19ecc5789b96733f7"
+  },
+  {
+   "id": "horror_howling_window_wind_loop",
+   "name": "Howling Window Wind Loop",
+   "category": "horror",
+   "file": "horror/howling_window_wind_loop.ogg",
+   "duration_ms": 12000,
+   "size_kb": 98.8,
+   "loop": true,
+   "tags": [
+    "wind",
+    "horror",
+    "ambience",
+    "ಗಾಳಿ",
+    "ಭಯಾನಕ"
+   ],
+   "sha256": "b0bd807331e9f4d5a2a2e6e546fd74bb6ecee9c1b03bca27c5b473150ab885cb"
+  },
+  {
+   "id": "horror_night_gale_loop",
+   "name": "Night Gale Loop",
+   "category": "horror",
+   "file": "horror/night_gale_loop.ogg",
+   "duration_ms": 20000,
+   "size_kb": 165.0,
+   "loop": true,
+   "tags": [
+    "wind",
+    "storm",
+    "ambience",
+    "ಗಾಳಿ",
+    "ಬಿರುಗಾಳಿ"
+   ],
+   "sha256": "67836d8ec7bab03f4ff2a20af9e84fffbc89faab89785c8d71209779bf76fc62"
+  },
+  {
+   "id": "horror_deep_underwater_loop",
+   "name": "Deep Underwater Loop",
+   "category": "horror",
+   "file": "horror/deep_underwater_loop.ogg",
+   "duration_ms": 20000,
+   "size_kb": 166.6,
+   "loop": true,
+   "tags": [
+    "water",
+    "dark",
+    "ambience",
+    "ನೀರು",
+    "ಕತ್ತಲೆ"
+   ],
+   "sha256": "b900cec1243f6d7982277248f48863d4460737613840fbc21f4b1c67aab68735"
+  },
+  {
+   "id": "horror_close_thunder_crack",
+   "name": "Close Thunder Crack",
+   "category": "horror",
+   "file": "horror/close_thunder_crack.ogg",
+   "duration_ms": 7002,
+   "size_kb": 59.1,
+   "loop": false,
+   "tags": [
+    "thunder",
+    "rain",
+    "storm",
+    "ಗುಡುಗು",
+    "ಮಳೆ",
+    "ಬಿರುಗಾಳಿ"
+   ],
+   "sha256": "252bab6543523097d2d10f7ecd121c82dd28d2c653229fe40b5bfe964e557e4c"
+  },
+  {
+   "id": "horror_distant_thunder",
+   "name": "Distant Thunder",
+   "category": "horror",
+   "file": "horror/distant_thunder.ogg",
+   "duration_ms": 7312,
+   "size_kb": 28.5,
+   "loop": false,
+   "tags": [
+    "thunder",
+    "rain",
+    "storm",
+    "ಗುಡುಗು",
+    "ಮಳೆ",
+    "ಬಿರುಗಾಳಿ"
+   ],
+   "sha256": "e1fda5b86bc2c45fef300261be7d348e91e2e76bca1413308c23ee0a0df737bb"
+  },
+  {
+   "id": "horror_rolling_thunder",
+   "name": "Rolling Thunder",
+   "category": "horror",
+   "file": "horror/rolling_thunder.ogg",
+   "duration_ms": 7143,
+   "size_kb": 59.1,
+   "loop": false,
+   "tags": [
+    "thunder",
+    "rain",
+    "storm",
+    "ಗುಡುಗು",
+    "ಮಳೆ",
+    "ಬಿರುಗಾಳಿ"
+   ],
+   "sha256": "58de8c8524bcef2b80e09a1a649d2c168fc7d59e09e88aacf9a3206a63fb3706"
+  },
+  {
+   "id": "horror_church_bell_toll",
+   "name": "Church Bell Toll",
+   "category": "horror",
+   "file": "horror/church_bell_toll.ogg",
+   "duration_ms": 6311,
+   "size_kb": 51.6,
+   "loop": false,
+   "tags": [
+    "bell",
+    "horror",
+    "ಗಂಟೆ",
+    "ಬೆಲ್",
+    "ಭಯಾನಕ"
+   ],
+   "sha256": "78886435b4c09021a196c3c37a8daf9d415ac18bc48c54dc9faf2d6915034dc3"
+  },
+  {
+   "id": "horror_eerie_singing_bowl",
+   "name": "Eerie Singing Bowl",
+   "category": "horror",
+   "file": "horror/eerie_singing_bowl.ogg",
+   "duration_ms": 6245,
+   "size_kb": 44.9,
+   "loop": false,
+   "tags": [
+    "bell",
+    "horror",
+    "ಗಂಟೆ",
+    "ಬೆಲ್",
+    "ಭಯಾನಕ"
+   ],
+   "sha256": "03e6657dd7e2ae0d65e115e77a9ccc8fd087335b6d39644feec7fc45f85d3543"
+  },
+  {
+   "id": "horror_music_box_note",
+   "name": "Music Box Note",
+   "category": "horror",
+   "file": "horror/music_box_note.ogg",
+   "duration_ms": 1871,
+   "size_kb": 16.1,
+   "loop": false,
+   "tags": [
+    "music",
+    "horror",
+    "toy",
+    "ಸಂಗೀತ",
+    "ಭಯಾನಕ",
+    "ಆಟಿಕೆ"
+   ],
+   "sha256": "8c45480350c02a1c90bd3db9cc3199bd09fd855765b0fe21dd30d98bfaea6682"
+  },
+  {
+   "id": "horror_old_floor_footstep",
+   "name": "Old Floor Footstep",
+   "category": "horror",
+   "file": "horror/old_floor_footstep.ogg",
+   "duration_ms": 567,
+   "size_kb": 8.3,
+   "loop": false,
+   "tags": [
+    "walk",
+    "horror",
+    "house",
+    "ನಡಿಗೆ",
+    "ಹೆಜ್ಜೆ",
+    "ಭಯಾನಕ",
+    "ಮನೆ"
+   ],
+   "sha256": "2356df0224cad791cc1e8097582f20ae70133b6c699bafaba2ba13d5c457678a"
+  },
+  {
+   "id": "horror_footstep_on_twigs",
+   "name": "Footstep On Twigs",
+   "category": "horror",
+   "file": "horror/footstep_on_twigs.ogg",
+   "duration_ms": 606,
+   "size_kb": 8.9,
+   "loop": false,
+   "tags": [
+    "walk",
+    "forest",
+    "ನಡಿಗೆ",
+    "ಹೆಜ್ಜೆ",
+    "ಕಾಡು"
+   ],
+   "sha256": "ec8aaab27a36c4dc79909089f2d0945cd93308d5fb42fcdddb2121135d8731eb"
+  },
+  {
+   "id": "horror_trap_snap",
+   "name": "Trap Snap",
+   "category": "horror",
+   "file": "horror/trap_snap.ogg",
+   "duration_ms": 1213,
+   "size_kb": 13.8,
+   "loop": false,
+   "tags": [
+    "shock",
+    "snap",
+    "ಆಘಾತ",
+    "ಶಾಕ್"
+   ],
+   "sha256": "dabc85cb2ab2b26ae4318851d0a2fed9777b5e145cf2410cc25eb3ca06f20d51"
+  },
+  {
+   "id": "horror_blade_drawn",
+   "name": "Blade Drawn",
+   "category": "horror",
+   "file": "horror/blade_drawn.ogg",
+   "duration_ms": 921,
+   "size_kb": 11.0,
+   "loop": false,
+   "tags": [
+    "sword",
+    "fear",
+    "ಕತ್ತಿ",
+    "ಭಯ",
+    "ಹೆದರಿಕೆ"
+   ],
+   "sha256": "689da35364e45afd9cc97cd24dc2af55e588732bf3aea59a62f271e19fec4e5e"
+  },
+  {
+   "id": "cinematic_long_sub_drop",
+   "name": "Long Sub Drop",
+   "category": "cinematic",
+   "file": "cinematic/long_sub_drop.ogg",
+   "duration_ms": 2061,
+   "size_kb": 6.7,
+   "loop": false,
+   "tags": [
+    "drop",
+    "bass",
+    "ಬೀಳು"
+   ],
+   "sha256": "ca1a252db89c2f007b604dd3d35743fe007ab1a9f69762305612ac51efe85682"
+  },
+  {
+   "id": "cinematic_gritty_sub_drop",
+   "name": "Gritty Sub Drop",
+   "category": "cinematic",
+   "file": "cinematic/gritty_sub_drop.ogg",
+   "duration_ms": 1983,
+   "size_kb": 6.6,
+   "loop": false,
+   "tags": [
+    "drop",
+    "bass",
+    "ಬೀಳು"
+   ],
+   "sha256": "8b6a5681ea809ca19ae7e65298d902f92cc727288cdebef889073459807fd180"
+  },
+  {
+   "id": "cinematic_punch_sub_drop",
+   "name": "Punch Sub Drop",
+   "category": "cinematic",
+   "file": "cinematic/punch_sub_drop.ogg",
+   "duration_ms": 906,
+   "size_kb": 5.9,
+   "loop": false,
+   "tags": [
+    "drop",
+    "bass",
+    "hit",
+    "ಬೀಳು",
+    "ಹೊಡೆತ"
+   ],
+   "sha256": "773fe7df382799163fe2334a165643f46c2535c9a117d9b7ebb4755fe75c41f4"
+  },
+  {
+   "id": "cinematic_sinking_sub_boom",
+   "name": "Sinking Sub Boom",
+   "category": "cinematic",
+   "file": "cinematic/sinking_sub_boom.ogg",
+   "duration_ms": 1650,
+   "size_kb": 5.9,
+   "loop": false,
+   "tags": [
+    "drop",
+    "bass",
+    "boom",
+    "ಬೀಳು"
+   ],
+   "sha256": "18da2b3179f5865816f5d64fa6753df35129410ce66f192a3dc501070155d8b4"
+  },
+  {
+   "id": "cinematic_classic_cinematic_impact",
+   "name": "Classic Cinematic Impact",
+   "category": "cinematic",
+   "file": "cinematic/classic_cinematic_impact.ogg",
+   "duration_ms": 4611,
+   "size_kb": 35.9,
+   "loop": false,
+   "tags": [
+    "impact",
+    "hit",
+    "film",
+    "ಹೊಡೆತ",
+    "ಸಿನಿಮಾ",
+    "ಚಿತ್ರ"
+   ],
+   "sha256": "e98af2615e0ff771ef7d0121512eed4c0e9eb4747017ec599a3285d4b550040d"
+  },
+  {
+   "id": "cinematic_deep_cinematic_impact",
+   "name": "Deep Cinematic Impact",
+   "category": "cinematic",
+   "file": "cinematic/deep_cinematic_impact.ogg",
+   "duration_ms": 5947,
+   "size_kb": 45.0,
+   "loop": false,
+   "tags": [
+    "impact",
+    "hit",
+    "film",
+    "ಹೊಡೆತ",
+    "ಸಿನಿಮಾ",
+    "ಚಿತ್ರ"
+   ],
+   "sha256": "a6f69bd042b52d09b67e8805d542e0c5f7d9ac24b435dab3739b6fb2314b7abf"
+  },
+  {
+   "id": "cinematic_blast_impact",
+   "name": "Blast Impact",
+   "category": "cinematic",
+   "file": "cinematic/blast_impact.ogg",
+   "duration_ms": 5283,
+   "size_kb": 43.7,
+   "loop": false,
+   "tags": [
+    "impact",
+    "hit",
+    "film",
+    "ಹೊಡೆತ",
+    "ಸಿನಿಮಾ",
+    "ಚಿತ್ರ"
+   ],
+   "sha256": "b05e3653dfda38d1fad1c38933eaedba64dce97ea7758b1eb0cfb97fba56597c"
+  },
+  {
+   "id": "cinematic_metal_impact",
+   "name": "Metal Impact",
+   "category": "cinematic",
+   "file": "cinematic/metal_impact.ogg",
+   "duration_ms": 4655,
+   "size_kb": 36.5,
+   "loop": false,
+   "tags": [
+    "impact",
+    "hit",
+    "film",
+    "ಹೊಡೆತ",
+    "ಸಿನಿಮಾ",
+    "ಚಿತ್ರ"
+   ],
+   "sha256": "28542a409ed5e6f25f15e2b8eae719fe12853c428fcd9f3c3004c068c980d6ce"
+  },
+  {
+   "id": "cinematic_punch_impact",
+   "name": "Punch Impact",
+   "category": "cinematic",
+   "file": "cinematic/punch_impact.ogg",
+   "duration_ms": 2706,
+   "size_kb": 22.4,
+   "loop": false,
+   "tags": [
+    "impact",
+    "hit",
+    "film",
+    "ಹೊಡೆತ",
+    "ಸಿನಿಮಾ",
+    "ಚಿತ್ರ"
+   ],
+   "sha256": "82550920f3c6d5b69c663123eacc23a76c2270ce38bfd5d174be663fa1539136"
+  },
+  {
+   "id": "cinematic_swell_impact",
+   "name": "Swell Impact",
+   "category": "cinematic",
+   "file": "cinematic/swell_impact.ogg",
+   "duration_ms": 5779,
+   "size_kb": 43.8,
+   "loop": false,
+   "tags": [
+    "impact",
+    "hit",
+    "film",
+    "ಹೊಡೆತ",
+    "ಸಿನಿಮಾ",
+    "ಚಿತ್ರ"
+   ],
+   "sha256": "ebde477d142cebc8a576830d478236eba9df2ea0f537dc76aad109609126679c"
+  },
+  {
+   "id": "cinematic_deep_sub_impact",
+   "name": "Deep Sub Impact",
+   "category": "cinematic",
+   "file": "cinematic/deep_sub_impact.ogg",
+   "duration_ms": 1302,
+   "size_kb": 15.1,
+   "loop": false,
+   "tags": [
+    "impact",
+    "hit",
+    "bass",
+    "ಹೊಡೆತ"
+   ],
+   "sha256": "d920b2f7227f0a39c4c7ec24776f00017d9756cbcdd7f7e6c3e007e378c66a07"
+  },
+  {
+   "id": "cinematic_airy_sub_impact",
+   "name": "Airy Sub Impact",
+   "category": "cinematic",
+   "file": "cinematic/airy_sub_impact.ogg",
+   "duration_ms": 848,
+   "size_kb": 12.2,
+   "loop": false,
+   "tags": [
+    "impact",
+    "hit",
+    "ಹೊಡೆತ"
+   ],
+   "sha256": "5819cad0d87685cceb1a9eea55c1fb8a9885b241cfb3262756376933368d1f87"
+  },
+  {
+   "id": "cinematic_swelling_sub_impact",
+   "name": "Swelling Sub Impact",
+   "category": "cinematic",
+   "file": "cinematic/swelling_sub_impact.ogg",
+   "duration_ms": 1110,
+   "size_kb": 13.8,
+   "loop": false,
+   "tags": [
+    "impact",
+    "hit",
+    "ಹೊಡೆತ"
+   ],
+   "sha256": "aaf9ef9d9c17f108ba0f67c1aa3c65abb4043257ec557477265e6070074f537d"
+  },
+  {
+   "id": "cinematic_cut_punch_hit",
+   "name": "Cut Punch Hit",
+   "category": "cinematic",
+   "file": "cinematic/cut_punch_hit.ogg",
+   "duration_ms": 282,
+   "size_kb": 5.7,
+   "loop": false,
+   "tags": [
+    "impact",
+    "hit",
+    "transition",
+    "ಹೊಡೆತ"
+   ],
+   "sha256": "820ed8092da7895b127e268246e1df089fba728cbfe51b0ed5458e086b66f1c9"
+  },
+  {
+   "id": "cinematic_cut_air_hit",
+   "name": "Cut Air Hit",
+   "category": "cinematic",
+   "file": "cinematic/cut_air_hit.ogg",
+   "duration_ms": 549,
+   "size_kb": 8.6,
+   "loop": false,
+   "tags": [
+    "impact",
+    "hit",
+    "transition",
+    "ಹೊಡೆತ"
+   ],
+   "sha256": "efcc8f7a3136a0bec4480582e01a4dea74ca96b7a74cbf949d57d5c1e7677e3b"
+  },
+  {
+   "id": "cinematic_heavy_boom",
+   "name": "Heavy Boom",
+   "category": "cinematic",
+   "file": "cinematic/heavy_boom.ogg",
+   "duration_ms": 2920,
+   "size_kb": 25.8,
+   "loop": false,
+   "tags": [
+    "boom",
+    "hit",
+    "ಹೊಡೆತ"
+   ],
+   "sha256": "0e62f7f2ba5409c23363fb0a204eaa8a514db62e4ad26a42efdc246a54487c18"
+  },
+  {
+   "id": "cinematic_wide_boom",
+   "name": "Wide Boom",
+   "category": "cinematic",
+   "file": "cinematic/wide_boom.ogg",
+   "duration_ms": 4280,
+   "size_kb": 37.2,
+   "loop": false,
+   "tags": [
+    "boom",
+    "hit",
+    "ಹೊಡೆತ"
+   ],
+   "sha256": "765a8e6765de2d2b977cb809f9e4c6685e3b0c3e3b19c5e7cca14d38b6741b41"
+  },
+  {
+   "id": "cinematic_deep_boom",
+   "name": "Deep Boom",
+   "category": "cinematic",
+   "file": "cinematic/deep_boom.ogg",
+   "duration_ms": 327,
+   "size_kb": 5.0,
+   "loop": false,
+   "tags": [
+    "boom",
+    "hit",
+    "ಹೊಡೆತ"
+   ],
+   "sha256": "82233a2d60e91fa7bd178efb24485c684a0a1505cadb1b11cb9168aae47ede73"
+  },
+  {
+   "id": "cinematic_orchestral_bass_drum",
+   "name": "Orchestral Bass Drum",
+   "category": "cinematic",
+   "file": "cinematic/orchestral_bass_drum.ogg",
+   "duration_ms": 4550,
+   "size_kb": 39.3,
+   "loop": false,
+   "tags": [
+    "boom",
+    "drum",
+    "ಡ್ರಮ್"
+   ],
+   "sha256": "7d8793c4e02cd519a41e7663a642ae3b56195d27ae14c4985d0fea0cc633fc4b"
+  },
+  {
+   "id": "cinematic_timpani_hit",
+   "name": "Timpani Hit",
+   "category": "cinematic",
+   "file": "cinematic/timpani_hit.ogg",
+   "duration_ms": 2307,
+   "size_kb": 21.7,
+   "loop": false,
+   "tags": [
+    "boom",
+    "drum",
+    "ಡ್ರಮ್"
+   ],
+   "sha256": "d948b0529af2240b5f6931d1a237f52ce3e5cf4ecfa44eb7434816a485acc7d7"
+  },
+  {
+   "id": "cinematic_timpani_roll",
+   "name": "Timpani Roll",
+   "category": "cinematic",
+   "file": "cinematic/timpani_roll.ogg",
+   "duration_ms": 5139,
+   "size_kb": 43.8,
+   "loop": false,
+   "tags": [
+    "drum",
+    "tension",
+    "ಡ್ರಮ್"
+   ],
+   "sha256": "d3ed42225ac852ca232157edd602631fd6fc21e9ab4765a82f2b254b602aa251"
+  },
+  {
+   "id": "cinematic_gong_hit",
+   "name": "Gong Hit",
+   "category": "cinematic",
+   "file": "cinematic/gong_hit.ogg",
+   "duration_ms": 7009,
+   "size_kb": 55.3,
+   "loop": false,
+   "tags": [
+    "gong",
+    "hit",
+    "ಹೊಡೆತ"
+   ],
+   "sha256": "d9c8364a10874bbf0122ec1be2b03c586aeb6b4e886f1080fad0fe36f1d4d21a"
+  },
+  {
+   "id": "cinematic_orchestral_cymbal_crash",
+   "name": "Orchestral Cymbal Crash",
+   "category": "cinematic",
+   "file": "cinematic/orchestral_cymbal_crash.ogg",
+   "duration_ms": 5076,
+   "size_kb": 43.8,
+   "loop": false,
+   "tags": [
+    "cymbal",
+    "hit",
+    "ಹೊಡೆತ"
+   ],
+   "sha256": "377d38ec530cfe10f9ebb56bbfe0a99068d97788bbbe4ecea9642a5dff03f3ac"
+  },
+  {
+   "id": "cinematic_reverse_cymbal",
+   "name": "Reverse Cymbal",
+   "category": "cinematic",
+   "file": "cinematic/reverse_cymbal.ogg",
+   "duration_ms": 1664,
+   "size_kb": 17.2,
+   "loop": false,
+   "tags": [
+    "reverse",
+    "riser"
+   ],
+   "sha256": "f997442e0aa4a1d11d4ce2853922166e4bc574a36fa6b36a090237a2803a1065"
+  },
+  {
+   "id": "cinematic_reverse_cymbal_swell",
+   "name": "Reverse Cymbal Swell",
+   "category": "cinematic",
+   "file": "cinematic/reverse_cymbal_swell.ogg",
+   "duration_ms": 918,
+   "size_kb": 10.8,
+   "loop": false,
+   "tags": [
+    "reverse",
+    "riser"
+   ],
+   "sha256": "aceb66e487f04b34ab8a799c0fbbf2e7ecd6b14e78b0702b390bedc6d44263bd"
+  },
+  {
+   "id": "cinematic_ringing_reverse_swell",
+   "name": "Ringing Reverse Swell",
+   "category": "cinematic",
+   "file": "cinematic/ringing_reverse_swell.ogg",
+   "duration_ms": 1622,
+   "size_kb": 16.1,
+   "loop": false,
+   "tags": [
+    "reverse",
+    "riser"
+   ],
+   "sha256": "e52f247efb6be1cb9338b85c353793e1e8cb3a340cc28ce37cdd092cc70ac456"
+  },
+  {
+   "id": "cinematic_cymbal_roll_swell",
+   "name": "Cymbal Roll Swell",
+   "category": "cinematic",
+   "file": "cinematic/cymbal_roll_swell.ogg",
+   "duration_ms": 6002,
+   "size_kb": 51.4,
+   "loop": false,
+   "tags": [
+    "riser",
+    "tension"
+   ],
+   "sha256": "c9d32c198c348e97a95bd9a20f3c8c0214a3f9a566cbef378fd5cd1805737615"
+  },
+  {
+   "id": "cinematic_air_swell",
+   "name": "Air Swell",
+   "category": "cinematic",
+   "file": "cinematic/air_swell.ogg",
+   "duration_ms": 2836,
+   "size_kb": 27.0,
+   "loop": false,
+   "tags": [
+    "riser",
+    "transition"
+   ],
+   "sha256": "989dff8a39ef7b465ee77279a8c4672909f686ad78da4b4e3e9ce6a07e586fa1"
+  },
+  {
+   "id": "cinematic_brass_braam",
+   "name": "Brass Braam",
+   "category": "cinematic",
+   "file": "cinematic/brass_braam.ogg",
+   "duration_ms": 3160,
+   "size_kb": 24.3,
+   "loop": false,
+   "tags": [
+    "braam",
+    "film",
+    "ಸಿನಿಮಾ",
+    "ಚಿತ್ರ"
+   ],
+   "sha256": "ffa603a444905ab87335758904345bc24db0cf704c92973d0e6a2b3e8f53e95e"
+  },
+  {
+   "id": "cinematic_braam_hit",
+   "name": "Braam Hit",
+   "category": "cinematic",
+   "file": "cinematic/braam_hit.ogg",
+   "duration_ms": 5219,
+   "size_kb": 21.5,
+   "loop": false,
+   "tags": [
+    "braam",
+    "film",
+    "hit",
+    "ಸಿನಿಮಾ",
+    "ಚಿತ್ರ",
+    "ಹೊಡೆತ"
+   ],
+   "sha256": "83876e10fdb44fd20a82dc8b2a20ae665f53b9e48899ed3a9c1efcafb9e9276e"
+  },
+  {
+   "id": "cinematic_braam_swell",
+   "name": "Braam Swell",
+   "category": "cinematic",
+   "file": "cinematic/braam_swell.ogg",
+   "duration_ms": 6867,
+   "size_kb": 25.5,
+   "loop": false,
+   "tags": [
+    "braam",
+    "film",
+    "ಸಿನಿಮಾ",
+    "ಚಿತ್ರ"
+   ],
+   "sha256": "f346d35fdacb377cbd9ef17c6aee29f4ec9ed044edca9858b1b727bfc5244955"
+  },
+  {
+   "id": "cinematic_low_brass_note",
+   "name": "Low Brass Note",
+   "category": "cinematic",
+   "file": "cinematic/low_brass_note.ogg",
+   "duration_ms": 3041,
+   "size_kb": 26.0,
+   "loop": false,
+   "tags": [
+    "braam",
+    "film",
+    "ಸಿನಿಮಾ",
+    "ಚಿತ್ರ"
+   ],
+   "sha256": "7ffc9e2c5c295217e2c24c340d348e0bc05a2fe4a06f1eddbe7e50f833eb334d"
+  },
+  {
+   "id": "cinematic_build_riser",
+   "name": "Build Riser",
+   "category": "cinematic",
+   "file": "cinematic/build_riser.ogg",
+   "duration_ms": 1699,
+   "size_kb": 20.3,
+   "loop": false,
+   "tags": [
+    "riser",
+    "tension"
+   ],
+   "sha256": "2e5ae73f27665e30666de83d37ae3c17167eacf0155f666c0020506b15a15cec"
+  },
+  {
+   "id": "cinematic_rush_riser",
+   "name": "Rush Riser",
+   "category": "cinematic",
+   "file": "cinematic/rush_riser.ogg",
+   "duration_ms": 1756,
+   "size_kb": 16.1,
+   "loop": false,
+   "tags": [
+    "riser",
+    "tension"
+   ],
+   "sha256": "8c7d03c2b8f83dc07daa682e6c9d9b0b3d6e899a463cc063f22cbfe5f689389a"
+  },
+  {
+   "id": "cinematic_swell_riser",
+   "name": "Swell Riser",
+   "category": "cinematic",
+   "file": "cinematic/swell_riser.ogg",
+   "duration_ms": 2197,
+   "size_kb": 17.7,
+   "loop": false,
+   "tags": [
+    "riser",
+    "tension"
+   ],
+   "sha256": "3c3e03c5b1fda87b009864b5c8bdcdc9684d35ffe7e44b3ef124bd8b24f52c07"
+  },
+  {
+   "id": "cinematic_air_riser",
+   "name": "Air Riser",
+   "category": "cinematic",
+   "file": "cinematic/air_riser.ogg",
+   "duration_ms": 2400,
+   "size_kb": 19.6,
+   "loop": false,
+   "tags": [
+    "riser",
+    "tension"
+   ],
+   "sha256": "e91b63c215d3d82b1721cfe193382ae1a9024604cf9642e03753db05bdc4e37c"
+  },
+  {
+   "id": "cinematic_tone_riser",
+   "name": "Tone Riser",
+   "category": "cinematic",
+   "file": "cinematic/tone_riser.ogg",
+   "duration_ms": 3550,
+   "size_kb": 27.3,
+   "loop": false,
+   "tags": [
+    "riser",
+    "tension"
+   ],
+   "sha256": "c09993a836763d276a6162c3f6a83bf554dd6e6cdfdf9d5639386496c489b4da"
+  },
+  {
+   "id": "cinematic_rushing_air_rise",
+   "name": "Rushing Air Rise",
+   "category": "cinematic",
+   "file": "cinematic/rushing_air_rise.ogg",
+   "duration_ms": 2482,
+   "size_kb": 21.7,
+   "loop": false,
+   "tags": [
+    "riser",
+    "transition"
+   ],
+   "sha256": "acbbfbbb5e90e4774eeabf92f45d7fa061a735a7557d7e77a74c337076d69f4e"
+  },
+  {
+   "id": "cinematic_noise_sweep",
+   "name": "Noise Sweep",
+   "category": "cinematic",
+   "file": "cinematic/noise_sweep.ogg",
+   "duration_ms": 2253,
+   "size_kb": 20.5,
+   "loop": false,
+   "tags": [
+    "riser",
+    "transition"
+   ],
+   "sha256": "6f748051981ce2b6fd5b478af4c80a71624c44a24e2680e6815b56e59912a2b7"
+  },
+  {
+   "id": "cinematic_digital_roll_riser",
+   "name": "Digital Roll Riser",
+   "category": "cinematic",
+   "file": "cinematic/digital_roll_riser.ogg",
+   "duration_ms": 1300,
+   "size_kb": 17.5,
+   "loop": false,
+   "tags": [
+    "riser",
+    "technology",
+    "ತಂತ್ರಜ್ಞಾನ",
+    "ಟೆಕ್ನಾಲಜಿ"
+   ],
+   "sha256": "2ad345bed568b70ca13d73d15aa7b4c63602e849194f8fe5a55c05151e9589d2"
+  },
+  {
+   "id": "cinematic_air_downlifter",
+   "name": "Air Downlifter",
+   "category": "cinematic",
+   "file": "cinematic/air_downlifter.ogg",
+   "duration_ms": 2024,
+   "size_kb": 16.6,
+   "loop": false,
+   "tags": [
+    "down",
+    "transition",
+    "ಕೆಳಗೆ"
+   ],
+   "sha256": "5638a5a7e09c873a23ac0ca1793762bfeea5d4cf7e5e8a0e3674c90e320835a2"
+  },
+  {
+   "id": "cinematic_sub_downlifter",
+   "name": "Sub Downlifter",
+   "category": "cinematic",
+   "file": "cinematic/sub_downlifter.ogg",
+   "duration_ms": 1741,
+   "size_kb": 10.8,
+   "loop": false,
+   "tags": [
+    "down",
+    "bass",
+    "transition",
+    "ಕೆಳಗೆ"
+   ],
+   "sha256": "6b3f32334fca811ff26adcd903022a2971d3f60ffc52b00e6d37febda3c54286"
+  },
+  {
+   "id": "cinematic_synth_downlifter",
+   "name": "Synth Downlifter",
+   "category": "cinematic",
+   "file": "cinematic/synth_downlifter.ogg",
+   "duration_ms": 3985,
+   "size_kb": 23.5,
+   "loop": false,
+   "tags": [
+    "down",
+    "transition",
+    "ಕೆಳಗೆ"
+   ],
+   "sha256": "70ca8aa658fc345e278fd7125e142ad35ce0734a7e3182a7691a7bc3f78c8fe3"
+  },
+  {
+   "id": "cinematic_falling_air",
+   "name": "Falling Air",
+   "category": "cinematic",
+   "file": "cinematic/falling_air.ogg",
+   "duration_ms": 1901,
+   "size_kb": 19.1,
+   "loop": false,
+   "tags": [
+    "down",
+    "transition",
+    "ಕೆಳಗೆ"
+   ],
+   "sha256": "a9302cba82e882bac4733dae1374c4dbb312a9c12be6739b7b66bea7232a3992"
+  },
+  {
+   "id": "cinematic_deep_big_whoosh",
+   "name": "Deep Big Whoosh",
+   "category": "cinematic",
+   "file": "cinematic/deep_big_whoosh.ogg",
+   "duration_ms": 2104,
+   "size_kb": 18.1,
+   "loop": false,
+   "tags": [
+    "whoosh",
+    "transition",
+    "film",
+    "ಸಿನಿಮಾ",
+    "ಚಿತ್ರ"
+   ],
+   "sha256": "05a972f5b4985d9ae4facc59c98a429092f4c9ff9d6e4e35ed6cc5365f7e1250"
+  },
+  {
+   "id": "cinematic_gust_big_whoosh",
+   "name": "Gust Big Whoosh",
+   "category": "cinematic",
+   "file": "cinematic/gust_big_whoosh.ogg",
+   "duration_ms": 2070,
+   "size_kb": 19.9,
+   "loop": false,
+   "tags": [
+    "whoosh",
+    "transition",
+    "film",
+    "ಸಿನಿಮಾ",
+    "ಚಿತ್ರ"
+   ],
+   "sha256": "54efea03d8d272a7e5d7be5133768f823ae8f245ea395f56b91ff1abd3b8cd5f"
+  },
+  {
+   "id": "cinematic_jet_big_whoosh",
+   "name": "Jet Big Whoosh",
+   "category": "cinematic",
+   "file": "cinematic/jet_big_whoosh.ogg",
+   "duration_ms": 1555,
+   "size_kb": 15.2,
+   "loop": false,
+   "tags": [
+    "whoosh",
+    "transition",
+    "film",
+    "ಸಿನಿಮಾ",
+    "ಚಿತ್ರ"
+   ],
+   "sha256": "77d78a39249a503c25b8eca7b72c8ecc576f4dfe10ca1e4f5c851e569c7eef16"
+  },
+  {
+   "id": "cinematic_cape_big_whoosh",
+   "name": "Cape Big Whoosh",
+   "category": "cinematic",
+   "file": "cinematic/cape_big_whoosh.ogg",
+   "duration_ms": 1230,
+   "size_kb": 13.8,
+   "loop": false,
+   "tags": [
+    "whoosh",
+    "transition",
+    "film",
+    "ಸಿನಿಮಾ",
+    "ಚಿತ್ರ"
+   ],
+   "sha256": "a116a0a8e7458f28acae4bb54fa3e3bca213d24b98216760e98dc1b8346d55ef"
+  },
+  {
+   "id": "cinematic_reverse_big_whoosh",
+   "name": "Reverse Big Whoosh",
+   "category": "cinematic",
+   "file": "cinematic/reverse_big_whoosh.ogg",
+   "duration_ms": 1461,
+   "size_kb": 13.7,
+   "loop": false,
+   "tags": [
+    "whoosh",
+    "transition",
+    "reverse"
+   ],
+   "sha256": "1ec05590b6dea5bc6dbd52d332614fae45dcb37a34a6d7a53c8ef3a8f0c7e13f"
+  },
+  {
+   "id": "cinematic_whoosh_thump",
+   "name": "Whoosh Thump",
+   "category": "cinematic",
+   "file": "cinematic/whoosh_thump.ogg",
+   "duration_ms": 1006,
+   "size_kb": 11.1,
+   "loop": false,
+   "tags": [
+    "whoosh",
+    "transition",
+    "hit",
+    "ಹೊಡೆತ"
+   ],
+   "sha256": "eed33f7a618e35d85c2fd70b9c3b457b9cf70719ecd1aa6015023a9545a3684f"
+  },
+  {
+   "id": "cinematic_deep_whoosh_thump",
+   "name": "Deep Whoosh Thump",
+   "category": "cinematic",
+   "file": "cinematic/deep_whoosh_thump.ogg",
+   "duration_ms": 1302,
+   "size_kb": 13.6,
+   "loop": false,
+   "tags": [
+    "whoosh",
+    "transition",
+    "hit",
+    "ಹೊಡೆತ"
+   ],
+   "sha256": "a03340c610a8bd6c2bec2bacc1c4bd29e2cdea87f4cb6452a5885d6795080711"
+  },
+  {
+   "id": "cinematic_long_deep_whoosh",
+   "name": "Long Deep Whoosh",
+   "category": "cinematic",
+   "file": "cinematic/long_deep_whoosh.ogg",
+   "duration_ms": 3208,
+   "size_kb": 29.3,
+   "loop": false,
+   "tags": [
+    "whoosh",
+    "transition",
+    "film",
+    "ಸಿನಿಮಾ",
+    "ಚಿತ್ರ"
+   ],
+   "sha256": "c3bd04391915d36de1a451bd211f1ee3cba5f3ccc3a97b8bdf9663fcda791b10"
+  },
+  {
+   "id": "cinematic_gritty_whoosh_swell",
+   "name": "Gritty Whoosh Swell",
+   "category": "cinematic",
+   "file": "cinematic/gritty_whoosh_swell.ogg",
+   "duration_ms": 878,
+   "size_kb": 9.6,
+   "loop": false,
+   "tags": [
+    "whoosh",
+    "transition"
+   ],
+   "sha256": "a9a8004988871e1c56f9e708044867dc1b1f17176a55eec8db75d415f997e3b8"
+  },
+  {
+   "id": "cinematic_fast_flyby",
+   "name": "Fast Flyby",
+   "category": "cinematic",
+   "file": "cinematic/fast_flyby.ogg",
+   "duration_ms": 2944,
+   "size_kb": 26.7,
+   "loop": false,
+   "tags": [
+    "whoosh",
+    "fast",
+    "ವೇಗ"
+   ],
+   "sha256": "69c5b50114278083276da454cb7a05b714a998bb50b8f8ae0351c379a7bc1490"
+  },
+  {
+   "id": "cinematic_huge_explosion",
+   "name": "Huge Explosion",
+   "category": "cinematic",
+   "file": "cinematic/huge_explosion.ogg",
+   "duration_ms": 3756,
+   "size_kb": 33.6,
+   "loop": false,
+   "tags": [
+    "explosion",
+    "fire",
+    "ಸ್ಫೋಟ",
+    "ಬೆಂಕಿ"
+   ],
+   "sha256": "1c03b5f857f6eb46b5651fa01752d72093e472551d40dc471e04282112e2c302"
+  },
+  {
+   "id": "cinematic_big_explosion",
+   "name": "Big Explosion",
+   "category": "cinematic",
+   "file": "cinematic/big_explosion.ogg",
+   "duration_ms": 2338,
+   "size_kb": 23.7,
+   "loop": false,
+   "tags": [
+    "explosion",
+    "fire",
+    "ಸ್ಫೋಟ",
+    "ಬೆಂಕಿ"
+   ],
+   "sha256": "f661fa5bb3af39d568cecccd2336d4a5385a38027c3f034e492d23090b951e8a"
+  },
+  {
+   "id": "cinematic_close_explosion",
+   "name": "Close Explosion",
+   "category": "cinematic",
+   "file": "cinematic/close_explosion.ogg",
+   "duration_ms": 1496,
+   "size_kb": 15.7,
+   "loop": false,
+   "tags": [
+    "explosion",
+    "fire",
+    "ಸ್ಫೋಟ",
+    "ಬೆಂಕಿ"
+   ],
+   "sha256": "f89463f3cdc6642fb46f9c70be1cc87bed8d9d809d8b93035d734935d04fcb31"
+  },
+  {
+   "id": "cinematic_far_explosion",
+   "name": "Far Explosion",
+   "category": "cinematic",
+   "file": "cinematic/far_explosion.ogg",
+   "duration_ms": 2207,
+   "size_kb": 21.2,
+   "loop": false,
+   "tags": [
+    "explosion",
+    "ಸ್ಫೋಟ"
+   ],
+   "sha256": "f845c30a854a200f5aa3d4b9e8e1728d9f2cca57499afa86aadec3fb8c63833d"
+  },
+  {
+   "id": "cinematic_fire_whoosh",
+   "name": "Fire Whoosh",
+   "category": "cinematic",
+   "file": "cinematic/fire_whoosh.ogg",
+   "duration_ms": 2298,
+   "size_kb": 21.7,
+   "loop": false,
+   "tags": [
+    "fire",
+    "whoosh",
+    "ಬೆಂಕಿ"
+   ],
+   "sha256": "6d119f58a268de626f211ab6f9a55537f61eb583dbf0a900cd8eefcfd87322be"
+  },
+  {
+   "id": "cinematic_soft_piano_sting",
+   "name": "Soft Piano Sting",
+   "category": "cinematic",
+   "file": "cinematic/soft_piano_sting.ogg",
+   "duration_ms": 2326,
+   "size_kb": 22.7,
+   "loop": false,
+   "tags": [
+    "piano",
+    "sad",
+    "sting",
+    "ಪಿಯಾನೋ",
+    "ದುಃಖ",
+    "ಬೇಸರ"
+   ],
+   "sha256": "182ed0f9173f71c01782a9982e9180673506a6a3f691d3ae7ae0d0c4eb4e4dac"
+  },
+  {
+   "id": "cinematic_hall_chord_bloom",
+   "name": "Hall Chord Bloom",
+   "category": "cinematic",
+   "file": "cinematic/hall_chord_bloom.ogg",
+   "duration_ms": 3990,
+   "size_kb": 36.2,
+   "loop": false,
+   "tags": [
+    "logo",
+    "film",
+    "intro",
+    "ಸಿನಿಮಾ",
+    "ಚಿತ್ರ"
+   ],
+   "sha256": "db59f9f5757d6109e987c6d95f737bbca10c3374f225f70052546cec04785938"
+  },
+  {
+   "id": "cinematic_string_pad",
+   "name": "String Pad",
+   "category": "cinematic",
+   "file": "cinematic/string_pad.ogg",
+   "duration_ms": 3968,
+   "size_kb": 34.4,
+   "loop": false,
+   "tags": [
+    "music",
+    "film",
+    "ಸಂಗೀತ",
+    "ಸಿನಿಮಾ",
+    "ಚಿತ್ರ"
+   ],
+   "sha256": "58b378f40a64313189d00cddc9ecbccca96d928ec077bba02c605c19538776aa"
+  },
+  {
+   "id": "cinematic_warm_pad",
+   "name": "Warm Pad",
+   "category": "cinematic",
+   "file": "cinematic/warm_pad.ogg",
+   "duration_ms": 4759,
+   "size_kb": 24.1,
+   "loop": false,
+   "tags": [
+    "music",
+    "film",
+    "ಸಂಗೀತ",
+    "ಸಿನಿಮಾ",
+    "ಚಿತ್ರ"
+   ],
+   "sha256": "ffc509bcbcb01f0751bb1ba756aac9dd8c2bb15fdea7fa3dea89db4b8656c0f9"
+  },
+  {
+   "id": "cinematic_critical_hit",
+   "name": "Critical Hit",
+   "category": "cinematic",
+   "file": "cinematic/critical_hit.ogg",
+   "duration_ms": 593,
+   "size_kb": 7.9,
+   "loop": false,
+   "tags": [
+    "hit",
+    "punch",
+    "fight",
+    "ಹೊಡೆತ",
+    "ಗುದ್ದು",
+    "ಜಗಳ",
+    "ಹೋರಾಟ"
+   ],
+   "sha256": "e715cabd95d51eea5f5c8d5beac086a74b8595abf0fa54d8249ad9febb784d79"
+  },
+  {
+   "id": "cinematic_heavy_punch",
+   "name": "Heavy Punch",
+   "category": "cinematic",
+   "file": "cinematic/heavy_punch.ogg",
+   "duration_ms": 348,
+   "size_kb": 6.1,
+   "loop": false,
+   "tags": [
+    "hit",
+    "punch",
+    "fight",
+    "ಹೊಡೆತ",
+    "ಗುದ್ದು",
+    "ಜಗಳ",
+    "ಹೋರಾಟ"
+   ],
+   "sha256": "54c45e93dd4ee54df47896163b4b3b4c123f1de577c0c33a3add397ce2f7d8c1"
+  },
+  {
+   "id": "cinematic_sword_swing",
+   "name": "Sword Swing",
+   "category": "cinematic",
+   "file": "cinematic/sword_swing.ogg",
+   "duration_ms": 486,
+   "size_kb": 7.3,
+   "loop": false,
+   "tags": [
+    "sword",
+    "fight",
+    "whoosh",
+    "ಕತ್ತಿ",
+    "ಜಗಳ",
+    "ಹೋರಾಟ"
+   ],
+   "sha256": "60f2064abce1d20d27d32d0cfc9ca9c6b13d72b964d770c250c9c59ca3881c1e"
+  },
+  {
+   "id": "cinematic_sword_clash",
+   "name": "Sword Clash",
+   "category": "cinematic",
+   "file": "cinematic/sword_clash.ogg",
+   "duration_ms": 547,
+   "size_kb": 8.1,
+   "loop": false,
+   "tags": [
+    "sword",
+    "fight",
+    "ಕತ್ತಿ",
+    "ಜಗಳ",
+    "ಹೋರಾಟ"
+   ],
+   "sha256": "e20001ae187a6cbf2d48d7be8f70b737fe8a5834a540e89e9c1bec35d7cd0b81"
+  },
+  {
+   "id": "cinematic_glass_shatter",
+   "name": "Glass Shatter",
+   "category": "cinematic",
+   "file": "cinematic/glass_shatter.ogg",
+   "duration_ms": 1103,
+   "size_kb": 14.9,
+   "loop": false,
+   "tags": [
+    "glass",
+    "break",
+    "ಗಾಜು",
+    "ಒಡೆಯು"
+   ],
+   "sha256": "0e9dfac9dd192a5ccae0975c5e2f7bd7b9ebec920a72a833e9bbd31e9330500b"
+  },
+  {
+   "id": "cinematic_rock_break",
+   "name": "Rock Break",
+   "category": "cinematic",
+   "file": "cinematic/rock_break.ogg",
+   "duration_ms": 851,
+   "size_kb": 12.0,
+   "loop": false,
+   "tags": [
+    "rock",
+    "break",
+    "ಕಲ್ಲು",
+    "ಬಂಡೆ",
+    "ಒಡೆಯು"
+   ],
+   "sha256": "404e87f8b2c4c64e18cebb4042d7ea632748d052cd66a4526cc18b3f496c87ed"
+  },
+  {
+   "id": "cinematic_heavy_drop",
+   "name": "Heavy Drop",
+   "category": "cinematic",
+   "file": "cinematic/heavy_drop.ogg",
+   "duration_ms": 1399,
+   "size_kb": 14.9,
+   "loop": false,
+   "tags": [
+    "drop",
+    "hit",
+    "fall",
+    "ಬೀಳು",
+    "ಹೊಡೆತ"
+   ],
+   "sha256": "53c744ca4de12c42ec71dcf647c9e539577ee964a91266bf3b90d6b8432fc8b1"
+  },
+  {
+   "id": "cinematic_rocket_launch",
+   "name": "Rocket Launch",
+   "category": "cinematic",
+   "file": "cinematic/rocket_launch.ogg",
+   "duration_ms": 6591,
+   "size_kb": 56.0,
+   "loop": false,
+   "tags": [
+    "rocket",
+    "space",
+    "launch",
+    "ರಾಕೆಟ್",
+    "ಬಾಹ್ಯಾಕಾಶ"
+   ],
+   "sha256": "d0f749bf5995d649a2bdfd74b0cf62a440161292d9093047dedfc0d282f8b416"
+  },
+  {
+   "id": "cinematic_helicopter",
+   "name": "Helicopter",
+   "category": "cinematic",
+   "file": "cinematic/helicopter.ogg",
+   "duration_ms": 4544,
+   "size_kb": 40.8,
+   "loop": false,
+   "tags": [
+    "helicopter",
+    "ಹೆಲಿಕಾಪ್ಟರ್"
+   ],
+   "sha256": "9fc82b7672622e75241508490497319f064506d864694a94b4eeb41c9c1ad27f"
+  },
+  {
+   "id": "cinematic_jet_pass_overhead",
+   "name": "Jet Pass Overhead",
+   "category": "cinematic",
+   "file": "cinematic/jet_pass_overhead.ogg",
+   "duration_ms": 5404,
+   "size_kb": 44.0,
+   "loop": false,
+   "tags": [
+    "plane",
+    "ವಿಮಾನ"
+   ],
+   "sha256": "97f98c6eb9e303584488629a263cd0aca5d57c4e55806165d97f549220e5996a"
+  },
+  {
+   "id": "cinematic_train_passing",
+   "name": "Train Passing",
+   "category": "cinematic",
+   "file": "cinematic/train_passing.ogg",
+   "duration_ms": 5141,
+   "size_kb": 44.8,
+   "loop": false,
+   "tags": [
+    "train",
+    "ರೈಲು"
+   ],
+   "sha256": "70e5f6a17bfcfd7336bd869c6980901d769604cb7ea24d8f5a951963db781547"
+  },
+  {
+   "id": "cinematic_car_engine_start",
+   "name": "Car Engine Start",
+   "category": "cinematic",
+   "file": "cinematic/car_engine_start.ogg",
+   "duration_ms": 3641,
+   "size_kb": 32.8,
+   "loop": false,
+   "tags": [
+    "car",
+    "start",
+    "ಕಾರು",
+    "ಆರಂಭ",
+    "ಶುರು"
+   ],
+   "sha256": "32b586da31dff4a3bcbb43ca84631fa28f604528c24c308cd65decd016537d68"
+  },
+  {
+   "id": "cinematic_tyre_screech",
+   "name": "Tyre Screech",
+   "category": "cinematic",
+   "file": "cinematic/tyre_screech.ogg",
+   "duration_ms": 2078,
+   "size_kb": 19.7,
+   "loop": false,
+   "tags": [
+    "car",
+    "stop",
+    "ಕಾರು",
+    "ನಿಲ್ಲು",
+    "ನಿಲ್ಲಿಸು"
+   ],
+   "sha256": "2f77f2105e261a67311f18bc1ba7adb2dee0d523425f4c837ba8bd9e9673ad80"
+  },
+  {
+   "id": "cinematic_siren_passing",
+   "name": "Siren Passing",
+   "category": "cinematic",
+   "file": "cinematic/siren_passing.ogg",
+   "duration_ms": 5905,
+   "size_kb": 52.1,
+   "loop": false,
+   "tags": [
+    "siren",
+    "police",
+    "emergency",
+    "ಪೊಲೀಸ್",
+    "ತುರ್ತು"
+   ],
+   "sha256": "43e800bb1eeaabaad85c02df434311c6487c7bb2caeb328aa545cec3ab87973f"
+  },
+  {
+   "id": "cinematic_car_crash",
+   "name": "Car Crash",
+   "category": "cinematic",
+   "file": "cinematic/car_crash.ogg",
+   "duration_ms": 3097,
+   "size_kb": 29.5,
+   "loop": false,
+   "tags": [
+    "car",
+    "accident",
+    "hit",
+    "ಕಾರು",
+    "ಅಪಘಾತ",
+    "ಹೊಡೆತ"
+   ],
+   "sha256": "9d5d0f7e848111031535cab360f9be622d5cf6b8ba95a36a6f8231bf1fc3e8b2"
+  },
+  {
+   "id": "cinematic_cannon_fire",
+   "name": "Cannon Fire",
+   "category": "cinematic",
+   "file": "cinematic/cannon_fire.ogg",
+   "duration_ms": 4430,
+   "size_kb": 38.9,
+   "loop": false,
+   "tags": [
+    "explosion",
+    "fight",
+    "ಸ್ಫೋಟ",
+    "ಜಗಳ",
+    "ಹೋರಾಟ"
+   ],
+   "sha256": "8ef29f4d30c5dc6fb9342af9037628d3773f15ae9fc0785d3cf9da1f1d5acae9"
+  },
+  {
+   "id": "cinematic_rocks_tumbling",
+   "name": "Rocks Tumbling",
+   "category": "cinematic",
+   "file": "cinematic/rocks_tumbling.ogg",
+   "duration_ms": 3495,
+   "size_kb": 36.2,
+   "loop": false,
+   "tags": [
+    "rock",
+    "fall",
+    "ಕಲ್ಲು",
+    "ಬಂಡೆ",
+    "ಬೀಳು"
+   ],
+   "sha256": "a8695b34c4bb45e26e940340a8e1d1cdf6795cbf939329d06c84d6b31452d95c"
+  },
+  {
+   "id": "cinematic_dragon_fire",
+   "name": "Dragon Fire",
+   "category": "cinematic",
+   "file": "cinematic/dragon_fire.ogg",
+   "duration_ms": 3661,
+   "size_kb": 33.6,
+   "loop": false,
+   "tags": [
+    "fire",
+    "monster",
+    "ಬೆಂಕಿ",
+    "ರಾಕ್ಷಸ"
+   ],
+   "sha256": "b909cf0223d8fd87db70e9c651f3b5a5d9d4d01aabd1c84880b439f6b692a41a"
+  },
+  {
+   "id": "cinematic_fireball_spell",
+   "name": "Fireball Spell",
+   "category": "cinematic",
+   "file": "cinematic/fireball_spell.ogg",
+   "duration_ms": 2897,
+   "size_kb": 27.5,
+   "loop": false,
+   "tags": [
+    "fire",
+    "magic",
+    "ಬೆಂಕಿ",
+    "ಮ್ಯಾಜಿಕ್",
+    "ಜಾದೂ"
+   ],
+   "sha256": "32f49c7bba4c71e1878eca94ed84a0662bdef79d142e90176a2667d6e00bd067"
+  },
+  {
+   "id": "cinematic_ice_spell",
+   "name": "Ice Spell",
+   "category": "cinematic",
+   "file": "cinematic/ice_spell.ogg",
+   "duration_ms": 2871,
+   "size_kb": 33.6,
+   "loop": false,
+   "tags": [
+    "ice",
+    "magic",
+    "ಮಂಜುಗಡ್ಡೆ",
+    "ಮ್ಯಾಜಿಕ್",
+    "ಜಾದೂ"
+   ],
+   "sha256": "b0b8cab69a927d5c0650e3ddadf17044b2392ee067f905d3d471f9742bd95480"
+  },
+  {
+   "id": "cinematic_tornado",
+   "name": "Tornado",
+   "category": "cinematic",
+   "file": "cinematic/tornado.ogg",
+   "duration_ms": 8720,
+   "size_kb": 73.9,
+   "loop": false,
+   "tags": [
+    "wind",
+    "storm",
+    "ಗಾಳಿ",
+    "ಬಿರುಗಾಳಿ"
+   ],
+   "sha256": "77ebc4421a6501f6bb9df470874ea5c64860fd2dec57845459fbc0127dd13983"
+  },
+  {
+   "id": "cinematic_waterfall",
+   "name": "Waterfall",
+   "category": "cinematic",
+   "file": "cinematic/waterfall.ogg",
+   "duration_ms": 7715,
+   "size_kb": 66.3,
+   "loop": false,
+   "tags": [
+    "water",
+    "nature",
+    "ನೀರು",
+    "ಪ್ರಕೃತಿ"
+   ],
+   "sha256": "c338ffe6452f41a63908c54fc1d6ed87e0eed97fb0156cb4296ec18098d9638f"
+  },
+  {
+   "id": "cinematic_magic_cast",
+   "name": "Magic Cast",
+   "category": "cinematic",
+   "file": "cinematic/magic_cast.ogg",
+   "duration_ms": 1746,
+   "size_kb": 17.4,
+   "loop": false,
+   "tags": [
+    "magic",
+    "ಮ್ಯಾಜಿಕ್",
+    "ಜಾದೂ"
+   ],
+   "sha256": "1cc5748fe06d343fca90c6080c3c1e9f8f746cdb39b14d7970b081790b8704ee"
+  },
+  {
+   "id": "cinematic_magic_shimmer_loop",
+   "name": "Magic Shimmer Loop",
+   "category": "cinematic",
+   "file": "cinematic/magic_shimmer_loop.ogg",
+   "duration_ms": 12000,
+   "size_kb": 86.5,
+   "loop": true,
+   "tags": [
+    "magic",
+    "sparkle",
+    "ಮ್ಯಾಜಿಕ್",
+    "ಜಾದೂ",
+    "ಮಿಂಚು"
+   ],
+   "sha256": "ffa36be71b71b8fbfd8e810128b3e5a590c0f04399d8c6860f12bb7281dfcce5"
+  },
+  {
+   "id": "cinematic_soft_rain_loop",
+   "name": "Soft Rain Loop",
+   "category": "cinematic",
+   "file": "cinematic/soft_rain_loop.ogg",
+   "duration_ms": 12000,
+   "size_kb": 99.3,
+   "loop": true,
+   "tags": [
+    "rain",
+    "nature",
+    "ambience",
+    "ಮಳೆ",
+    "ಪ್ರಕೃತಿ"
+   ],
+   "sha256": "572f6e6315249d2439be049d4cd6658c9b920432415e1aef8f8d7020810940b9"
+  },
+  {
+   "id": "cinematic_rain_on_window_loop",
+   "name": "Rain On Window Loop",
+   "category": "cinematic",
+   "file": "cinematic/rain_on_window_loop.ogg",
+   "duration_ms": 12000,
+   "size_kb": 106.6,
+   "loop": true,
+   "tags": [
+    "rain",
+    "house",
+    "ambience",
+    "ಮಳೆ",
+    "ಮನೆ"
+   ],
+   "sha256": "de4eeb6cec52cbbb66e40673926184c381c20413425f1bd2d9099b73877601f5"
+  },
+  {
+   "id": "cinematic_open_wind_loop",
+   "name": "Open Wind Loop",
+   "category": "cinematic",
+   "file": "cinematic/open_wind_loop.ogg",
+   "duration_ms": 12000,
+   "size_kb": 99.8,
+   "loop": true,
+   "tags": [
+    "wind",
+    "nature",
+    "ambience",
+    "ಗಾಳಿ",
+    "ಪ್ರಕೃತಿ"
+   ],
+   "sha256": "7331daafe25db8d834d4c68db4c1e136dea755dd358421b649c1210f6cfd56db"
+  },
+  {
+   "id": "cinematic_campfire_loop",
+   "name": "Campfire Loop",
+   "category": "cinematic",
+   "file": "cinematic/campfire_loop.ogg",
+   "duration_ms": 20000,
+   "size_kb": 224.4,
+   "loop": true,
+   "tags": [
+    "fire",
+    "nature",
+    "ambience",
+    "ಬೆಂಕಿ",
+    "ಪ್ರಕೃತಿ"
+   ],
+   "sha256": "759607524516c16aeebaa15849b0f76009b657839c2db6c406b64c4707151966"
+  },
+  {
+   "id": "cinematic_beach_waves_loop",
+   "name": "Beach Waves Loop",
+   "category": "cinematic",
+   "file": "cinematic/beach_waves_loop.ogg",
+   "duration_ms": 20000,
+   "size_kb": 170.1,
+   "loop": true,
+   "tags": [
+    "sea",
+    "water",
+    "ambience",
+    "ಸಮುದ್ರ",
+    "ನೀರು"
+   ],
+   "sha256": "e7d3cfa2d3c67edef7ad64b40b54a69de9e49a20574e678397c724a9c46309ed"
+  },
+  {
+   "id": "cinematic_small_stream_loop",
+   "name": "Small Stream Loop",
+   "category": "cinematic",
+   "file": "cinematic/small_stream_loop.ogg",
+   "duration_ms": 20000,
+   "size_kb": 168.8,
+   "loop": true,
+   "tags": [
+    "river",
+    "water",
+    "ambience",
+    "ನದಿ",
+    "ನೀರು"
+   ],
+   "sha256": "4f59613a653ca239501dea7a54c078fb20dd2113526265bdaa5f98faa7a1870d"
+  },
+  {
+   "id": "cinematic_morning_forest_birds_loop",
+   "name": "Morning Forest Birds Loop",
+   "category": "cinematic",
+   "file": "cinematic/morning_forest_birds_loop.ogg",
+   "duration_ms": 20000,
+   "size_kb": 177.2,
+   "loop": true,
+   "tags": [
+    "forest",
+    "bird",
+    "morning",
+    "ambience",
+    "ಕಾಡು",
+    "ಹಕ್ಕಿ",
+    "ಪಕ್ಷಿ",
+    "ಬೆಳಿಗ್ಗೆ"
+   ],
+   "sha256": "4c8ff6d2cf14251d6c16e15ccbb4936e4a3f7859d36bb6bfc01364d57b1a2d8c"
+  },
+  {
+   "id": "cinematic_city_street_loop",
+   "name": "City Street Loop",
+   "category": "cinematic",
+   "file": "cinematic/city_street_loop.ogg",
+   "duration_ms": 20000,
+   "size_kb": 167.2,
+   "loop": true,
+   "tags": [
+    "city",
+    "road",
+    "ambience",
+    "ನಗರ",
+    "ರಸ್ತೆ"
+   ],
+   "sha256": "b71e5f34b1c5c2c1fec9a109cb57275fe8cc5ca348d6d2fb6afc920484e26462"
+  },
+  {
+   "id": "cinematic_busy_restaurant_loop",
+   "name": "Busy Restaurant Loop",
+   "category": "cinematic",
+   "file": "cinematic/busy_restaurant_loop.ogg",
+   "duration_ms": 20000,
+   "size_kb": 170.3,
+   "loop": true,
+   "tags": [
+    "hotel",
+    "food",
+    "ambience",
+    "ಹೋಟೆಲ್",
+    "ಊಟ",
+    "ಆಹಾರ"
+   ],
+   "sha256": "2dabbbe1287b911ef71e4eed37af2e4d289b2c5af421269fa104286b0f745e4e"
+  },
+  {
+   "id": "ui_tech_finger_tap",
+   "name": "Finger Tap",
+   "category": "ui_tech",
+   "file": "ui_tech/finger_tap.ogg",
+   "duration_ms": 120,
+   "size_kb": 4.4,
+   "loop": false,
+   "tags": [
+    "tap",
+    "button",
+    "ಬಟನ್"
+   ],
+   "sha256": "690cf9ae6a303991f84f670367095a965a1e3acc7910bd3bc31a029820a651e6"
+  },
+  {
+   "id": "ui_tech_soft_tap",
+   "name": "Soft Tap",
+   "category": "ui_tech",
+   "file": "ui_tech/soft_tap.ogg",
+   "duration_ms": 130,
+   "size_kb": 4.5,
+   "loop": false,
+   "tags": [
+    "tap",
+    "button",
+    "ಬಟನ್"
+   ],
+   "sha256": "f1ae9afdf71170ae8c5919fcdb51849be93256894306f48abff3610584d149c4"
+  },
+  {
+   "id": "ui_tech_glass_tap",
+   "name": "Glass Tap",
+   "category": "ui_tech",
+   "file": "ui_tech/glass_tap.ogg",
+   "duration_ms": 140,
+   "size_kb": 4.5,
+   "loop": false,
+   "tags": [
+    "tap",
+    "button",
+    "ಬಟನ್"
+   ],
+   "sha256": "d8a9479d3797b1479b0a043ef22dfe300e6fea3a6ff910432c51e240c7d98d2b"
+  },
+  {
+   "id": "ui_tech_tone_tap",
+   "name": "Tone Tap",
+   "category": "ui_tech",
+   "file": "ui_tech/tone_tap.ogg",
+   "duration_ms": 263,
+   "size_kb": 5.4,
+   "loop": false,
+   "tags": [
+    "tap",
+    "button",
+    "ಬಟನ್"
+   ],
+   "sha256": "1ecdb93ebf31340999a98fda43ba40e056c60c32bf16677adadeda85f8c39b79"
+  },
+  {
+   "id": "ui_tech_double_tap",
+   "name": "Double Tap",
+   "category": "ui_tech",
+   "file": "ui_tech/double_tap.ogg",
+   "duration_ms": 118,
+   "size_kb": 4.4,
+   "loop": false,
+   "tags": [
+    "tap",
+    "button",
+    "ಬಟನ್"
+   ],
+   "sha256": "d2867257ba95c0adfe7fab644a7a0d8439fb1df0decab0576b9d2966d7f63acc"
+  },
+  {
+   "id": "ui_tech_snap_click",
+   "name": "Snap Click",
+   "category": "ui_tech",
+   "file": "ui_tech/snap_click.ogg",
+   "duration_ms": 62,
+   "size_kb": 4.1,
+   "loop": false,
+   "tags": [
+    "click",
+    "button",
+    "ಕ್ಲಿಕ್",
+    "ಬಟನ್"
+   ],
+   "sha256": "a91465955e4398906d7e4961b934dd6be35855fa33376e17251e8d6e8dcc7251"
+  },
+  {
+   "id": "ui_tech_soft_click",
+   "name": "Soft Click",
+   "category": "ui_tech",
+   "file": "ui_tech/soft_click.ogg",
+   "duration_ms": 94,
+   "size_kb": 4.2,
+   "loop": false,
+   "tags": [
+    "click",
+    "button",
+    "ಕ್ಲಿಕ್",
+    "ಬಟನ್"
+   ],
+   "sha256": "2130e2d12035ec571f9e39d6df2c4bc450957f4b8a9e896d044ca86dc71d1781"
+  },
+  {
+   "id": "ui_tech_tink_click",
+   "name": "Tink Click",
+   "category": "ui_tech",
+   "file": "ui_tech/tink_click.ogg",
+   "duration_ms": 69,
+   "size_kb": 4.0,
+   "loop": false,
+   "tags": [
+    "click",
+    "button",
+    "ಕ್ಲಿಕ್",
+    "ಬಟನ್"
+   ],
+   "sha256": "b67bad0bc662c0197354883fc6e99d50381e6f3bcd5c9151e5dbec96f3e4d2a4"
+  },
+  {
+   "id": "ui_tech_trackpad_click",
+   "name": "Trackpad Click",
+   "category": "ui_tech",
+   "file": "ui_tech/trackpad_click.ogg",
+   "duration_ms": 239,
+   "size_kb": 5.5,
+   "loop": false,
+   "tags": [
+    "click",
+    "computer",
+    "ಕ್ಲಿಕ್",
+    "ಕಂಪ್ಯೂಟರ್"
+   ],
+   "sha256": "b6c7684af73799d30685cc45f46137cb80b77059f729a643fe1e999cee4ad1da"
+  },
+  {
+   "id": "ui_tech_push_button",
+   "name": "Push Button",
+   "category": "ui_tech",
+   "file": "ui_tech/push_button.ogg",
+   "duration_ms": 324,
+   "size_kb": 6.3,
+   "loop": false,
+   "tags": [
+    "click",
+    "button",
+    "ಕ್ಲಿಕ್",
+    "ಬಟನ್"
+   ],
+   "sha256": "e97c48d80632b8f927b0001ab6f9f76254e1c5155e9deb0e22610e0c471d27f7"
+  },
+  {
+   "id": "ui_tech_light_switch",
+   "name": "Light Switch",
+   "category": "ui_tech",
+   "file": "ui_tech/light_switch.ogg",
+   "duration_ms": 255,
+   "size_kb": 5.6,
+   "loop": false,
+   "tags": [
+    "switch",
+    "light",
+    "ಸ್ವಿಚ್",
+    "ಬೆಳಕು",
+    "ಲೈಟ್"
+   ],
+   "sha256": "a7aae3130e8380d347b4d5e676d10c239a8b7d3c3d2bc30add5f5069624ec46a"
+  },
+  {
+   "id": "ui_tech_electronic_switch",
+   "name": "Electronic Switch",
+   "category": "ui_tech",
+   "file": "ui_tech/electronic_switch.ogg",
+   "duration_ms": 568,
+   "size_kb": 8.3,
+   "loop": false,
+   "tags": [
+    "switch",
+    "ಸ್ವಿಚ್"
+   ],
+   "sha256": "2177f6e1236dccd49b62e58a0a49e9cf2e91ea9e29d4b017269f40620d5804cd"
+  },
+  {
+   "id": "ui_tech_big_power_switch",
+   "name": "Big Power Switch",
+   "category": "ui_tech",
+   "file": "ui_tech/big_power_switch.ogg",
+   "duration_ms": 2701,
+   "size_kb": 24.7,
+   "loop": false,
+   "tags": [
+    "switch",
+    "electricity",
+    "ಸ್ವಿಚ್",
+    "ವಿದ್ಯುತ್",
+    "ಕರೆಂಟ್"
+   ],
+   "sha256": "5ea8d06b084da262b198c3cf4a069fc439344c2d2b744a2c1df8b5ea5e75922c"
+  },
+  {
+   "id": "ui_tech_toggle_on",
+   "name": "Toggle On",
+   "category": "ui_tech",
+   "file": "ui_tech/toggle_on.ogg",
+   "duration_ms": 142,
+   "size_kb": 4.7,
+   "loop": false,
+   "tags": [
+    "switch",
+    "on",
+    "ಸ್ವಿಚ್",
+    "ಆನ್"
+   ],
+   "sha256": "aa098688c6a130b4e1b6f4872007d52812a5f485f9d1ee0e6db36f2d9a7f6a4b"
+  },
+  {
+   "id": "ui_tech_toggle_off",
+   "name": "Toggle Off",
+   "category": "ui_tech",
+   "file": "ui_tech/toggle_off.ogg",
+   "duration_ms": 135,
+   "size_kb": 4.6,
+   "loop": false,
+   "tags": [
+    "switch",
+    "off",
+    "ಸ್ವಿಚ್",
+    "ಆಫ್"
+   ],
+   "sha256": "f3584d7a621cdd64b89cf3b89d816587c748358dc2a2eae4dae94ba1c75d5038"
+  },
+  {
+   "id": "ui_tech_toggle_up",
+   "name": "Toggle Up",
+   "category": "ui_tech",
+   "file": "ui_tech/toggle_up.ogg",
+   "duration_ms": 341,
+   "size_kb": 6.2,
+   "loop": false,
+   "tags": [
+    "switch",
+    "on",
+    "ಸ್ವಿಚ್",
+    "ಆನ್"
+   ],
+   "sha256": "a1e0304280cb05e27c8cb85a505e63075eb1703451e5f91b7ae3f7ffd2947d5e"
+  },
+  {
+   "id": "ui_tech_toggle_down",
+   "name": "Toggle Down",
+   "category": "ui_tech",
+   "file": "ui_tech/toggle_down.ogg",
+   "duration_ms": 344,
+   "size_kb": 6.4,
+   "loop": false,
+   "tags": [
+    "switch",
+    "off",
+    "ಸ್ವಿಚ್",
+    "ಆಫ್"
+   ],
+   "sha256": "6d5e9dc7cc796092fb2afdb35d2ca5c6458d4abadaa19905b0d1c3abdc4c5e5e"
+  },
+  {
+   "id": "ui_tech_rocker_on",
+   "name": "Rocker On",
+   "category": "ui_tech",
+   "file": "ui_tech/rocker_on.ogg",
+   "duration_ms": 219,
+   "size_kb": 5.3,
+   "loop": false,
+   "tags": [
+    "switch",
+    "on",
+    "ಸ್ವಿಚ್",
+    "ಆನ್"
+   ],
+   "sha256": "d95c261489da95aae7040839332254eebfadf7981f97a97c69a54d3e51bdfe4b"
+  },
+  {
+   "id": "ui_tech_rocker_off",
+   "name": "Rocker Off",
+   "category": "ui_tech",
+   "file": "ui_tech/rocker_off.ogg",
+   "duration_ms": 248,
+   "size_kb": 5.5,
+   "loop": false,
+   "tags": [
+    "switch",
+    "off",
+    "ಸ್ವಿಚ್",
+    "ಆಫ್"
+   ],
+   "sha256": "70b1be334263e875570c7a1d7e51918e47c4a352c4c2005f50eaf440c2dd920e"
+  },
+  {
+   "id": "ui_tech_latch_toggle",
+   "name": "Latch Toggle",
+   "category": "ui_tech",
+   "file": "ui_tech/latch_toggle.ogg",
+   "duration_ms": 207,
+   "size_kb": 5.2,
+   "loop": false,
+   "tags": [
+    "switch",
+    "ಸ್ವಿಚ್"
+   ],
+   "sha256": "71b0fba05c78043b0afa6e1efaf8f3372166e07aff76dd9ceb70ecaa23603430"
+  },
+  {
+   "id": "ui_tech_success_rise",
+   "name": "Success Rise",
+   "category": "ui_tech",
+   "file": "ui_tech/success_rise.ogg",
+   "duration_ms": 1833,
+   "size_kb": 17.7,
+   "loop": false,
+   "tags": [
+    "success",
+    "correct",
+    "ಯಶಸ್ಸು",
+    "ಸರಿ"
+   ],
+   "sha256": "642c99326a0ae82e76966e1e14d3269f25214ceb1d8e3675c7233e73e6da3653"
+  },
+  {
+   "id": "ui_tech_success_two_notes",
+   "name": "Success Two Notes",
+   "category": "ui_tech",
+   "file": "ui_tech/success_two_notes.ogg",
+   "duration_ms": 1179,
+   "size_kb": 12.6,
+   "loop": false,
+   "tags": [
+    "success",
+    "correct",
+    "ಯಶಸ್ಸು",
+    "ಸರಿ"
+   ],
+   "sha256": "f5652e0edd3669ea0371067cd9264208e11febe74c62e124e4588e52b6167e10"
+  },
+  {
+   "id": "ui_tech_success_flourish",
+   "name": "Success Flourish",
+   "category": "ui_tech",
+   "file": "ui_tech/success_flourish.ogg",
+   "duration_ms": 1699,
+   "size_kb": 16.9,
+   "loop": false,
+   "tags": [
+    "success",
+    "correct",
+    "win",
+    "ಯಶಸ್ಸು",
+    "ಸರಿ",
+    "ಗೆಲುವು"
+   ],
+   "sha256": "a0a0a6a8db8fbd71ae5976566b867ec01d71aa730be667b4025bcebfebd0aa4f"
+  },
+  {
+   "id": "ui_tech_success_done",
+   "name": "Success Done",
+   "category": "ui_tech",
+   "file": "ui_tech/success_done.ogg",
+   "duration_ms": 2067,
+   "size_kb": 19.5,
+   "loop": false,
+   "tags": [
+    "success",
+    "correct",
+    "complete",
+    "ಯಶಸ್ಸು",
+    "ಸರಿ",
+    "ಮುಗಿಯಿತು"
+   ],
+   "sha256": "a3ea869faa9ae52a1b85e8d94674113f072dd011627ad3c6dfbb549d87e2b1e5"
+  },
+  {
+   "id": "ui_tech_success_click",
+   "name": "Success Click",
+   "category": "ui_tech",
+   "file": "ui_tech/success_click.ogg",
+   "duration_ms": 309,
+   "size_kb": 6.5,
+   "loop": false,
+   "tags": [
+    "success",
+    "click",
+    "ಯಶಸ್ಸು",
+    "ಕ್ಲಿಕ್"
+   ],
+   "sha256": "d7c5b1f0a6b5e5bfd33dfe255c421419a7ba3bacf1c5821cda6c5125f77131e2"
+  },
+  {
+   "id": "ui_tech_purchase_chime",
+   "name": "Purchase Chime",
+   "category": "ui_tech",
+   "file": "ui_tech/purchase_chime.ogg",
+   "duration_ms": 1781,
+   "size_kb": 17.6,
+   "loop": false,
+   "tags": [
+    "success",
+    "money",
+    "buy",
+    "ಯಶಸ್ಸು",
+    "ಹಣ",
+    "ದುಡ್ಡು",
+    "ಖರೀದಿ"
+   ],
+   "sha256": "1b7c06db67902f8af9a3c8b5dee546efc11f0c5377627ce98807e063a2578ac5"
+  },
+  {
+   "id": "ui_tech_checkpoint_chime",
+   "name": "Checkpoint Chime",
+   "category": "ui_tech",
+   "file": "ui_tech/checkpoint_chime.ogg",
+   "duration_ms": 2752,
+   "size_kb": 24.9,
+   "loop": false,
+   "tags": [
+    "success",
+    "complete",
+    "ಯಶಸ್ಸು",
+    "ಮುಗಿಯಿತು"
+   ],
+   "sha256": "25f4413301e16ddfbef42b183982402d031263abd4cbdc30b9449be3e67a3d86"
+  },
+  {
+   "id": "ui_tech_level_up_fanfare",
+   "name": "Level Up Fanfare",
+   "category": "ui_tech",
+   "file": "ui_tech/level_up_fanfare.ogg",
+   "duration_ms": 2619,
+   "size_kb": 23.8,
+   "loop": false,
+   "tags": [
+    "success",
+    "win",
+    "growth",
+    "ಯಶಸ್ಸು",
+    "ಗೆಲುವು",
+    "ಬೆಳವಣಿಗೆ"
+   ],
+   "sha256": "bd6073e194ce36fc17c0a761fc1d21d506e7eaef6566eb83e57c4a8c8dcc2992"
+  },
+  {
+   "id": "ui_tech_win_fanfare",
+   "name": "Win Fanfare",
+   "category": "ui_tech",
+   "file": "ui_tech/win_fanfare.ogg",
+   "duration_ms": 2903,
+   "size_kb": 25.7,
+   "loop": false,
+   "tags": [
+    "win",
+    "success",
+    "congratulations",
+    "ಗೆಲುವು",
+    "ಯಶಸ್ಸು",
+    "ಅಭಿನಂದನೆ"
+   ],
+   "sha256": "c055f6adc914c7b5c99a04f26011550f39af03e85d69c8459e75090e2af2ca87"
+  },
+  {
+   "id": "ui_tech_power_up",
+   "name": "Power Up",
+   "category": "ui_tech",
+   "file": "ui_tech/power_up.ogg",
+   "duration_ms": 2831,
+   "size_kb": 25.9,
+   "loop": false,
+   "tags": [
+    "up",
+    "growth",
+    "ಮೇಲೆ",
+    "ಬೆಳವಣಿಗೆ"
+   ],
+   "sha256": "f3531029e06c909529dc5d0f6aadc6081b649fef8d69bf0411db2d8484675d7b"
+  },
+  {
+   "id": "ui_tech_power_down",
+   "name": "Power Down",
+   "category": "ui_tech",
+   "file": "ui_tech/power_down.ogg",
+   "duration_ms": 2209,
+   "size_kb": 20.8,
+   "loop": false,
+   "tags": [
+    "down",
+    "off",
+    "ಕೆಳಗೆ",
+    "ಆಫ್"
+   ],
+   "sha256": "d87dacdc97729af70895183800abc0296ee23efa483a8edf42b3a2730ef61668"
+  },
+  {
+   "id": "ui_tech_error_fall",
+   "name": "Error Fall",
+   "category": "ui_tech",
+   "file": "ui_tech/error_fall.ogg",
+   "duration_ms": 521,
+   "size_kb": 6.9,
+   "loop": false,
+   "tags": [
+    "error",
+    "wrong",
+    "ತಪ್ಪು"
+   ],
+   "sha256": "5e71617b2c3554ff194e4061d22c58f457d0e961e2b15cb87092ef9548656cdf"
+  },
+  {
+   "id": "ui_tech_error_double_knock",
+   "name": "Error Double Knock",
+   "category": "ui_tech",
+   "file": "ui_tech/error_double_knock.ogg",
+   "duration_ms": 2913,
+   "size_kb": 24.9,
+   "loop": false,
+   "tags": [
+    "error",
+    "wrong",
+    "ತಪ್ಪು"
+   ],
+   "sha256": "859f459e3ea1bcc0400cc8aa25597ad75d37cf7465438fa2fd2a41699ce0f90d"
+  },
+  {
+   "id": "ui_tech_error_heavy_knock",
+   "name": "Error Heavy Knock",
+   "category": "ui_tech",
+   "file": "ui_tech/error_heavy_knock.ogg",
+   "duration_ms": 550,
+   "size_kb": 8.1,
+   "loop": false,
+   "tags": [
+    "error",
+    "wrong",
+    "ತಪ್ಪು"
+   ],
+   "sha256": "e94fa1e73cecf1d9e0e3e02b432680bcda383f502bb8c9de55c1f04afb181381"
+  },
+  {
+   "id": "ui_tech_error_buzz",
+   "name": "Error Buzz",
+   "category": "ui_tech",
+   "file": "ui_tech/error_buzz.ogg",
+   "duration_ms": 489,
+   "size_kb": 7.0,
+   "loop": false,
+   "tags": [
+    "error",
+    "wrong",
+    "ತಪ್ಪು"
+   ],
+   "sha256": "3192e7b8e8aa5075eb8d27cdc9ff1ce5125814f673876a511aa02f200e20bcb2"
+  },
+  {
+   "id": "ui_tech_deny_buzzer",
+   "name": "Deny Buzzer",
+   "category": "ui_tech",
+   "file": "ui_tech/deny_buzzer.ogg",
+   "duration_ms": 371,
+   "size_kb": 6.6,
+   "loop": false,
+   "tags": [
+    "error",
+    "wrong",
+    "no",
+    "ತಪ್ಪು",
+    "ಇಲ್ಲ",
+    "ಬೇಡ"
+   ],
+   "sha256": "a7fd1728e7768cdd1c4a60396d1a37224fd6a971117497c2fa1d8a97276743eb"
+  },
+  {
+   "id": "ui_tech_warning_pulse",
+   "name": "Warning Pulse",
+   "category": "ui_tech",
+   "file": "ui_tech/warning_pulse.ogg",
+   "duration_ms": 1645,
+   "size_kb": 15.6,
+   "loop": false,
+   "tags": [
+    "warning",
+    "alert",
+    "ಎಚ್ಚರಿಕೆ"
+   ],
+   "sha256": "db9ef03d19bb2ce0fa38a94db35d7dcf367e883b5ba180c7f5591543cb768e93"
+  },
+  {
+   "id": "ui_tech_warning_knock",
+   "name": "Warning Knock",
+   "category": "ui_tech",
+   "file": "ui_tech/warning_knock.ogg",
+   "duration_ms": 478,
+   "size_kb": 7.5,
+   "loop": false,
+   "tags": [
+    "warning",
+    "alert",
+    "ಎಚ್ಚರಿಕೆ"
+   ],
+   "sha256": "0ca3473949b63ebdb88cf6d12147ece0646d1614fa9097e920f5c41e2a62399c"
+  },
+  {
+   "id": "ui_tech_retro_alarm",
+   "name": "Retro Alarm",
+   "category": "ui_tech",
+   "file": "ui_tech/retro_alarm.ogg",
+   "duration_ms": 1317,
+   "size_kb": 14.0,
+   "loop": false,
+   "tags": [
+    "alert",
+    "alarm",
+    "ಎಚ್ಚರಿಕೆ",
+    "ಅಲಾರಂ"
+   ],
+   "sha256": "7e2d7706a70572f1ecd1212467086d03d42f9c3144e97367f8ab10fc5f61c500"
+  },
+  {
+   "id": "ui_tech_timer_done",
+   "name": "Timer Done",
+   "category": "ui_tech",
+   "file": "ui_tech/timer_done.ogg",
+   "duration_ms": 1673,
+   "size_kb": 15.7,
+   "loop": false,
+   "tags": [
+    "alert",
+    "alarm",
+    "time",
+    "ಎಚ್ಚರಿಕೆ",
+    "ಅಲಾರಂ",
+    "ಸಮಯ"
+   ],
+   "sha256": "c469ad01a0c37325b2ef63b4cb6ea40fece1bc5b09f69f6dc74e869bd390e600"
+  },
+  {
+   "id": "ui_tech_countdown_beep",
+   "name": "Countdown Beep",
+   "category": "ui_tech",
+   "file": "ui_tech/countdown_beep.ogg",
+   "duration_ms": 385,
+   "size_kb": 6.0,
+   "loop": false,
+   "tags": [
+    "countdown",
+    "time",
+    "ಸಮಯ"
+   ],
+   "sha256": "b3d3e1133fa0fbdb103bbd53eb58bea73b0a99aa50fd29781a5e87851f0d2cd8"
+  },
+  {
+   "id": "ui_tech_countdown_go",
+   "name": "Countdown Go",
+   "category": "ui_tech",
+   "file": "ui_tech/countdown_go.ogg",
+   "duration_ms": 870,
+   "size_kb": 7.4,
+   "loop": false,
+   "tags": [
+    "countdown",
+    "start",
+    "ಆರಂಭ",
+    "ಶುರು"
+   ],
+   "sha256": "dabfce5b67813ab670397b68dc298a5642096172539a716dcd9ecc5f80220c5c"
+  },
+  {
+   "id": "ui_tech_message_sent",
+   "name": "Message Sent",
+   "category": "ui_tech",
+   "file": "ui_tech/message_sent.ogg",
+   "duration_ms": 2569,
+   "size_kb": 23.6,
+   "loop": false,
+   "tags": [
+    "message",
+    "send",
+    "ಸಂದೇಶ",
+    "ಮೆಸೇಜ್",
+    "ಕಳುಹಿಸು"
+   ],
+   "sha256": "da9d3e9a4a991e69bea8447ba3e806f8fc4c8050f662bd7603b58ba2792c0b2a"
+  },
+  {
+   "id": "ui_tech_message_received",
+   "name": "Message Received",
+   "category": "ui_tech",
+   "file": "ui_tech/message_received.ogg",
+   "duration_ms": 2132,
+   "size_kb": 20.0,
+   "loop": false,
+   "tags": [
+    "message",
+    "notification",
+    "ಸಂದೇಶ",
+    "ಮೆಸೇಜ್",
+    "ನೋಟಿಫಿಕೇಶನ್"
+   ],
+   "sha256": "008d0f34edbd8a937fae8c8cd874594db5afe38ee46b9746ecd92bfa97aa2fa5"
+  },
+  {
+   "id": "ui_tech_open_gesture",
+   "name": "Open Gesture",
+   "category": "ui_tech",
+   "file": "ui_tech/open_gesture.ogg",
+   "duration_ms": 2722,
+   "size_kb": 24.0,
+   "loop": false,
+   "tags": [
+    "open",
+    "ತೆರೆ"
+   ],
+   "sha256": "8407736a3f3ee225cc8ded79e3f8b6cf4136c6fef14593975a5a2e511845b6d8"
+  },
+  {
+   "id": "ui_tech_close_gesture",
+   "name": "Close Gesture",
+   "category": "ui_tech",
+   "file": "ui_tech/close_gesture.ogg",
+   "duration_ms": 2804,
+   "size_kb": 24.7,
+   "loop": false,
+   "tags": [
+    "close",
+    "ಮುಚ್ಚು"
+   ],
+   "sha256": "41753fc8894ac3231c5b5c0e99b710742330b28a910abce1b6798330c9260483"
+  },
+  {
+   "id": "ui_tech_delete_drop",
+   "name": "Delete Drop",
+   "category": "ui_tech",
+   "file": "ui_tech/delete_drop.ogg",
+   "duration_ms": 775,
+   "size_kb": 8.9,
+   "loop": false,
+   "tags": [
+    "delete",
+    "ಅಳಿಸು",
+    "ಡಿಲೀಟ್"
+   ],
+   "sha256": "7888f8f5b0c69fcd098b5278234c8e3510d2affad4b1472f806220170f45c406"
+  },
+  {
+   "id": "ui_tech_delete_snip",
+   "name": "Delete Snip",
+   "category": "ui_tech",
+   "file": "ui_tech/delete_snip.ogg",
+   "duration_ms": 635,
+   "size_kb": 9.2,
+   "loop": false,
+   "tags": [
+    "delete",
+    "cut",
+    "ಅಳಿಸು",
+    "ಡಿಲೀಟ್",
+    "ಕತ್ತರಿಸು"
+   ],
+   "sha256": "3c9477fb57302362f1be58ef8252b205c70dee63e22c08182587dcc26d7e8222"
+  },
+  {
+   "id": "ui_tech_next_step",
+   "name": "Next Step",
+   "category": "ui_tech",
+   "file": "ui_tech/next_step.ogg",
+   "duration_ms": 361,
+   "size_kb": 6.4,
+   "loop": false,
+   "tags": [
+    "next",
+    "ಮುಂದೆ"
+   ],
+   "sha256": "54175be53c8a9dfd2bd3dae6b1bbd0afb7c91f8c18b0b953b88a1633bdd456a6"
+  },
+  {
+   "id": "ui_tech_back_step",
+   "name": "Back Step",
+   "category": "ui_tech",
+   "file": "ui_tech/back_step.ogg",
+   "duration_ms": 360,
+   "size_kb": 6.1,
+   "loop": false,
+   "tags": [
+    "back",
+    "ಹಿಂದೆ"
+   ],
+   "sha256": "d358ce041892f92e3fb020f2cbf7985c68d61b70dd78797b7a3d21727fbc07e9"
+  },
+  {
+   "id": "ui_tech_menu_move",
+   "name": "Menu Move",
+   "category": "ui_tech",
+   "file": "ui_tech/menu_move.ogg",
+   "duration_ms": 241,
+   "size_kb": 5.0,
+   "loop": false,
+   "tags": [
+    "menu"
+   ],
+   "sha256": "9629636ed4b4bb9e0654056aead712b406f861b9ac264aedd14c32b7a3c4d182"
+  },
+  {
+   "id": "ui_tech_menu_select",
+   "name": "Menu Select",
+   "category": "ui_tech",
+   "file": "ui_tech/menu_select.ogg",
+   "duration_ms": 1833,
+   "size_kb": 17.2,
+   "loop": false,
+   "tags": [
+    "menu",
+    "correct",
+    "ಸರಿ"
+   ],
+   "sha256": "362f94dea897d2ecd6397ffc240eef0a99d4e877467f4e87bededa03422223d4"
+  },
+  {
+   "id": "ui_tech_menu_back",
+   "name": "Menu Back",
+   "category": "ui_tech",
+   "file": "ui_tech/menu_back.ogg",
+   "duration_ms": 1837,
+   "size_kb": 17.3,
+   "loop": false,
+   "tags": [
+    "menu",
+    "back",
+    "ಹಿಂದೆ"
+   ],
+   "sha256": "2d4c69316c7384b613815e879d28974750432df60afd4f9a44d7bbc862e9dcc3"
+  },
+  {
+   "id": "ui_tech_clicky_key",
+   "name": "Clicky Key",
+   "category": "ui_tech",
+   "file": "ui_tech/clicky_key.ogg",
+   "duration_ms": 202,
+   "size_kb": 5.3,
+   "loop": false,
+   "tags": [
+    "typing",
+    "keyboard",
+    "computer",
+    "ಟೈಪಿಂಗ್",
+    "ಕೀಬೋರ್ಡ್",
+    "ಕಂಪ್ಯೂಟರ್"
+   ],
+   "sha256": "d91054bb8a2faf613d3b0aef526fef7e713d851719720fcb34b68f50378ca24e"
+  },
+  {
+   "id": "ui_tech_thock_key",
+   "name": "Thock Key",
+   "category": "ui_tech",
+   "file": "ui_tech/thock_key.ogg",
+   "duration_ms": 318,
+   "size_kb": 6.3,
+   "loop": false,
+   "tags": [
+    "typing",
+    "keyboard",
+    "computer",
+    "ಟೈಪಿಂಗ್",
+    "ಕೀಬೋರ್ಡ್",
+    "ಕಂಪ್ಯೂಟರ್"
+   ],
+   "sha256": "0f9205cf06faa13136d089954c856c8cf2429727d2891cd3abab9dca659a6835"
+  },
+  {
+   "id": "ui_tech_laptop_key",
+   "name": "Laptop Key",
+   "category": "ui_tech",
+   "file": "ui_tech/laptop_key.ogg",
+   "duration_ms": 163,
+   "size_kb": 5.1,
+   "loop": false,
+   "tags": [
+    "typing",
+    "keyboard",
+    "computer",
+    "ಟೈಪಿಂಗ್",
+    "ಕೀಬೋರ್ಡ್",
+    "ಕಂಪ್ಯೂಟರ್"
+   ],
+   "sha256": "ba2b5bf4667afa7f2656adffbe0d7fb97240039632181d323653edea5922cf9a"
+  },
+  {
+   "id": "ui_tech_light_key",
+   "name": "Light Key",
+   "category": "ui_tech",
+   "file": "ui_tech/light_key.ogg",
+   "duration_ms": 152,
+   "size_kb": 5.0,
+   "loop": false,
+   "tags": [
+    "typing",
+    "keyboard",
+    "computer",
+    "ಟೈಪಿಂಗ್",
+    "ಕೀಬೋರ್ಡ್",
+    "ಕಂಪ್ಯೂಟರ್"
+   ],
+   "sha256": "ae581fd3f156a10ee9a65ede072b6aa03dfec4748c97d98c569e7dbdf9e0a33a"
+  },
+  {
+   "id": "ui_tech_space_bar",
+   "name": "Space Bar",
+   "category": "ui_tech",
+   "file": "ui_tech/space_bar.ogg",
+   "duration_ms": 1673,
+   "size_kb": 16.5,
+   "loop": false,
+   "tags": [
+    "typing",
+    "keyboard",
+    "computer",
+    "ಟೈಪಿಂಗ್",
+    "ಕೀಬೋರ್ಡ್",
+    "ಕಂಪ್ಯೂಟರ್"
+   ],
+   "sha256": "d8ecca2a5435ec014ddd51f0c95d3a4fedcf43d6bd7bc34b372a36d0d1e33a7f"
+  },
+  {
+   "id": "ui_tech_typewriter_key",
+   "name": "Typewriter Key",
+   "category": "ui_tech",
+   "file": "ui_tech/typewriter_key.ogg",
+   "duration_ms": 725,
+   "size_kb": 9.9,
+   "loop": false,
+   "tags": [
+    "typing",
+    "old",
+    "ಟೈಪಿಂಗ್",
+    "ಹಳೆಯ"
+   ],
+   "sha256": "14c88cde0adfe1efa2b888d56f6d424dcd71eac63242cfd074fb845545ec816b"
+  },
+  {
+   "id": "ui_tech_soft_typing",
+   "name": "Soft Typing",
+   "category": "ui_tech",
+   "file": "ui_tech/soft_typing.ogg",
+   "duration_ms": 1469,
+   "size_kb": 17.3,
+   "loop": false,
+   "tags": [
+    "typing",
+    "keyboard",
+    "computer",
+    "ಟೈಪಿಂಗ್",
+    "ಕೀಬೋರ್ಡ್",
+    "ಕಂಪ್ಯೂಟರ್"
+   ],
+   "sha256": "848a418fea2ca28e1ba37af90bd77b82ee0d115329689431a5ca773d5973aebb"
+  },
+  {
+   "id": "ui_tech_digital_typing",
+   "name": "Digital Typing",
+   "category": "ui_tech",
+   "file": "ui_tech/digital_typing.ogg",
+   "duration_ms": 1487,
+   "size_kb": 16.8,
+   "loop": false,
+   "tags": [
+    "typing",
+    "technology",
+    "ಟೈಪಿಂಗ್",
+    "ತಂತ್ರಜ್ಞಾನ",
+    "ಟೆಕ್ನಾಲಜಿ"
+   ],
+   "sha256": "82c0dc0b81888f7bc981014a347a618992a6a1889db054ecbdab041f72b95432"
+  },
+  {
+   "id": "ui_tech_soft_digital_typing",
+   "name": "Soft Digital Typing",
+   "category": "ui_tech",
+   "file": "ui_tech/soft_digital_typing.ogg",
+   "duration_ms": 1690,
+   "size_kb": 18.9,
+   "loop": false,
+   "tags": [
+    "typing",
+    "technology",
+    "ಟೈಪಿಂಗ್",
+    "ತಂತ್ರಜ್ಞಾನ",
+    "ಟೆಕ್ನಾಲಜಿ"
+   ],
+   "sha256": "ac9acbbd755a75665b4ad4760009691b001832f608e8f31bf08dccf8ded67533"
+  },
+  {
+   "id": "ui_tech_blip_typing",
+   "name": "Blip Typing",
+   "category": "ui_tech",
+   "file": "ui_tech/blip_typing.ogg",
+   "duration_ms": 1478,
+   "size_kb": 17.4,
+   "loop": false,
+   "tags": [
+    "typing",
+    "technology",
+    "ಟೈಪಿಂಗ್",
+    "ತಂತ್ರಜ್ಞಾನ",
+    "ಟೆಕ್ನಾಲಜಿ"
+   ],
+   "sha256": "9796b37523302dd3eb75c8783bd954ee8b0a17f651287ff31556d391bbb9fbc4"
+  },
+  {
+   "id": "ui_tech_soft_tick",
+   "name": "Soft Tick",
+   "category": "ui_tech",
+   "file": "ui_tech/soft_tick.ogg",
+   "duration_ms": 42,
+   "size_kb": 3.8,
+   "loop": false,
+   "tags": [
+    "tick"
+   ],
+   "sha256": "2d5e9f3daa98fa50509c56756190e3d99eccb2c0af1dfad449a83c76c13960f2"
+  },
+  {
+   "id": "ui_tech_wood_tick",
+   "name": "Wood Tick",
+   "category": "ui_tech",
+   "file": "ui_tech/wood_tick.ogg",
+   "duration_ms": 151,
+   "size_kb": 4.7,
+   "loop": false,
+   "tags": [
+    "tick"
+   ],
+   "sha256": "be1b07af81e4eb4bca50b2b0593ebc87a18e46ff0b633b9a2b00c20dbf5ea9a9"
+  },
+  {
+   "id": "ui_tech_glass_tick",
+   "name": "Glass Tick",
+   "category": "ui_tech",
+   "file": "ui_tech/glass_tick.ogg",
+   "duration_ms": 704,
+   "size_kb": 9.0,
+   "loop": false,
+   "tags": [
+    "tick"
+   ],
+   "sha256": "f31afca73e4ca39d05fc36d4f103722f41ee12f7f1caa0d7fb2bcca62288120d"
+  },
+  {
+   "id": "ui_tech_metal_tick",
+   "name": "Metal Tick",
+   "category": "ui_tech",
+   "file": "ui_tech/metal_tick.ogg",
+   "duration_ms": 442,
+   "size_kb": 6.2,
+   "loop": false,
+   "tags": [
+    "tick"
+   ],
+   "sha256": "199e110327c4a1eb64479a198a32f956cef708d37e2bc74450f3142e44c139c3"
+  },
+  {
+   "id": "ui_tech_air_tick",
+   "name": "Air Tick",
+   "category": "ui_tech",
+   "file": "ui_tech/air_tick.ogg",
+   "duration_ms": 74,
+   "size_kb": 4.1,
+   "loop": false,
+   "tags": [
+    "tick"
+   ],
+   "sha256": "ebfde777e1cf0ea21c03e64345ed741c09e411da7cd5c509dbf45d741c8b02cc"
+  },
+  {
+   "id": "ui_tech_dial_click",
+   "name": "Dial Click",
+   "category": "ui_tech",
+   "file": "ui_tech/dial_click.ogg",
+   "duration_ms": 440,
+   "size_kb": 7.2,
+   "loop": false,
+   "tags": [
+    "tick"
+   ],
+   "sha256": "4b8a2499c5faee1817b2dd58dbb7c810132a0ad149c022cb80c675c821b3d7b8"
+  },
+  {
+   "id": "ui_tech_soft_blip",
+   "name": "Soft Blip",
+   "category": "ui_tech",
+   "file": "ui_tech/soft_blip.ogg",
+   "duration_ms": 163,
+   "size_kb": 4.7,
+   "loop": false,
+   "tags": [
+    "blip"
+   ],
+   "sha256": "437d9323cf9e65510beae3ee4304c5b11dd098bda67ebc21f74ccaf71d3ef081"
+  },
+  {
+   "id": "ui_tech_bright_coin",
+   "name": "Bright Coin",
+   "category": "ui_tech",
+   "file": "ui_tech/bright_coin.ogg",
+   "duration_ms": 685,
+   "size_kb": 8.6,
+   "loop": false,
+   "tags": [
+    "coin",
+    "money",
+    "game",
+    "ನಾಣ್ಯ",
+    "ಹಣ",
+    "ದುಡ್ಡು",
+    "ಆಟ",
+    "ಗೇಮ್"
+   ],
+   "sha256": "8f2acea3b2d6f42e82e0e1a1855b7c69b1edd857db28736a937d18a354e36c1e"
+  },
+  {
+   "id": "ui_tech_retro_coin",
+   "name": "Retro Coin",
+   "category": "ui_tech",
+   "file": "ui_tech/retro_coin.ogg",
+   "duration_ms": 583,
+   "size_kb": 6.2,
+   "loop": false,
+   "tags": [
+    "coin",
+    "money",
+    "game",
+    "ನಾಣ್ಯ",
+    "ಹಣ",
+    "ದುಡ್ಡು",
+    "ಆಟ",
+    "ಗೇಮ್"
+   ],
+   "sha256": "1571ee5b1c120d9f1e50fb8030c5506caf551d42fbcffc79faca53a52153e648"
+  },
+  {
+   "id": "ui_tech_retro_extra_life",
+   "name": "Retro Extra Life",
+   "category": "ui_tech",
+   "file": "ui_tech/retro_extra_life.ogg",
+   "duration_ms": 815,
+   "size_kb": 9.5,
+   "loop": false,
+   "tags": [
+    "game",
+    "win",
+    "up",
+    "ಆಟ",
+    "ಗೇಮ್",
+    "ಗೆಲುವು",
+    "ಮೇಲೆ"
+   ],
+   "sha256": "e46f9ba168fc4b58e37d6b5056327406693af29905ac6a4952fa0725a05f4a1b"
+  },
+  {
+   "id": "ui_tech_retro_level_up",
+   "name": "Retro Level Up",
+   "category": "ui_tech",
+   "file": "ui_tech/retro_level_up.ogg",
+   "duration_ms": 1053,
+   "size_kb": 13.0,
+   "loop": false,
+   "tags": [
+    "game",
+    "win",
+    "growth",
+    "ಆಟ",
+    "ಗೇಮ್",
+    "ಗೆಲುವು",
+    "ಬೆಳವಣಿಗೆ"
+   ],
+   "sha256": "6d4cc2afa19e4d9957a37df18388ed53a1d8766e83ade3e81ec4e5cb2e3b462a"
+  },
+  {
+   "id": "ui_tech_retro_victory",
+   "name": "Retro Victory",
+   "category": "ui_tech",
+   "file": "ui_tech/retro_victory.ogg",
+   "duration_ms": 1477,
+   "size_kb": 16.4,
+   "loop": false,
+   "tags": [
+    "game",
+    "win",
+    "ಆಟ",
+    "ಗೇಮ್",
+    "ಗೆಲುವು"
+   ],
+   "sha256": "3885bfc8e9865fa7da1db051099f82165229d5abf052bb01cd949f4ccf0f582a"
+  },
+  {
+   "id": "ui_tech_retro_power_up",
+   "name": "Retro Power Up",
+   "category": "ui_tech",
+   "file": "ui_tech/retro_power_up.ogg",
+   "duration_ms": 741,
+   "size_kb": 9.9,
+   "loop": false,
+   "tags": [
+    "game",
+    "up",
+    "ಆಟ",
+    "ಗೇಮ್",
+    "ಮೇಲೆ"
+   ],
+   "sha256": "b6bcafbde88715cf2277b5919f9530c5c879308f362aff0338fff8fad7641a32"
+  },
+  {
+   "id": "ui_tech_retro_menu_blip",
+   "name": "Retro Menu Blip",
+   "category": "ui_tech",
+   "file": "ui_tech/retro_menu_blip.ogg",
+   "duration_ms": 189,
+   "size_kb": 4.6,
+   "loop": false,
+   "tags": [
+    "game",
+    "menu",
+    "ಆಟ",
+    "ಗೇಮ್"
+   ],
+   "sha256": "f12e82c9c7361ed992c1ad64c3ee5b9ba5ff757cd9786c6e377fd58817241145"
+  },
+  {
+   "id": "ui_tech_short_glitch",
+   "name": "Short Glitch",
+   "category": "ui_tech",
+   "file": "ui_tech/short_glitch.ogg",
+   "duration_ms": 312,
+   "size_kb": 7.7,
+   "loop": false,
+   "tags": [
+    "glitch",
+    "technology",
+    "ತಂತ್ರಜ್ಞಾನ",
+    "ಟೆಕ್ನಾಲಜಿ"
+   ],
+   "sha256": "10db7bc2a4220485a2175a73fd1d412d72fbc35b37cc490b40478c336710133f"
+  },
+  {
+   "id": "ui_tech_glitch_burst",
+   "name": "Glitch Burst",
+   "category": "ui_tech",
+   "file": "ui_tech/glitch_burst.ogg",
+   "duration_ms": 720,
+   "size_kb": 11.0,
+   "loop": false,
+   "tags": [
+    "glitch",
+    "technology",
+    "ತಂತ್ರಜ್ಞಾನ",
+    "ಟೆಕ್ನಾಲಜಿ"
+   ],
+   "sha256": "68899261ad79eb16fffce41bf8c1d2bcd1372044b84466910a4b455922825637"
+  },
+  {
+   "id": "ui_tech_data_glitch",
+   "name": "Data Glitch",
+   "category": "ui_tech",
+   "file": "ui_tech/data_glitch.ogg",
+   "duration_ms": 490,
+   "size_kb": 9.3,
+   "loop": false,
+   "tags": [
+    "glitch",
+    "technology",
+    "data",
+    "ತಂತ್ರಜ್ಞಾನ",
+    "ಟೆಕ್ನಾಲಜಿ",
+    "ಡೇಟಾ"
+   ],
+   "sha256": "a0106993a3cfb4d06f0f462e6e86c864fbee13b9e97f657bb75ce4ad10c0e07c"
+  },
+  {
+   "id": "ui_tech_stutter_glitch",
+   "name": "Stutter Glitch",
+   "category": "ui_tech",
+   "file": "ui_tech/stutter_glitch.ogg",
+   "duration_ms": 628,
+   "size_kb": 10.2,
+   "loop": false,
+   "tags": [
+    "glitch",
+    "technology",
+    "ತಂತ್ರಜ್ಞಾನ",
+    "ಟೆಕ್ನಾಲಜಿ"
+   ],
+   "sha256": "196f1f49075119be55f66499cdc13d9bd9c83272b4567ce438e2ef80c3bcf300"
+  },
+  {
+   "id": "ui_tech_scramble_glitch",
+   "name": "Scramble Glitch",
+   "category": "ui_tech",
+   "file": "ui_tech/scramble_glitch.ogg",
+   "duration_ms": 572,
+   "size_kb": 9.8,
+   "loop": false,
+   "tags": [
+    "glitch",
+    "technology",
+    "ತಂತ್ರಜ್ಞಾನ",
+    "ಟೆಕ್ನಾಲಜಿ"
+   ],
+   "sha256": "97f196957a49fae4127169d42b09a9e5def268ccde3b153c741e690f95b590b6"
+  },
+  {
+   "id": "ui_tech_pro_glitch",
+   "name": "Pro Glitch",
+   "category": "ui_tech",
+   "file": "ui_tech/pro_glitch.ogg",
+   "duration_ms": 683,
+   "size_kb": 12.4,
+   "loop": false,
+   "tags": [
+    "glitch",
+    "technology",
+    "ತಂತ್ರಜ್ಞಾನ",
+    "ಟೆಕ್ನಾಲಜಿ"
+   ],
+   "sha256": "d8c962503bb0b8e1cc54ba45e912a3d7bf2fb2f7a22e71d3b479ce482784e7c3"
+  },
+  {
+   "id": "ui_tech_laser_zap",
+   "name": "Laser Zap",
+   "category": "ui_tech",
+   "file": "ui_tech/laser_zap.ogg",
+   "duration_ms": 524,
+   "size_kb": 6.8,
+   "loop": false,
+   "tags": [
+    "laser",
+    "technology",
+    "ತಂತ್ರಜ್ಞಾನ",
+    "ಟೆಕ್ನಾಲಜಿ"
+   ],
+   "sha256": "06b95105e7803c1d5f6f19a169db730e5853bf303d601cdef54e490683ba52e1"
+  },
+  {
+   "id": "ui_tech_laser_shot",
+   "name": "Laser Shot",
+   "category": "ui_tech",
+   "file": "ui_tech/laser_shot.ogg",
+   "duration_ms": 1104,
+   "size_kb": 12.2,
+   "loop": false,
+   "tags": [
+    "laser",
+    "space",
+    "ಬಾಹ್ಯಾಕಾಶ"
+   ],
+   "sha256": "e19d4001adc224f19f79a6d5b178088afa0512c5e9913f1d66ac5cdc5700dfe4"
+  },
+  {
+   "id": "ui_tech_synth_power_up",
+   "name": "Synth Power Up",
+   "category": "ui_tech",
+   "file": "ui_tech/synth_power_up.ogg",
+   "duration_ms": 2118,
+   "size_kb": 17.1,
+   "loop": false,
+   "tags": [
+    "technology",
+    "on",
+    "ತಂತ್ರಜ್ಞಾನ",
+    "ಟೆಕ್ನಾಲಜಿ",
+    "ಆನ್"
+   ],
+   "sha256": "118f203cbe5b50b3d53219c2f971bb4ce8ee7c72f9e6ccc0e2b77df43210c043"
+  },
+  {
+   "id": "ui_tech_synth_power_down",
+   "name": "Synth Power Down",
+   "category": "ui_tech",
+   "file": "ui_tech/synth_power_down.ogg",
+   "duration_ms": 1621,
+   "size_kb": 9.3,
+   "loop": false,
+   "tags": [
+    "technology",
+    "off",
+    "ತಂತ್ರಜ್ಞಾನ",
+    "ಟೆಕ್ನಾಲಜಿ",
+    "ಆಫ್"
+   ],
+   "sha256": "2e3a1923b886e856ebf87008d0774e3c317316167a5f2087722f9dec46d7f64b"
+  },
+  {
+   "id": "ui_tech_sci_fi_door",
+   "name": "Sci-Fi Door",
+   "category": "ui_tech",
+   "file": "ui_tech/sci_fi_door.ogg",
+   "duration_ms": 991,
+   "size_kb": 11.7,
+   "loop": false,
+   "tags": [
+    "door",
+    "technology",
+    "space",
+    "ಬಾಗಿಲು",
+    "ತಂತ್ರಜ್ಞಾನ",
+    "ಟೆಕ್ನಾಲಜಿ",
+    "ಬಾಹ್ಯಾಕಾಶ"
+   ],
+   "sha256": "0b43c5dab946932fa3b4cdc0a9e93fa34830ab7f4e75c261304cc3d2abffe668"
+  },
+  {
+   "id": "ui_tech_spaceship_hum_loop",
+   "name": "Spaceship Hum Loop",
+   "category": "ui_tech",
+   "file": "ui_tech/spaceship_hum_loop.ogg",
+   "duration_ms": 12000,
+   "size_kb": 101.5,
+   "loop": true,
+   "tags": [
+    "space",
+    "technology",
+    "ambience",
+    "ಬಾಹ್ಯಾಕಾಶ",
+    "ತಂತ್ರಜ್ಞಾನ",
+    "ಟೆಕ್ನಾಲಜಿ"
+   ],
+   "sha256": "3b6c522a68c4959c4ff4dba278b4bbd38f825928560b8ce7a59ade1ead73331d"
+  },
+  {
+   "id": "ui_tech_hard_drive",
+   "name": "Hard Drive",
+   "category": "ui_tech",
+   "file": "ui_tech/hard_drive.ogg",
+   "duration_ms": 6041,
+   "size_kb": 57.2,
+   "loop": false,
+   "tags": [
+    "computer",
+    "data",
+    "technology",
+    "ಕಂಪ್ಯೂಟರ್",
+    "ಡೇಟಾ",
+    "ತಂತ್ರಜ್ಞಾನ",
+    "ಟೆಕ್ನಾಲಜಿ"
+   ],
+   "sha256": "379f61ce4a68691eb1183b355d4d1c7da9bad021856660d703e4b959fb01244e"
+  },
+  {
+   "id": "ui_tech_phone_ring",
+   "name": "Phone Ring",
+   "category": "ui_tech",
+   "file": "ui_tech/phone_ring.ogg",
+   "duration_ms": 1618,
+   "size_kb": 16.1,
+   "loop": false,
+   "tags": [
+    "phone",
+    "call",
+    "ಫೋನ್",
+    "ಮೊಬೈಲ್",
+    "ಕರೆ"
+   ],
+   "sha256": "bb5e439c76f92c81dac7c05ccded0d30a5ef7272f9958790e24d5d5337493df2"
+  },
+  {
+   "id": "ui_tech_phone_vibrate",
+   "name": "Phone Vibrate",
+   "category": "ui_tech",
+   "file": "ui_tech/phone_vibrate.ogg",
+   "duration_ms": 1630,
+   "size_kb": 17.2,
+   "loop": false,
+   "tags": [
+    "phone",
+    "notification",
+    "ಫೋನ್",
+    "ಮೊಬೈಲ್",
+    "ನೋಟಿಫಿಕೇಶನ್"
+   ],
+   "sha256": "f7818dc4e10a94b96987838b21db0cda068f5e530402ffbd4ba1ee7d72535750"
+  },
+  {
+   "id": "ui_tech_doorbell",
+   "name": "Doorbell",
+   "category": "ui_tech",
+   "file": "ui_tech/doorbell.ogg",
+   "duration_ms": 3709,
+   "size_kb": 32.7,
+   "loop": false,
+   "tags": [
+    "bell",
+    "door",
+    "house",
+    "ಗಂಟೆ",
+    "ಬೆಲ್",
+    "ಬಾಗಿಲು",
+    "ಮನೆ"
+   ],
+   "sha256": "87f7d29595b49071ec0ec62c0f796e11c41d43079a256fb3fdf33f25440bdd85"
+  },
+  {
+   "id": "ui_tech_printer",
+   "name": "Printer",
+   "category": "ui_tech",
+   "file": "ui_tech/printer.ogg",
+   "duration_ms": 3567,
+   "size_kb": 34.8,
+   "loop": false,
+   "tags": [
+    "computer",
+    "paper",
+    "ಕಂಪ್ಯೂಟರ್",
+    "ಕಾಗದ"
+   ],
+   "sha256": "4a9b3069bc950016d1333127794514a89bce575850857752b516f10e6b7d53e1"
+  },
+  {
+   "id": "ui_tech_robot_arm",
+   "name": "Robot Arm",
+   "category": "ui_tech",
+   "file": "ui_tech/robot_arm.ogg",
+   "duration_ms": 2144,
+   "size_kb": 21.1,
+   "loop": false,
+   "tags": [
+    "robot",
+    "technology",
+    "ರೋಬೋಟ್",
+    "ತಂತ್ರಜ್ಞಾನ",
+    "ಟೆಕ್ನಾಲಜಿ"
+   ],
+   "sha256": "b8af584cd4c6001511cbf08de7922f2b4167e11c0102632b9f30309ebd4829a8"
+  },
+  {
+   "id": "ui_tech_robot_power_down",
+   "name": "Robot Power Down",
+   "category": "ui_tech",
+   "file": "ui_tech/robot_power_down.ogg",
+   "duration_ms": 2792,
+   "size_kb": 26.0,
+   "loop": false,
+   "tags": [
+    "robot",
+    "technology",
+    "off",
+    "ರೋಬೋಟ್",
+    "ತಂತ್ರಜ್ಞಾನ",
+    "ಟೆಕ್ನಾಲಜಿ",
+    "ಆಫ್"
+   ],
+   "sha256": "5fd7746827aef4881f99ac8b192ea1bdf9d6996ab03a056a33cc05b0b931a612"
+  },
+  {
+   "id": "ui_tech_energy_shield_up",
+   "name": "Energy Shield Up",
+   "category": "ui_tech",
+   "file": "ui_tech/energy_shield_up.ogg",
+   "duration_ms": 2827,
+   "size_kb": 26.8,
+   "loop": false,
+   "tags": [
+    "technology",
+    "on",
+    "ತಂತ್ರಜ್ಞಾನ",
+    "ಟೆಕ್ನಾಲಜಿ",
+    "ಆನ್"
+   ],
+   "sha256": "ea182343929a8a33765c59b8132f9f816b4cea07cc17c609d2114481fcf1ad9a"
+  },
+  {
+   "id": "ui_tech_warp_drive_charge",
+   "name": "Warp Drive Charge",
+   "category": "ui_tech",
+   "file": "ui_tech/warp_drive_charge.ogg",
+   "duration_ms": 7229,
+   "size_kb": 60.8,
+   "loop": false,
+   "tags": [
+    "space",
+    "technology",
+    "ಬಾಹ್ಯಾಕಾಶ",
+    "ತಂತ್ರಜ್ಞಾನ",
+    "ಟೆಕ್ನಾಲಜಿ"
+   ],
+   "sha256": "e71758aacc2192e9727cbeaba877a888d71d047a8a0fbb47ff3b58c57bbf81fe"
+  },
+  {
+   "id": "ui_tech_laptop_lid_close",
+   "name": "Laptop Lid Close",
+   "category": "ui_tech",
+   "file": "ui_tech/laptop_lid_close.ogg",
+   "duration_ms": 351,
+   "size_kb": 6.2,
+   "loop": false,
+   "tags": [
+    "computer",
+    "close",
+    "ಕಂಪ್ಯೂಟರ್",
+    "ಮುಚ್ಚು"
+   ],
+   "sha256": "93e397ead10050cba5c4dbdc25a7129c6b54ba3d58075c143d769931387a2a55"
+  }
+ ]
+}
