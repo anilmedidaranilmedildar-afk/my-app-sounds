@@ -1,0 +1,463 @@
+# source ; name ; tags            (source = an earshot design, or recipe:<name> for an earshot cookbook recipe)
+# Extra options after a third ";" : dur=<s>  pitch=<note>
+[content_creator]
+pop/soft ; Soft Pop ; pop
+pop/bubble ; Bubble Pop ; pop bubble
+pop/pluck ; Pluck Pop ; pop
+ui_pop/boop ; Boop Pop ; pop
+ui_pop/fall ; Falling Pop ; pop
+ui_pop/wide ; Wide Pop ; pop
+ui_pop/step ; Step Pop ; pop
+pro_pop/bloop ; Bloop Pop ; pop
+pro_pop/chirp ; Chirp Pop ; pop
+pro_pop/double ; Double Pop ; pop
+pro_pop_in/round ; Round Pop In ; pop appear
+pro_pop_in/airy ; Airy Pop In ; pop appear
+pro_pop_in/deep ; Deep Pop In ; pop appear
+like/pop ; Like Pop ; like pop
+click/mouse ; Mouse Click ; click mouse computer
+click/cursor ; Cursor Click ; click mouse
+click/double ; Double Click ; click mouse
+click/thock ; Thock Click ; click
+pen/click ; Pen Click ; click pen
+snap/finger ; Finger Snap ; snap
+clap/hands ; Single Clap ; clap
+applause/audience ; Small Audience Applause ; applause clap congratulations
+crowd/cheer ; Crowd Cheer ; cheer crowd win
+clapperboard/clap ; Film Clapperboard ; film start action
+camera/shutter ; Film Camera Shutter ; camera photo
+shutter/dslr ; DSLR Shutter ; camera photo
+shutter/mirror ; Mirror Shutter ; camera photo
+shutter/film ; Classic Shutter ; camera photo
+shutter/quick ; Quick Shutter ; camera photo
+complete/shutter ; Big Camera Shutter ; camera photo
+whoosh/fast ; Fast Whoosh ; whoosh transition fast
+whoosh/soft ; Soft Whoosh ; whoosh transition
+whoosh/airy ; Airy Whoosh ; whoosh transition
+whoosh/heavy ; Heavy Whoosh ; whoosh transition
+whoosh/stick ; Stick Whoosh ; whoosh fast
+whoosh/sweep ; Gentle Sweep Whoosh ; whoosh transition
+whoosh/cloth ; Cloth Whoosh ; whoosh transition
+whoosh/pass ; Pass-By Whoosh ; whoosh transition
+whoosh_fast/crisp ; Crisp Whoosh ; whoosh transition fast
+whoosh_fast/tight ; Tight Whoosh ; whoosh transition fast
+whoosh_fast/whip ; Whip Whoosh ; whoosh transition fast
+whoosh_fast/whistle ; Whistle Whoosh ; whoosh transition fast
+whoosh_fast/reverse ; Reverse Whoosh ; whoosh transition reverse
+whoosh_fast/sleeve ; Sleeve Whoosh ; whoosh transition
+swoosh/in ; Swoosh In ; swoosh transition appear
+swoosh/out ; Swoosh Out ; swoosh transition disappear
+send/swoosh ; Send Swoosh ; swoosh message
+swish/bright ; Bright Swish ; swoosh fast
+swish/soft ; Soft Swish ; swoosh
+swish/zing ; Zing Swish ; swoosh fast highlight
+swipe/hand ; Hand Swipe ; swipe transition
+swipe/flick ; Flick Swipe ; swipe transition
+swipe/glide ; Glide Swipe ; swipe transition
+swipe/paper ; Paper Swipe ; swipe paper transition
+swipe/velvet ; Velvet Swipe ; swipe transition
+slide/panel ; Panel Slide ; slide transition
+slide/paper ; Paper Slide ; slide paper
+paper/page ; Page Turn ; page book transition
+next/page ; Quick Page Flick ; page book next
+paper/tear ; Paper Tear ; paper transition
+pro_zip/up ; Zip Up ; zip transition up
+pro_zip/down ; Zip Down ; zip transition down
+pro_zip/arc ; Zip Arc ; zip transition
+shine/air ; Shine Highlight ; shine highlight
+shine/glint ; Glint Highlight ; shine highlight star
+shine/sweep ; Shimmer Sweep ; shine highlight
+shine/blade ; Blade Shine ; shine highlight
+sparkle/burst ; Sparkle Burst ; sparkle highlight star
+gem/sparkle ; Gem Sparkle ; sparkle diamond gift
+marker/whiteboard ; Whiteboard Marker ; write
+pencil/write ; Pencil Writing ; write
+notify/pair ; Two Note Notification ; notification bell message
+notify/lift ; Lift Notification ; notification bell message
+notify/motif ; Melody Notification ; notification bell subscribe
+notify/single ; Single Bell Notification ; notification bell
+notify/pop ; Pop Notification ; notification pop
+notify/mid_tine ; Tine Notification ; notification bell
+bell/desk ; Desk Bell Ding ; bell ding subscribe
+bell/bike ; Bike Bell Ring ; bell subscribe bicycle
+bicycle_bell/ring ; Subscribe Bell Ring ; bell subscribe bicycle
+elevator/ding ; Elevator Ding ; ding bell arrive
+mallet/glock ; Glockenspiel Ding ; ding bell
+mallet/flourish ; Glockenspiel Flourish ; ding highlight
+note/triangle ; Triangle Ding ; ding bell
+cash_register/open ; Cash Register ; money sale business
+coins/handful ; Handful Of Coins ; money coin
+coin/drop ; Coin Drop ; money coin
+coin/flip ; Coin Flip ; money coin
+like/twinkle ; Like Twinkle ; like sparkle
+stop/tape ; Tape Stop ; stop transition
+record/scratch ; Record Scratch ; stop funny music
+party_popper/pop ; Party Popper ; party celebration birthday
+clock/tick ; Clock Tick ; clock time
+clock/ticktock ; Clock Tick Tock Loop ; clock time wait
+stopwatch/tick ; Stopwatch ; clock time
+logo_sting/spark ; Spark Logo Sting ; logo intro
+logo_sting/soft_bloom ; Soft Bloom Logo Sting ; logo intro
+logo_sting/whoosh_glass ; Glass Logo Sting ; logo intro whoosh
+logo/duo ; Two Note Logo ; logo intro
+logo/motif ; Four Note Logo ; logo intro
+startup/rise ; Calm Intro Rise ; intro start
+shutdown/fall ; Calm Outro Fall ; outro end
+crackle/vinyl ; Vinyl Crackle Loop ; music old
+recipe:film_projector ; Film Projector ; film old
+[comedy]
+jump/spring ; Spring Boing ; boing spring jump funny
+pop/mouth ; Mouth Pop ; pop mouth funny
+cork/pop ; Cork Pop ; pop bottle funny
+cork/bottle ; Hollow Cork Pop ; pop bottle funny
+receive/cork ; Tiny Cork Plop ; pop funny
+balloon/burst ; Balloon Burst ; balloon pop birthday
+bubblewrap/pop ; Bubble Wrap Pop ; pop bubble
+bubble/rise ; Rising Bubbles ; bubble water funny
+straw/bubbles ; Straw Bubbles ; bubble water funny
+drip/bloop ; Water Bloop ; water drop funny
+drip/plink ; Water Plink ; water drop
+water/plop ; Water Plop ; water drop funny
+toy/squeak ; Rubber Toy Squeak ; squeak toy funny
+mouse/squeak ; Mouse Squeak ; squeak animal funny
+ball/bounce ; Ball Bounce ; ball bounce
+ball/kick ; Ball Kick ; ball kick
+ping_pong/rally ; Ping Pong Rally ; ball game
+recipe:basketball ; Basketball Bounce ; ball bounce game
+hit/slap ; Slap ; slap hit funny
+slapstick/crack ; Slapstick Crack ; slap hit funny
+punch/body ; Comic Punch ; punch hit fight
+person/fall ; Person Falling Down ; fall funny
+drop/sack ; Heavy Bag Drop ; fall drop
+saucepan/hit ; Saucepan Bonk ; hit kitchen funny
+pot/clang ; Pot Clang ; hit kitchen funny
+can/drop ; Tin Can Drop ; fall drop funny
+note/cowbell ; Cowbell Bonk ; bell hit funny
+note/wood_block ; Wood Block Tock ; hit funny
+note/xylophone ; Xylophone Plink ; music funny
+mallet/up4 ; Xylophone Run Up ; music funny up
+burp/person ; Burp ; burp food funny
+hiccup/person ; Hiccup ; hiccup funny
+sneeze/person ; Sneeze ; sneeze sick funny
+snore/person ; Snoring ; sleep snore funny
+yawn/person ; Yawn ; sleep tired yawn
+cough/person ; Cough ; cough sick
+sigh/person ; Sigh ; sigh sad tired
+gasp/breath ; Surprised Gasp ; surprise shock
+kiss/lips ; Kiss ; kiss love
+laugh/person ; Person Laughing ; laugh funny happy
+laugh/crowd ; Group Laughing ; laugh funny happy crowd
+baby/cry ; Baby Crying ; baby cry sad
+crowd/boo ; Crowd Boo ; crowd lose bad
+whistle/person ; Finger Whistle ; whistle call
+teeth/chatter ; Teeth Chatter ; cold fear funny
+recipe:stomach_growl ; Stomach Growl ; hungry food funny
+apple/bite ; Crunchy Apple Bite ; eat food fruit
+toilet/flush ; Toilet Flush ; toilet water funny
+duck/quack ; Duck Quack ; duck animal funny
+chicken/cluck ; Chicken Cluck ; chicken animal funny
+rooster/crow ; Rooster Crow ; chicken animal morning
+cow/moo ; Cow Moo ; cow animal
+goat/bleat ; Goat Bleat ; goat animal funny
+sheep/bleat ; Sheep Baa ; sheep animal
+pig/oink ; Pig Oink ; pig animal funny
+donkey/bray ; Donkey Hee-Haw ; donkey animal funny
+dog/bark ; Dog Bark ; dog animal
+dog/small ; Small Dog Yap ; dog animal funny
+puppy/whimper ; Puppy Whimper ; dog animal sad
+cat/meow ; Cat Meow ; cat animal
+frog/croak ; Frog Croak ; frog animal funny
+monkey/screech ; Monkey Screech ; monkey animal funny
+elephant/trumpet ; Elephant Trumpet ; elephant animal
+horse/neigh ; Horse Neigh ; horse animal
+parrot/squawk ; Parrot Squawk ; bird animal funny
+fly/buzz ; Fly Buzz ; insect funny
+mosquito/buzz ; Mosquito Buzz ; insect funny
+car_horn/honk ; Car Horn Honk ; car horn
+lose/descend ; Losing Tune ; lose sad fail
+lose/chip ; Retro Game Over ; lose game fail
+hurt/chip ; Retro Hurt ; hurt game
+jump/chip ; Retro Jump ; jump game
+jump/chip_double ; Retro Double Jump ; jump game
+teleport/chip ; Retro Teleport ; game disappear transition
+footstep/chip ; Retro Footstep ; walk game
+splash/small ; Small Splash ; water splash
+splash/big ; Big Splash ; water splash fall
+teleport/out ; Suck And Pop ; pop disappear transition
+teleport/in ; Magic Pop In ; magic pop appear transition
+drum/roll ; Drum Roll ; drum wait surprise
+pinball/play ; Pinball Machine ; game funny
+recipe:wind_up_toy ; Wind-Up Toy ; toy funny
+recipe:bowling_strike ; Bowling Strike ; ball game win
+recipe:measuring_tape ; Measuring Tape Snap ; snap funny
+recipe:slot_machine ; Slot Machine ; money game win
+plate/break ; Plate Break ; break kitchen
+bed/playful ; Playful Tune Loop ; music funny happy
+[horror]
+drone/dark ; Dark Drone ; drone dark horror
+swell/gong ; Dark Metal Swell ; dark horror tension
+reverse_swell/dark ; Dark Reverse Swell ; reverse horror tension
+rumble/quake ; Earthquake Rumble Loop ; rumble earthquake
+cut_hit/rumble ; Rumble Hit ; rumble hit
+pro_impact/rumble ; Low Rumble Impact ; rumble hit
+riser/dark ; Dark Riser ; riser tension horror
+riser/tension ; Tension Riser ; riser tension
+riser/shepard ; Endless Tension Riser ; riser tension
+rise/tension ; Drum Tension Rise ; riser tension drum
+rise/hit ; Backwards Door Riser ; riser reverse door
+rise/reverse ; Reverse Whoosh Rise ; riser reverse
+roll/drum ; Growing Bass Drum Roll ; tension drum
+sub/swell ; Sub Bass Swell ; tension dark
+downlifter/shepard_fall ; Endless Falling Tone ; fall tension horror
+sting/reveal ; Reveal Sting ; sting shock surprise
+impact/suck ; Suck And Hit ; shock hit horror
+slam/title ; Punchy Slam ; shock hit
+impact/slam ; Dark Door Slam ; door shock hit
+door/slam ; Heavy Door Slam ; door shock
+recipe:door_slam_hall ; Door Slam In Hall ; door shock horror
+door/creak ; Creaking Door ; door horror
+floor/creak ; Creaking Floor ; walk horror house
+swing/creak ; Creaking Swing ; horror
+bed/creak ; Creaking Bed ; horror
+gate/metal ; Metal Gate Slam ; door horror
+chain/rattle ; Chain Rattle ; chain horror
+door/knock ; Knock On Door ; door knock
+knock/door ; Three Door Knocks ; door knock
+heart/beat ; Close Heartbeat ; heartbeat fear heart
+heartbeat/pulse ; Heartbeat Loop ; heartbeat fear heart
+breath/pant ; Panting Breath ; breath fear run
+scream/person ; Fearful Scream ; scream fear horror
+recipe:evil_laugh ; Evil Laugh ; laugh evil horror
+recipe:ghost_passing ; Ghost Passing By ; ghost horror
+recipe:monster_growl ; Monster Growl ; monster horror
+recipe:zombie_groan ; Zombie Groan ; zombie horror
+recipe:zombie_horde ; Zombie Horde ; zombie horror
+recipe:werewolf_howl ; Werewolf Howl ; wolf horror night
+recipe:alien_growl ; Alien Growl ; monster horror
+recipe:goblin_cackle ; Goblin Cackle ; laugh evil horror
+recipe:goblin_death ; Goblin Shriek ; scream monster horror
+recipe:giant_footsteps ; Giant Footsteps ; walk monster horror
+recipe:dog_growl ; Dog Growl ; dog fear animal
+bear/growl ; Bear Growl ; bear fear animal
+lion/roar ; Lion Roar ; lion fear animal
+wolf/howl ; Wolf Howl ; wolf night horror
+owl/hoot ; Owl Hoot ; owl night
+crow/caw ; Crow Caw ; crow bird horror
+cat/hiss ; Cat Hiss ; cat fear animal
+snake/rattle ; Rattlesnake ; snake fear animal
+night/crickets ; Night Crickets Loop ; night insect ambience
+jungle/night ; Night Jungle Loop ; night forest ambience
+wind/window ; Howling Window Wind Loop ; wind horror ambience
+wind/gale ; Night Gale Loop ; wind storm ambience
+underwater/deep ; Deep Underwater Loop ; water dark ambience
+thunder/crack ; Close Thunder Crack ; thunder rain storm
+thunder/distant ; Distant Thunder ; thunder rain storm
+thunder/roll ; Rolling Thunder ; thunder rain storm
+note/church_bell ; Church Bell Toll ; bell horror
+note/singing_bowl ; Eerie Singing Bowl ; bell horror
+note/music_box ; Music Box Note ; music horror toy
+step/floorboard ; Old Floor Footstep ; walk horror house
+step/twigs ; Footstep On Twigs ; walk forest
+trap/snap ; Trap Snap ; shock snap
+sword/draw ; Blade Drawn ; sword fear
+[cinematic]
+sub_drop/pro ; Pro Sub Drop ; drop bass
+sub_drop/long ; Long Sub Drop ; drop bass
+sub_drop/gritty ; Gritty Sub Drop ; drop bass
+sub_drop/punch ; Punch Sub Drop ; drop bass hit
+pro_sub_drop/ref ; Designed Sub Drop ; drop bass
+pro_sub_drop/quick ; Quick Sub Drop ; drop bass
+fall/sub ; Sinking Sub Boom ; drop bass boom
+impact/classic ; Classic Cinematic Impact ; impact hit film
+impact/deep ; Deep Cinematic Impact ; impact hit film
+impact/blast ; Blast Impact ; impact hit film
+impact/metal ; Metal Impact ; impact hit film
+impact/punch ; Punch Impact ; impact hit film
+impact/swell ; Swell Impact ; impact hit film
+pro_impact/deep ; Deep Sub Impact ; impact hit bass
+pro_impact/air ; Airy Sub Impact ; impact hit
+pro_impact/swell ; Swelling Sub Impact ; impact hit
+cut_hit/punch ; Cut Punch Hit ; impact hit transition
+cut_hit/air ; Cut Air Hit ; impact hit transition
+boom/heavy ; Heavy Boom ; boom hit
+boom/wide ; Wide Boom ; boom hit
+boom/deep ; Deep Boom ; boom hit
+bass_drum/orchestral ; Orchestral Bass Drum ; boom drum
+timpani/hit ; Timpani Hit ; boom drum
+roll/timpani ; Timpani Roll ; drum tension
+gong/hit ; Gong Hit ; gong hit
+cymbal/orchestral ; Orchestral Cymbal Crash ; cymbal hit
+cymbal/reverse ; Reverse Cymbal ; reverse riser
+reverse_swell/cymbal ; Reverse Cymbal Swell ; reverse riser
+reverse_swell/ring ; Ringing Reverse Swell ; reverse riser
+swell/cymbal ; Cymbal Roll Swell ; riser tension
+swell/air ; Air Swell ; riser transition
+braam/brass ; Brass Braam ; braam film
+braam/hit ; Braam Hit ; braam film hit
+braam/swell ; Braam Swell ; braam film
+brass/low ; Low Brass Note ; braam film
+riser/build ; Build Riser ; riser tension
+riser/rush ; Rush Riser ; riser tension
+riser/swell ; Swell Riser ; riser tension
+riser/air ; Air Riser ; riser tension
+riser/tone ; Tone Riser ; riser tension
+rise/air ; Rushing Air Rise ; riser transition
+sweep/noise ; Noise Sweep ; riser transition
+pro_riser/roll ; Digital Roll Riser ; riser technology
+downlifter/air_fall ; Air Downlifter ; down transition
+downlifter/sub_sink ; Sub Downlifter ; down bass transition
+downlifter/synth_fall ; Synth Downlifter ; down transition
+fall/air ; Falling Air ; down transition
+whoosh_big/deep ; Deep Big Whoosh ; whoosh transition film
+whoosh_big/gust ; Gust Big Whoosh ; whoosh transition film
+whoosh_big/jet ; Jet Big Whoosh ; whoosh transition film
+whoosh_big/cape ; Cape Big Whoosh ; whoosh transition film
+whoosh_big/reverse ; Reverse Big Whoosh ; whoosh transition reverse
+whoosh_big/thump ; Whoosh Thump ; whoosh transition hit
+whoosh_big/thump_deep ; Deep Whoosh Thump ; whoosh transition hit
+whoosh/long ; Long Deep Whoosh ; whoosh transition film
+pro_whoosh_big/gritty ; Gritty Whoosh Swell ; whoosh transition
+pass/flyby ; Fast Flyby ; whoosh fast
+explosion/huge ; Huge Explosion ; explosion fire
+explosion/big ; Big Explosion ; explosion fire
+explosion/near ; Close Explosion ; explosion fire
+explosion/far ; Far Explosion ; explosion
+fire/whoosh ; Fire Whoosh ; fire whoosh
+sting/soft ; Soft Piano Sting ; piano sad sting
+logo/bloom ; Hall Chord Bloom ; logo film intro
+pad/strings ; String Pad ; music film
+pad/warm ; Warm Pad ; music film
+hit/crit ; Critical Hit ; hit punch fight
+hit/punch ; Heavy Punch ; hit punch fight
+sword/swing ; Sword Swing ; sword fight whoosh
+clash/sword ; Sword Clash ; sword fight
+break/glass ; Glass Shatter ; glass break
+break/rock ; Rock Break ; rock break
+heavy_drop/floor ; Heavy Drop ; drop hit fall
+rocket/launch ; Rocket Launch ; rocket space launch
+helicopter/rotor ; Helicopter ; helicopter
+pass/jet ; Jet Pass Overhead ; plane
+train/pass ; Train Passing ; train
+car_engine/start ; Car Engine Start ; car start
+tyres/screech ; Tyre Screech ; car stop
+siren/pass ; Siren Passing ; siren police emergency
+recipe:car_crash ; Car Crash ; car accident hit
+recipe:cannon ; Cannon Fire ; explosion fight
+recipe:rocks_tumbling ; Rocks Tumbling ; rock fall
+recipe:dragon_fire ; Dragon Fire ; fire monster
+recipe:fireball_spell ; Fireball Spell ; fire magic
+recipe:ice_spell ; Ice Spell ; ice magic
+recipe:tornado ; Tornado ; wind storm
+recipe:waterfall ; Waterfall ; water nature
+magic/cast ; Magic Cast ; magic
+sparkle/magic ; Magic Shimmer Loop ; magic sparkle
+rain/leaves ; Soft Rain Loop ; rain nature ambience
+rain/window ; Rain On Window Loop ; rain house ambience
+wind/open ; Open Wind Loop ; wind nature ambience
+fire/camp ; Campfire Loop ; fire nature ambience
+waves/sand ; Beach Waves Loop ; sea water ambience
+stream/brook ; Small Stream Loop ; river water ambience
+forest/morning ; Morning Forest Birds Loop ; forest bird morning ambience
+city/street ; City Street Loop ; city road ambience
+cafe/busy ; Busy Restaurant Loop ; hotel food ambience
+[ui_tech]
+tap/finger ; Finger Tap ; tap button
+tap/soft ; Soft Tap ; tap button
+tap/glass ; Glass Tap ; tap button
+tap/tone ; Tone Tap ; tap button
+pro_tap/double ; Double Tap ; tap button
+click/snap ; Snap Click ; click button
+click/soft ; Soft Click ; click button
+click/tink ; Tink Click ; click button
+click/trackpad ; Trackpad Click ; click computer
+switch/push ; Push Button ; click button
+switch/light ; Light Switch ; switch light
+switch/electronic ; Electronic Switch ; switch
+switch/industrial ; Big Power Switch ; switch electricity
+toggle/on ; Toggle On ; switch on
+toggle/off ; Toggle Off ; switch off
+toggle/up ; Toggle Up ; switch on
+toggle/down ; Toggle Down ; switch off
+toggle/rocker_on ; Rocker On ; switch on
+toggle/rocker_off ; Rocker Off ; switch off
+toggle/latch ; Latch Toggle ; switch
+success/rise ; Success Rise ; success correct
+success/fifth ; Success Two Notes ; success correct
+success/triad ; Success Flourish ; success correct win
+success/done ; Success Done ; success correct complete
+success/click ; Success Click ; success click
+purchase/chime ; Purchase Chime ; success money buy
+checkpoint/chime ; Checkpoint Chime ; success complete
+level_up/fanfare ; Level Up Fanfare ; success win growth
+win/fanfare ; Win Fanfare ; win success congratulations
+power_up/rise ; Power Up ; up growth
+power_down/fall ; Power Down ; down off
+error/fall ; Error Fall ; error wrong
+error/double ; Error Double Knock ; error wrong
+error/knock ; Error Heavy Knock ; error wrong
+ui/error_buzz ; Error Buzz ; error wrong
+buzzer/deny ; Deny Buzzer ; error wrong no
+warning/pulse ; Warning Pulse ; warning alert
+warning/knock ; Warning Knock ; warning alert
+alarm/chip ; Retro Alarm ; alert alarm
+timer/done ; Timer Done ; alert alarm time
+countdown/beep ; Countdown Beep ; countdown time
+countdown/go ; Countdown Go ; countdown start
+send/lift ; Message Sent ; message send
+receive/drop ; Message Received ; message notification
+open/lift ; Open Gesture ; open
+close/drop ; Close Gesture ; close
+delete/drop ; Delete Drop ; delete
+delete/snip ; Delete Snip ; delete cut
+next/step ; Next Step ; next
+back/step ; Back Step ; back
+menu/move ; Menu Move ; menu
+menu/select ; Menu Select ; menu correct
+menu/back ; Menu Back ; menu back
+typing_key/clicky ; Clicky Key ; typing keyboard computer
+typing_key/thock ; Thock Key ; typing keyboard computer
+typing_key/laptop ; Laptop Key ; typing keyboard computer
+typing_key/light ; Light Key ; typing keyboard computer
+keyboard/space ; Space Bar ; typing keyboard computer
+typewriter/key ; Typewriter Key ; typing old
+type/run ; Soft Typing ; typing keyboard computer
+pro_typing_run/standard ; Digital Typing ; typing technology
+pro_typing_run/soft ; Soft Digital Typing ; typing technology
+pro_typing_run/blip ; Blip Typing ; typing technology
+tick/soft ; Soft Tick ; tick
+tick/wood ; Wood Tick ; tick
+tick/glass ; Glass Tick ; tick
+tick/metal ; Metal Tick ; tick
+hover_tick/detent ; Detent Tick ; tick
+hover_tick/air ; Air Tick ; tick
+dial/click ; Dial Click ; tick
+blip/soft ; Soft Blip ; blip
+coin/bright ; Bright Coin ; coin money game
+coin/chip ; Retro Coin ; coin money game
+one_up/chip ; Retro Extra Life ; game win up
+level_up/chip ; Retro Level Up ; game win growth
+win/chip ; Retro Victory ; game win
+power_up/chip ; Retro Power Up ; game up
+menu/chip ; Retro Menu Blip ; game menu
+glitch/short ; Short Glitch ; glitch technology
+glitch/burst ; Glitch Burst ; glitch technology
+glitch/data ; Data Glitch ; glitch technology data
+glitch/stutter ; Stutter Glitch ; glitch technology
+glitch/scramble ; Scramble Glitch ; glitch technology
+pro_glitch/standard ; Pro Glitch ; glitch technology
+zap/laser ; Laser Zap ; laser technology
+laser/pulse ; Laser Shot ; laser space
+power_up/synth ; Synth Power Up ; technology on
+power_down/synth ; Synth Power Down ; technology off
+door/slide ; Sci-Fi Door ; door technology space
+space_hum/ship ; Spaceship Hum Loop ; space technology ambience
+hard_drive/spin ; Hard Drive ; computer data technology
+phone/ring ; Phone Ring ; phone call
+phone/vibrate ; Phone Vibrate ; phone notification
+doorbell/ring ; Doorbell ; bell door house
+recipe:printer ; Printer ; computer paper
+recipe:robot_arm ; Robot Arm ; robot technology
+recipe:robot_power_down ; Robot Power Down ; robot technology off
+recipe:shield_up ; Energy Shield Up ; technology on
+recipe:warp_drive ; Warp Drive Charge ; space technology
+recipe:laptop_lid ; Laptop Lid Close ; computer close
