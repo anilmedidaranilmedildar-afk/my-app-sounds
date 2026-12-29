@@ -1,0 +1,17 @@
+<!doctype html><meta charset=utf-8><style>
+*{box-sizing:border-box;margin:0}body{width:1080px;height:1920px;overflow:hidden;position:relative;background:#FFD023;font-family:'Noto Sans','Noto Sans Kannada';font-weight:700;color:#15131F}
+.a{position:absolute}svg{display:block;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.t{left:0;width:1080px;text-align:center;white-space:nowrap}.t span{display:inline-block;border-radius:44px;padding:0 48px 26px;line-height:1.4}
+.c{display:grid;place-items:center;border:10px solid #15131F;box-shadow:0 18px 0 #15131F}
+</style><script src=data.js></script><body><script>
+const I=(n,s,c,f='none',w=2.6)=>`<svg width=${s} height=${s} viewBox="0 0 24 24" style="color:${c};fill:${f};stroke-width:${w}">${ICONS[n]}</svg>`;
+const rays=[...Array(18)].map((_,i)=>`<path d="M540 1120 L${540+2200*Math.cos(i*Math.PI/9)} ${1120+2200*Math.sin(i*Math.PI/9)} L${540+2200*Math.cos((i+.5)*Math.PI/9)} ${1120+2200*Math.sin((i+.5)*Math.PI/9)}Z"/>`).join('');
+document.body.innerHTML=`<svg class=a width=1080 height=1920 style="fill:#FFBE0B;stroke:none">${rays}</svg>
+<div class="a t" style="top:140px;transform:rotate(-3deg)"><span style="background:#15131F;color:#FFD023;font-size:190px;padding-bottom:64px">ಈ ತಪ್ಪು</span></div>
+<div class="a t" style="top:488px;transform:rotate(-3deg)"><span style="background:#E3122D;color:#fff;font-size:158px;border:10px solid #15131F">ಮಾಡ್ಬೇಡಿ!</span></div>
+<div class=a style="left:270px;top:800px;width:540px;height:830px;border-radius:80px;background:#15131F;padding:18px;transform:rotate(4deg);box-shadow:0 26px 0 rgba(21,19,31,.3)"><div style="height:100%;border-radius:62px;background:#fff;display:flex;flex-direction:column;align-items:center;padding-top:70px"><svg width=250 height=175 viewBox="0 0 100 70" style="stroke:none"><rect width=100 height=70 rx=19 fill="#FF0033"/><path d="M39 20 68 35 39 50Z" fill="#fff"/></svg><div style="font-size:84px;margin-top:8px">Shorts</div></div></div>
+<div class="a c" style="left:90px;top:1180px;width:900px;height:290px;border-radius:60px;background:#fff;transform:rotate(-3deg);display:flex;justify-content:center;align-items:center;gap:34px">${I('eye',190,'#2F7BFF')}<b style="font-size:230px;line-height:1;color:#E3122D">0</b><span style="font-size:130px">Views</span></div>
+<div class="a c" style="left:740px;top:930px;width:290px;height:290px;border-radius:50%;background:#E3122D;transform:rotate(8deg)">${I('x',200,'#fff','none',3.4)}</div>
+<div class="a c" style="left:55px;top:900px;width:230px;height:230px;border-radius:62px;background:#17B978;transform:rotate(-9deg)">${I('upload',140,'#fff')}</div>
+<div class="a t" style="top:1530px;transform:rotate(2deg)"><span style="background:#15131F;color:#fff;font-size:88px;padding:0 44px 16px">Upload ಸರಿಯಾದ ರೀತಿ</span></div>`;
+</script>

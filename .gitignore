@@ -30,3 +30,8 @@ desktop.ini
 # --- Python cache (validation script) ---
 __pycache__/
 *.pyc
+
+# --- Rendered videos ---
+/output.mp4
+/thumbnail.jpg
+video/*/build/

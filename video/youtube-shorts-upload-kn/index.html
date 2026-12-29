@@ -1,0 +1,26 @@
+<!doctype html><meta charset=utf-8>
+<style>
+:root{--ink:#15131F;--red:#FF3040;--green:#17B978;--yel:#FFD023;--blue:#2F7BFF}
+*{box-sizing:border-box;margin:0}
+body{width:1080px;height:1920px;overflow:hidden;font-family:'Noto Sans','Noto Sans Kannada',sans-serif;font-weight:700;color:var(--ink);background:#FF6B5E}
+#root,#world,#bg,#bg div,#over{position:absolute;inset:0;overflow:hidden}#world,#over{overflow:visible}
+.dots{background-image:radial-gradient(rgba(21,19,31,.13) 5px,transparent 6px);background-size:60px 60px}
+.a{position:absolute;will-change:transform}
+svg.i{display:block;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.st{display:flex;align-items:center;justify-content:center;border:7px solid var(--ink);box-shadow:0 12px 0 var(--ink);border-radius:44px}
+.lab{white-space:nowrap;padding:10px 32px 14px;font-size:54px;gap:18px;line-height:1.35}
+.card{background:#fff;border:7px solid var(--ink);box-shadow:0 14px 0 var(--ink);border-radius:38px;display:flex;align-items:center;gap:26px;padding:0 34px;font-size:50px;white-space:nowrap}
+#phone{left:230px;top:300px;width:620px;height:1010px;border-radius:78px;background:var(--ink);padding:16px;box-shadow:0 26px 0 rgba(21,19,31,.28)}
+#scr{position:relative;width:588px;height:978px;border-radius:62px;overflow:hidden;background:#fff}
+.sc{position:absolute;inset:0;background:#fff;overflow:hidden}
+#notch{position:absolute;left:224px;top:14px;width:140px;height:34px;border-radius:20px;background:var(--ink);z-index:50}
+.bar{position:absolute;left:0;right:0;top:58px;height:88px;display:flex;align-items:center;padding:0 30px;font-size:38px;gap:18px;border-bottom:3px solid #ECEBF1}
+.btn{position:absolute;border-radius:50px;display:flex;align-items:center;justify-content:center;font-size:38px}
+.row{position:absolute;left:24px;right:24px;border-radius:28px;background:#F2F1F6;display:flex;align-items:center;gap:22px;padding:0 24px;font-size:34px}
+.radio{width:46px;height:46px;border-radius:50%;border:6px solid #8A8796;flex:none;display:flex;align-items:center;justify-content:center}
+.tile{display:inline-block;background:rgba(18,16,28,.95);color:#fff;border-radius:24px;padding:4px 24px 12px;font-size:68px;line-height:1.42;margin:7px 6px;white-space:nowrap;box-shadow:0 9px 20px rgba(0,0,0,.32)}
+#cap{left:40px;width:1000px;top:1345px;height:250px;display:flex;align-items:center;justify-content:center}
+#capi{text-align:center;font-size:0}
+</style>
+<div id=root><div id=bg></div><div id=world></div><div id=over></div></div>
+<script src=data.js></script><script src=scene.js></script>
