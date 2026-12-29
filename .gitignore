@@ -33,4 +33,5 @@ __pycache__/
 
 # --- Rendered videos ---
 /output.mp4
+/thumbnail.jpg
 video/*/build/
