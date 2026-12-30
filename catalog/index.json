@@ -1,6 +1,6 @@
 {
-  "version": 20,
-  "updatedAt": "2026-12-30T07:28:57Z",
+  "version": 21,
+  "updatedAt": "2026-12-30T07:29:23Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -1482,6 +1482,25 @@
         "ಹಾಸ್ಯ"
       ],
       "sourceSha256": "d8019801a37dbb7f003ff462e7ceb22982cc971c6481a65630508195c7da605f"
+    },
+    {
+      "id": "bgm_bgm_hopeful_my9tdh40",
+      "title": "Hopeful",
+      "type": "bgm",
+      "category": "comedy",
+      "url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/bgm-comedy/bgm_hopeful.m4a",
+      "asset": "bgm_hopeful.m4a",
+      "durationMs": 113755,
+      "sizeBytes": 1388727,
+      "sha256": "d1a605b0506f4a3550a3b3c701ed1f75be6756315bd03bd396b379e509dfc9aa",
+      "license": "Rafael Krux",
+      "source": "Credit in file: Artist: Rafael Krux · Album: FreePD Music · Composer: Rafael Krux",
+      "tags": [
+        "hopeful",
+        "comedy",
+        "ಹಾಸ್ಯ"
+      ],
+      "sourceSha256": "cbd585a3c26795a994495864d0e297222f9c679457a3baea7d322017973d99d9"
     }
   ]
 }
