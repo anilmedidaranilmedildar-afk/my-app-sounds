@@ -1,6 +1,6 @@
 {
-  "version": 19,
-  "updatedAt": "2026-12-30T07:28:34Z",
+  "version": 20,
+  "updatedAt": "2026-12-30T07:28:57Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -1463,6 +1463,25 @@
         "ಹಾಸ್ಯ"
       ],
       "sourceSha256": "c9fdb877d6d3b89dbdf89dbfd9f946690b1991b76204058827ad934ca5c2a21a"
+    },
+    {
+      "id": "bgm_bgm_ussr_my9tcx3g",
+      "title": "USSR",
+      "type": "bgm",
+      "category": "comedy",
+      "url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/bgm-comedy/bgm_ussr.m4a",
+      "asset": "bgm_ussr.m4a",
+      "durationMs": 105999,
+      "sizeBytes": 1294330,
+      "sha256": "89d606c6111fc7a8f106791a1dc75ff964302cdb6740d4a8a14091bf96264335",
+      "license": "Alexander Nakarada",
+      "source": "Credit in file: Artist: Alexander Nakarada · Album: Complete Discography (CC BY Attribution 4.0)",
+      "tags": [
+        "ussr",
+        "comedy",
+        "ಹಾಸ್ಯ"
+      ],
+      "sourceSha256": "d8019801a37dbb7f003ff462e7ceb22982cc971c6481a65630508195c7da605f"
     }
   ]
 }
