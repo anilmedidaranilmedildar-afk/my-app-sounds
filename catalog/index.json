@@ -1,6 +1,6 @@
 {
-  "version": 3,
-  "updatedAt": "2026-12-30T07:17:16Z",
+  "version": 4,
+  "updatedAt": "2026-12-30T07:17:52Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -1138,6 +1138,27 @@
         "ಹಾಸ್ಯ"
       ],
       "sourceSha256": "62bc66db1bde9d10a9611ee8f8f4a6c01f8534cd8d506d172ce9a3a6609942af"
+    },
+    {
+      "id": "bgm_bgm_joey_s_song_my9sz0mz",
+      "title": "Joey's Song",
+      "type": "bgm",
+      "category": "comedy",
+      "url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/bgm-comedy/bgm_joey_s_song.m4a",
+      "asset": "bgm_joey_s_song.m4a",
+      "durationMs": 207052,
+      "sizeBytes": 2524585,
+      "sha256": "9c4a1531aa18d4c1b2f6e16f91d84c25bea27fd47bae0866884e713138cf68ec",
+      "license": "Kevin MacLeod",
+      "source": "Credit in file: Artist: Kevin MacLeod · Album: Public Domain · Composer: Kevin MacLeod",
+      "tags": [
+        "joey",
+        "song",
+        "comedy",
+        "ಹಾಡು",
+        "ಹಾಸ್ಯ"
+      ],
+      "sourceSha256": "575b5756451cbbdce49cb72134cddffd575d629bb2f6784875c9e5b706e40c97"
     }
   ]
 }
