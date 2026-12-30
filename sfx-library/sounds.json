@@ -1,6 +1,6 @@
 {
- "version": 7,
- "updated_at": "2026-12-30T07:36:34Z",
+ "version": 8,
+ "updated_at": "2026-12-30T07:37:16Z",
  "base_url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/",
  "categories": [
   {
@@ -11,7 +11,7 @@
   {
    "id": "comedy",
    "name": "Comedy",
-   "count": 92
+   "count": 93
   },
   {
    "id": "horror",
@@ -8025,6 +8025,25 @@
    "url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/sfx-comedy/circus_of_freaks.m4a",
    "source_sha256": "24a6cc5a46aa11aaf67ce580f888256878fccfd67654754b15ef06bb1bc7522b",
    "license": "Kevin MacLeod"
+  },
+  {
+   "id": "comedy_cha_cha_ender",
+   "name": "Cha Cha Ender",
+   "category": "comedy",
+   "file": "sfx-comedy/cha_cha_ender.m4a",
+   "duration_ms": 3181,
+   "size_kb": 28.1,
+   "loop": false,
+   "tags": [
+    "cha",
+    "ender",
+    "comedy",
+    "ಹಾಸ್ಯ"
+   ],
+   "sha256": "e14be2b7740895a9602d65f5b4ce813c2b09457f27128f9d2981fe56bf110d34",
+   "url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/sfx-comedy/cha_cha_ender.m4a",
+   "source_sha256": "8c16beddbdece6f013a52316e3d8fd9f81d7230b067ff3d1527ea680b19ad2e3",
+   "license": "Anonymous for Good Reasons"
   }
  ]
 }
