@@ -1,6 +1,6 @@
 {
-  "version": 16,
-  "updatedAt": "2026-12-30T07:26:48Z",
+  "version": 17,
+  "updatedAt": "2026-12-30T07:27:27Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -1400,6 +1400,27 @@
         "ಹಾಸ್ಯ"
       ],
       "sourceSha256": "cb6e536674d7cade8631977cd7edc3c56940e3646f542502d3648756b65340e9"
+    },
+    {
+      "id": "bgm_bgm_drunken_party_my9tava4",
+      "title": "Drunken Party",
+      "type": "bgm",
+      "category": "comedy",
+      "url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/bgm-comedy/bgm_drunken_party.m4a",
+      "asset": "bgm_drunken_party.m4a",
+      "durationMs": 121255,
+      "sizeBytes": 1480033,
+      "sha256": "763052373001165e89ca4f64a2371c4470a44fb867cd5e10637084e9fd40d889",
+      "license": "CC0 / License-Free",
+      "source": "Credit in file: Artist: Kevin MacLeod",
+      "tags": [
+        "drunken",
+        "party",
+        "comedy",
+        "ಪಾರ್ಟಿ",
+        "ಹಾಸ್ಯ"
+      ],
+      "sourceSha256": "8d74b8cce420bbd4abce755ad9dcfa8b9ec792f45b94040a1c37d26cca982288"
     }
   ]
 }
