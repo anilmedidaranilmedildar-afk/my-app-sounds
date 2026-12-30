@@ -1,6 +1,6 @@
 {
- "version": 6,
- "updated_at": "2026-12-30T07:36:09Z",
+ "version": 7,
+ "updated_at": "2026-12-30T07:36:34Z",
  "base_url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/",
  "categories": [
   {
@@ -11,7 +11,7 @@
   {
    "id": "comedy",
    "name": "Comedy",
-   "count": 91
+   "count": 92
   },
   {
    "id": "horror",
@@ -8005,6 +8005,25 @@
    "sha256": "6d1bfc3c86e71e703b18d0112f6075ff7e1b5c802ade884d7ec9fd6305465cb0",
    "url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/sfx-comedy/comic_game_loop_mischief.m4a",
    "source_sha256": "e90b8f67d668f2e561ba6ce822050d0bcd4303961cdc120ef377e692f7635a7f",
+   "license": "Kevin MacLeod"
+  },
+  {
+   "id": "comedy_circus_of_freaks",
+   "name": "Circus Of Freaks",
+   "category": "comedy",
+   "file": "sfx-comedy/circus_of_freaks.m4a",
+   "duration_ms": 56564,
+   "size_kb": 455.4,
+   "loop": false,
+   "tags": [
+    "circus",
+    "freaks",
+    "comedy",
+    "ಹಾಸ್ಯ"
+   ],
+   "sha256": "d84bbe1143f9640303fad5f1c37ca8344603843dcb53aca53046be2c3440e4b7",
+   "url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/sfx-comedy/circus_of_freaks.m4a",
+   "source_sha256": "24a6cc5a46aa11aaf67ce580f888256878fccfd67654754b15ef06bb1bc7522b",
    "license": "Kevin MacLeod"
   }
  ]
