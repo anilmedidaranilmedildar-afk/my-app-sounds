@@ -1,6 +1,6 @@
 {
-  "version": 23,
-  "updatedAt": "2026-12-30T07:30:45Z",
+  "version": 24,
+  "updatedAt": "2026-12-30T07:31:53Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -1541,6 +1541,25 @@
         "ಹಾಸ್ಯ"
       ],
       "sourceSha256": "7bc328be13de6d0c275f5344529c14aff6f5bde3d1fb1e9f64503343e1fdaeb0"
+    },
+    {
+      "id": "bgm_bgm_the_entertainer_my9tgwi9",
+      "title": "The Entertainer",
+      "type": "bgm",
+      "category": "comedy",
+      "url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/bgm-comedy/bgm_the_entertainer.m4a",
+      "asset": "bgm_the_entertainer.m4a",
+      "durationMs": 193376,
+      "sizeBytes": 2357908,
+      "sha256": "7ceb5feeec4de905099396c15cf828ac5b26e0f4c3e52122ee7644cbdd9e7e56",
+      "license": "Kevin MacLeod",
+      "source": "Credit in file: Artist: Kevin MacLeod · Album: Royalty Free",
+      "tags": [
+        "entertainer",
+        "comedy",
+        "ಹಾಸ್ಯ"
+      ],
+      "sourceSha256": "a7297aacdb0702cacdcd086a018e4419cf56c98dea08bfa70a50665fd7ce80c1"
     }
   ]
 }
