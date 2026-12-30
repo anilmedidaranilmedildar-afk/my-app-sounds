@@ -1,6 +1,6 @@
 {
- "version": 9,
- "updated_at": "2026-12-30T07:38:41Z",
+ "version": 10,
+ "updated_at": "2026-12-30T07:38:49Z",
  "base_url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/",
  "categories": [
   {
@@ -11,7 +11,7 @@
   {
    "id": "comedy",
    "name": "Comedy",
-   "count": 94
+   "count": 95
   },
   {
    "id": "horror",
@@ -8062,6 +8062,25 @@
    "sha256": "73a04d1db8e2fc7ba061e22f37da16ddf325d596a10db94f34ebc0295e3e8b82",
    "url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/sfx-comedy/barroom_ballet.m4a",
    "source_sha256": "f2679ace3c1756ee30392e625f89ba5d0a57b8a5e95ec43744b7d13c2fbd9d53",
+   "license": "Kevin MacLeod"
+  },
+  {
+   "id": "comedy_baltic_levity",
+   "name": "Baltic Levity",
+   "category": "comedy",
+   "file": "sfx-comedy/baltic_levity.m4a",
+   "duration_ms": 47763,
+   "size_kb": 385.2,
+   "loop": false,
+   "tags": [
+    "baltic",
+    "levity",
+    "comedy",
+    "ಹಾಸ್ಯ"
+   ],
+   "sha256": "1db5db2be628c75605ff4442802edd169b42da0a67f680dfb382d53decf7a1ee",
+   "url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/sfx-comedy/baltic_levity.m4a",
+   "source_sha256": "04816c4bf137a4857e1ec8f17b226b84183452c33195869bdd64276851df3fe0",
    "license": "Kevin MacLeod"
   }
  ]
