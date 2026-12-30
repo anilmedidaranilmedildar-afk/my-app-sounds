@@ -1,6 +1,6 @@
 {
-  "version": 66,
-  "updatedAt": "2026-12-30T11:51:26Z",
+  "version": 67,
+  "updatedAt": "2026-12-30T12:11:34Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -2418,6 +2418,26 @@
       ],
       "sourceSha256": "36bfb82e8114e595b3f9c62e07820df12065f3b0ca3e4ad0dcde2fefa6b66ef0",
       "fingerprint": "v1:a095630453cba6d52cb9a5495a2fad536d6a5391dafac5af2b16b2d14ca4b77b"
+    },
+    {
+      "id": "bgm_bgm_jpop_3piece_11302_mya3f7s3",
+      "title": "Jpop 3piece 11302",
+      "type": "bgm",
+      "category": "content",
+      "url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/bgm-content/bgm_jpop_3piece_11302.m4a",
+      "asset": "bgm_jpop_3piece_11302.m4a",
+      "durationMs": 168507,
+      "sizeBytes": 2053210,
+      "sha256": "5cc91ac834cbba78406d88eee89ed96d120f17edc934e57f4780993c612eaf50",
+      "license": "content",
+      "source": "Uploaded with Dharmaraj Asset Manager",
+      "tags": [
+        "jpop",
+        "3piece",
+        "content"
+      ],
+      "sourceSha256": "c6687a63cfdcb8bf001ec0c51335cce8abf5c804b9ca1ec5b5083bc036c1f9d9",
+      "fingerprint": "v1:4cc4592ab4cd6736e9e911bc9ed66d6b5a06ad7ba55a76a56aad9a46d37b4af8"
     }
   ]
 }
