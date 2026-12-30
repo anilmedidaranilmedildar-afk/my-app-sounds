@@ -1,6 +1,6 @@
 {
-  "version": 13,
-  "updatedAt": "2026-12-30T07:23:38Z",
+  "version": 14,
+  "updatedAt": "2026-12-30T07:25:03Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -1339,6 +1339,26 @@
         "ಹಾಸ್ಯ"
       ],
       "sourceSha256": "714962bcb45e9f6abc052055262145ad6a2c33adb270e2d1778f3a8c40476585"
+    },
+    {
+      "id": "bgm_bgm_madness_of_linda_my9t6vlh",
+      "title": "Madness of Linda",
+      "type": "bgm",
+      "category": "comedy",
+      "url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/bgm-comedy/bgm_madness_of_linda.m4a",
+      "asset": "bgm_madness_of_linda.m4a",
+      "durationMs": 138043,
+      "sizeBytes": 1684377,
+      "sha256": "9677355b4e377422b76551fd6ad845184b0bf3a46012b930dc72ef58ff253676",
+      "license": "Rafael Krux",
+      "source": "Credit in file: Artist: Rafael Krux · Album: freepd.com · Composer: Rafael Krux",
+      "tags": [
+        "madness",
+        "linda",
+        "comedy",
+        "ಹಾಸ್ಯ"
+      ],
+      "sourceSha256": "c819e326214d56589a3c7e33efa33f822811320247003eb8d1b5d2ef145b9d57"
     }
   ]
 }
