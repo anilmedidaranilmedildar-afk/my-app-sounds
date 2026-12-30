@@ -1,6 +1,6 @@
 {
-  "version": 32,
-  "updatedAt": "2026-12-30T07:39:09Z",
+  "version": 33,
+  "updatedAt": "2026-12-30T07:40:18Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -1720,6 +1720,28 @@
         "ಹಾಸ್ಯ"
       ],
       "sourceSha256": "7a62538c2c1467340e10c7500c1f266fb6466756699934e9d766bf08954482f0"
+    },
+    {
+      "id": "bgm_bgm_alls_fair_in_love_my9trgin",
+      "title": "Alls Fair In Love",
+      "type": "bgm",
+      "category": "comedy",
+      "url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/bgm-comedy/bgm_alls_fair_in_love.m4a",
+      "asset": "bgm_alls_fair_in_love.m4a",
+      "durationMs": 239444,
+      "sizeBytes": 2918672,
+      "sha256": "16351a2529ef56b4487566a4d8ef87e19d525226f4a580bcbbfa8b2d9a813676",
+      "license": "CC0 / License-Free",
+      "source": "Credit in file: Artist: Bryan Teoh · Album: FreePD Music · Composer: Bryan Teoh",
+      "tags": [
+        "alls",
+        "fair",
+        "love",
+        "comedy",
+        "ಪ್ರೀತಿ",
+        "ಹಾಸ್ಯ"
+      ],
+      "sourceSha256": "8f8ff32f7b52535ae90336c410f0cd26c8190869cb6ef4382b5fddc9b29eff53"
     }
   ]
 }
