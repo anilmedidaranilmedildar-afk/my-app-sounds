@@ -1,6 +1,6 @@
 {
-  "version": 24,
-  "updatedAt": "2026-12-30T07:31:53Z",
+  "version": 25,
+  "updatedAt": "2026-12-30T07:32:34Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -1560,6 +1560,27 @@
         "ಹಾಸ್ಯ"
       ],
       "sourceSha256": "a7297aacdb0702cacdcd086a018e4419cf56c98dea08bfa70a50665fd7ce80c1"
+    },
+    {
+      "id": "bgm_bgm_my_giant_bunny_friend_my9thxp2",
+      "title": "My Giant Bunny Friend",
+      "type": "bgm",
+      "category": "comedy",
+      "url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/bgm-comedy/bgm_my_giant_bunny_friend.m4a",
+      "asset": "bgm_my_giant_bunny_friend.m4a",
+      "durationMs": 165071,
+      "sizeBytes": 2013381,
+      "sha256": "285b2f9381353dc48e1e51b841c8f841d7671b4bb8d1c2431128f0b7a39e2ac4",
+      "license": "CC0 / License-Free",
+      "source": "Credit in file: Artist: Bryan Teoh · Album: FreePD Music · Composer: Bryan Teoh",
+      "tags": [
+        "giant",
+        "bunny",
+        "friend",
+        "comedy",
+        "ಹಾಸ್ಯ"
+      ],
+      "sourceSha256": "696d1e335debd934813e8f4e8703d98ec456d1b87ded7ed630787e60c06c2a5e"
     }
   ]
 }
