@@ -1,6 +1,6 @@
 {
-  "version": 113,
-  "updatedAt": "2026-12-30T13:30:24Z",
+  "version": 114,
+  "updatedAt": "2026-12-30T13:31:16Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -3382,6 +3382,27 @@
       ],
       "sourceSha256": "9ac21d40e76230755e0e24f6c0317cf3203e43c59b36e4ea9b011d83c269ba9d",
       "fingerprint": "v1:913b5effcd76328c4b35a7a89ec96906aafb932b94c82bb5ecb35345b54463db"
+    },
+    {
+      "id": "bgm_bgm_classical_piano_5702_mya6b2bk",
+      "title": "Classical Piano 5702",
+      "type": "bgm",
+      "category": "content",
+      "url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/bgm-content/bgm_classical_piano_5702.m4a",
+      "asset": "bgm_classical_piano_5702.m4a",
+      "durationMs": 140411,
+      "sizeBytes": 1713285,
+      "sha256": "3b2bc95f295231a71c619794af99a7c507763d66c88c91846eef721dee552042",
+      "license": "content",
+      "source": "Uploaded with Dharmaraj Asset Manager",
+      "tags": [
+        "classical",
+        "piano",
+        "content",
+        "ಪಿಯಾನೋ"
+      ],
+      "sourceSha256": "bb8e04ec5f331260f5e5368c80d1e6bf7cf3e282f90c123e344469afd4e8dfac",
+      "fingerprint": "v1:2aec3a78d11263ac88ab854c647b29ecd3973ad276d50aadc55b32a8a9b41247"
     }
   ]
 }
