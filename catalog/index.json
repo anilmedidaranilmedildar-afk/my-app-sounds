@@ -1,6 +1,6 @@
 {
-  "version": 5,
-  "updatedAt": "2026-12-30T07:18:26Z",
+  "version": 6,
+  "updatedAt": "2026-12-30T07:18:31Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -1179,6 +1179,26 @@
         "ಹಾಸ್ಯ"
       ],
       "sourceSha256": "241703a79c0313c2fd8e5c197a7f3c1baf6c241fde6d39b34498bd874f724b06"
+    },
+    {
+      "id": "bgm_bgm_krampus_s_workshop_my9szw0j",
+      "title": "Krampus's Workshop",
+      "type": "bgm",
+      "category": "comedy",
+      "url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/bgm-comedy/bgm_krampus_s_workshop.m4a",
+      "asset": "bgm_krampus_s_workshop.m4a",
+      "durationMs": 91440,
+      "sizeBytes": 1117124,
+      "sha256": "a20245070af97167a77e18f06b1f097c77c51e20cde2fb3ad932f6f34e6137ce",
+      "license": "Kevin MacLeod",
+      "source": "Credit in file: Artist: Kevin MacLeod · Album: Royalty Free",
+      "tags": [
+        "krampus",
+        "workshop",
+        "comedy",
+        "ಹಾಸ್ಯ"
+      ],
+      "sourceSha256": "500763d6bb42958edd3332cc5d0fd6b7fa95f6f8e1a5aecda13324b37f9abb41"
     }
   ]
 }
