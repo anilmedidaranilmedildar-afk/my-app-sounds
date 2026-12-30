@@ -1,6 +1,6 @@
 {
-  "version": 27,
-  "updatedAt": "2026-12-30T07:34:41Z",
+  "version": 28,
+  "updatedAt": "2026-12-30T07:35:37Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -1622,6 +1622,26 @@
         "ಹಾಸ್ಯ"
       ],
       "sourceSha256": "4031356b83cb5043f2614d39892acd8a14023f7e6694ba2cff5395fd9a298806"
+    },
+    {
+      "id": "bgm_bgm_fancy_family_my9tlv6y",
+      "title": "Fancy Family",
+      "type": "bgm",
+      "category": "comedy",
+      "url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/bgm-comedy/bgm_fancy_family.m4a",
+      "asset": "bgm_fancy_family.m4a",
+      "durationMs": 67547,
+      "sizeBytes": 826300,
+      "sha256": "a6a3aa70c7a401ff10d01bebb5a32fe234b54fbdb18de80b658070afc4b7fb3c",
+      "license": "Rafael Krux, CinematicWaves.com",
+      "source": "Credit in file: Artist: Rafael Krux, CinematicWaves.com · Album: FreePD Music",
+      "tags": [
+        "fancy",
+        "family",
+        "comedy",
+        "ಹಾಸ್ಯ"
+      ],
+      "sourceSha256": "91e7fa30e7cf18955bf3ea07353fe5e978f5483267a99b92f52a58e726246d2f"
     }
   ]
 }
