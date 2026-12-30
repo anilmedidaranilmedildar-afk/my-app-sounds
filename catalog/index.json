@@ -1,6 +1,6 @@
 {
-  "version": 61,
-  "updatedAt": "2026-12-30T11:43:01Z",
+  "version": 62,
+  "updatedAt": "2026-12-30T11:44:13Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -2319,6 +2319,25 @@
       ],
       "sourceSha256": "1bd0eba5413e3a8083f2033af8906a51c8cbba4b12da3bb39ec31cf0ad482377",
       "fingerprint": "v1:296ab65391092daeca736291b5499eac4b4a89ccd676b1f652aa4c11b5ac52d2"
+    },
+    {
+      "id": "bgm_bgm_karaoke_12609_karaoke_mya2hg0q",
+      "title": "Karaoke 12609 Karaoke",
+      "type": "bgm",
+      "category": "content",
+      "url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/bgm-content/bgm_karaoke_12609_karaoke.m4a",
+      "asset": "bgm_karaoke_12609_karaoke.m4a",
+      "durationMs": 177238,
+      "sizeBytes": 2161552,
+      "sha256": "3032f58b183d2e69e5ecd6cf6ab38ac46ab39009477d690e4331d323658dfb6f",
+      "license": "content",
+      "source": "Uploaded with Dharmaraj Asset Manager",
+      "tags": [
+        "karaoke",
+        "content"
+      ],
+      "sourceSha256": "9a518469e890d32b188a3f7aca3f2b5acc82abda6d4f505ae419d0c5f17a9ad1",
+      "fingerprint": "v1:65169aa165ba9ed759a48626750415fb2f582a84c56b929d552caab665cdd844"
     }
   ]
 }
