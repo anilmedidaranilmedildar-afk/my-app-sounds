@@ -1,6 +1,6 @@
 {
-  "version": 85,
-  "updatedAt": "2026-12-30T13:05:01Z",
+  "version": 86,
+  "updatedAt": "2026-12-30T13:05:37Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -2810,6 +2810,26 @@
       ],
       "sourceSha256": "95982cdb69de0d205a68d8bf0311e4bfa2aaa39f229b03bd502e4816f557d82b",
       "fingerprint": "v1:d4c932b0cca8db47b9fbd6af6b1736ea9494a57b5b6cb6b5a542c3214ac6ad35"
+    },
+    {
+      "id": "bgm_bgm_classical_duo_4504_mya5e8c4",
+      "title": "Classical Duo 4504",
+      "type": "bgm",
+      "category": "content",
+      "url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/bgm-content/bgm_classical_duo_4504.m4a",
+      "asset": "bgm_classical_duo_4504.m4a",
+      "durationMs": 136046,
+      "sizeBytes": 1660520,
+      "sha256": "42b2b7f01b71221f26dbf826da5ebdbd6b6d51902422025c2ad2870f8056f64a",
+      "license": "content",
+      "source": "Uploaded with Dharmaraj Asset Manager",
+      "tags": [
+        "classical",
+        "duo",
+        "content"
+      ],
+      "sourceSha256": "3add0f8fb2fdaec7d4cbf5626a243f4c5c94414b995b292b5d1ecc91c3f7b041",
+      "fingerprint": "v1:c951495ad2b5b4a4a9556494644a96b7436dcd54a395536b4edaa4ad6a52daca"
     }
   ]
 }
