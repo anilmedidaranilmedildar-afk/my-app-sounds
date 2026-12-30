@@ -1,6 +1,6 @@
 {
-  "version": 6,
-  "updatedAt": "2026-12-30T07:18:31Z",
+  "version": 7,
+  "updatedAt": "2026-12-30T07:18:44Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -1199,6 +1199,26 @@
         "ಹಾಸ್ಯ"
       ],
       "sourceSha256": "500763d6bb42958edd3332cc5d0fd6b7fa95f6f8e1a5aecda13324b37f9abb41"
+    },
+    {
+      "id": "bgm_bgm_silly_boy_my9t04jv",
+      "title": "Silly Boy",
+      "type": "bgm",
+      "category": "comedy",
+      "url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/bgm-comedy/bgm_silly_boy.m4a",
+      "asset": "bgm_silly_boy.m4a",
+      "durationMs": 95527,
+      "sizeBytes": 1166857,
+      "sha256": "3fc27c8f4e2bd46a70a521081268d5e1b748f44c143b1bb8aefd57aed77129ab",
+      "license": "Rafael Krux",
+      "source": "Credit in file: Artist: Rafael Krux · Album: freepd.com · Composer: Rafael Krux",
+      "tags": [
+        "silly",
+        "boy",
+        "comedy",
+        "ಹಾಸ್ಯ"
+      ],
+      "sourceSha256": "c6b4f91b7fe6c2e61c0cf98149d7c7173d65cfd85d685bbbbd8131d7f11238c8"
     }
   ]
 }
