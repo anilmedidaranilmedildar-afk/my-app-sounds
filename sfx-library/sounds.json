@@ -1,6 +1,6 @@
 {
- "version": 5,
- "updated_at": "2026-12-30T07:35:48Z",
+ "version": 6,
+ "updated_at": "2026-12-30T07:36:09Z",
  "base_url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/",
  "categories": [
   {
@@ -11,7 +11,7 @@
   {
    "id": "comedy",
    "name": "Comedy",
-   "count": 90
+   "count": 91
   },
   {
    "id": "horror",
@@ -7982,6 +7982,29 @@
    "sha256": "e392c92d91b552ee717ba7e923f387bb26b83899101d7b0a718a9f4e054e4dbb",
    "url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/sfx-comedy/dance_of_the_tuba_plum_fairy.m4a",
    "source_sha256": "7a3edc322288d1eca3196e41d7f3ee4d9b303c60bb399e4bb0b748894902ff7d",
+   "license": "Kevin MacLeod"
+  },
+  {
+   "id": "comedy_comic_game_loop_mischief",
+   "name": "Comic Game Loop Mischief",
+   "category": "comedy",
+   "file": "sfx-comedy/comic_game_loop_mischief.m4a",
+   "duration_ms": 42725,
+   "size_kb": 345.2,
+   "loop": true,
+   "tags": [
+    "comic",
+    "game",
+    "loop",
+    "mischief",
+    "comedy",
+    "ಆಟ",
+    "ಗೇಮ್",
+    "ಹಾಸ್ಯ"
+   ],
+   "sha256": "6d1bfc3c86e71e703b18d0112f6075ff7e1b5c802ade884d7ec9fd6305465cb0",
+   "url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/sfx-comedy/comic_game_loop_mischief.m4a",
+   "source_sha256": "e90b8f67d668f2e561ba6ce822050d0bcd4303961cdc120ef377e692f7635a7f",
    "license": "Kevin MacLeod"
   }
  ]
