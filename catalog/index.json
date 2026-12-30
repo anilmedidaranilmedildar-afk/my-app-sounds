@@ -1,6 +1,6 @@
 {
-  "version": 84,
-  "updatedAt": "2026-12-30T13:03:58Z",
+  "version": 85,
+  "updatedAt": "2026-12-30T13:05:01Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -2790,6 +2790,26 @@
       ],
       "sourceSha256": "e61c55fad8c0ce70a62328c1e3685b536c6da3cafa6c5a51d15a0baa544b7598",
       "fingerprint": "v1:677fe700593fb6c4929fa5e15f1a64ada9502dbe52c592d869238c4d2462b45d"
+    },
+    {
+      "id": "bgm_bgm_karaoke_12274_guide_mya5dctn",
+      "title": "Karaoke 12274 Guide",
+      "type": "bgm",
+      "category": "content",
+      "url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/bgm-content/bgm_karaoke_12274_guide.m4a",
+      "asset": "bgm_karaoke_12274_guide.m4a",
+      "durationMs": 160705,
+      "sizeBytes": 1960311,
+      "sha256": "5be509a1525a4eb84f892f941cf313fcd1605cc13f75d6b6b8eb52041f10f340",
+      "license": "content",
+      "source": "Uploaded with Dharmaraj Asset Manager",
+      "tags": [
+        "karaoke",
+        "guide",
+        "content"
+      ],
+      "sourceSha256": "95982cdb69de0d205a68d8bf0311e4bfa2aaa39f229b03bd502e4816f557d82b",
+      "fingerprint": "v1:d4c932b0cca8db47b9fbd6af6b1736ea9494a57b5b6cb6b5a542c3214ac6ad35"
     }
   ]
 }
