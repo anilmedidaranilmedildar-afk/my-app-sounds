@@ -1,6 +1,6 @@
 {
-  "version": 14,
-  "updatedAt": "2026-12-30T07:25:03Z",
+  "version": 15,
+  "updatedAt": "2026-12-30T07:26:19Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -1359,6 +1359,25 @@
         "ಹಾಸ್ಯ"
       ],
       "sourceSha256": "c819e326214d56589a3c7e33efa33f822811320247003eb8d1b5d2ef145b9d57"
+    },
+    {
+      "id": "bgm_bgm_rush_my9t8fdq",
+      "title": "Rush",
+      "type": "bgm",
+      "category": "comedy",
+      "url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/bgm-comedy/bgm_rush.m4a",
+      "asset": "bgm_rush.m4a",
+      "durationMs": 133701,
+      "sizeBytes": 1631518,
+      "sha256": "8f5890c0078843065b421850fd9ae5628f6e2c351414b4b43003d94ce123a4c4",
+      "license": "CC0 / License-Free",
+      "source": "Uploaded with Dharmaraj Asset Manager",
+      "tags": [
+        "rush",
+        "comedy",
+        "ಹಾಸ್ಯ"
+      ],
+      "sourceSha256": "060122428ce637a4ade01ba7b24178e7aff0bd97657ecb24aab2faf2c1ca4fc2"
     }
   ]
 }
