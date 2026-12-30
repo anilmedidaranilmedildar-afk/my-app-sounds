@@ -1,6 +1,6 @@
 {
-  "version": 31,
-  "updatedAt": "2026-12-30T07:39:02Z",
+  "version": 32,
+  "updatedAt": "2026-12-30T07:39:09Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -1700,6 +1700,26 @@
         "ಹಾಸ್ಯ"
       ],
       "sourceSha256": "05fd91f109a158d87fb67ab9d66ae5d1a001fec84012197ca3b4be6ad2636f20"
+    },
+    {
+      "id": "bgm_bgm_attic_secrets_my9tqe4t",
+      "title": "Attic Secrets",
+      "type": "bgm",
+      "category": "comedy",
+      "url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/bgm-comedy/bgm_attic_secrets.m4a",
+      "asset": "bgm_attic_secrets.m4a",
+      "durationMs": 66456,
+      "sizeBytes": 813106,
+      "sha256": "f00ab9943bf7e706d27b24a6730b450ed014c462b48aa86eb114d1c74a1bccf0",
+      "license": "Rafael Krux, CinematicWaves.com",
+      "source": "Credit in file: Artist: Rafael Krux, CinematicWaves.com · Album: FreePD Music",
+      "tags": [
+        "attic",
+        "secrets",
+        "comedy",
+        "ಹಾಸ್ಯ"
+      ],
+      "sourceSha256": "7a62538c2c1467340e10c7500c1f266fb6466756699934e9d766bf08954482f0"
     }
   ]
 }
