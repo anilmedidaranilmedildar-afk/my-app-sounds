@@ -1,6 +1,6 @@
 {
- "version": 2,
- "updated_at": "2026-12-28T10:10:46Z",
+ "version": 3,
+ "updated_at": "2026-12-30T07:34:47Z",
  "base_url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/",
  "categories": [
   {
@@ -11,7 +11,7 @@
   {
    "id": "comedy",
    "name": "Comedy",
-   "count": 87
+   "count": 88
   },
   {
    "id": "horror",
@@ -80,7 +80,7 @@
    "category": "content_creator",
    "file": "sfx-content-creator/boop_pop.ogg",
    "duration_ms": 189,
-   "size_kb": 5.0,
+   "size_kb": 5,
    "loop": false,
    "tags": [
     "pop"
@@ -372,7 +372,7 @@
    "category": "content_creator",
    "file": "sfx-content-creator/crowd_cheer.ogg",
    "duration_ms": 4531,
-   "size_kb": 42.0,
+   "size_kb": 42,
    "loop": false,
    "tags": [
     "cheer",
@@ -411,7 +411,7 @@
    "category": "content_creator",
    "file": "sfx-content-creator/film_camera_shutter.ogg",
    "duration_ms": 752,
-   "size_kb": 10.0,
+   "size_kb": 10,
    "loop": false,
    "tags": [
     "camera",
@@ -428,7 +428,7 @@
    "category": "content_creator",
    "file": "sfx-content-creator/dslr_shutter.ogg",
    "duration_ms": 232,
-   "size_kb": 5.0,
+   "size_kb": 5,
    "loop": false,
    "tags": [
     "camera",
@@ -575,7 +575,7 @@
    "category": "content_creator",
    "file": "sfx-content-creator/stick_whoosh.ogg",
    "duration_ms": 316,
-   "size_kb": 6.0,
+   "size_kb": 6,
    "loop": false,
    "tags": [
     "whoosh",
@@ -670,7 +670,7 @@
    "category": "content_creator",
    "file": "sfx-content-creator/whip_whoosh.ogg",
    "duration_ms": 935,
-   "size_kb": 11.0,
+   "size_kb": 11,
    "loop": false,
    "tags": [
     "whoosh",
@@ -994,7 +994,7 @@
    "category": "content_creator",
    "file": "sfx-content-creator/zip_up.ogg",
    "duration_ms": 343,
-   "size_kb": 6.0,
+   "size_kb": 6,
    "loop": false,
    "tags": [
     "zip",
@@ -1043,7 +1043,7 @@
    "category": "content_creator",
    "file": "sfx-content-creator/shine_highlight.ogg",
    "duration_ms": 440,
-   "size_kb": 7.0,
+   "size_kb": 7,
    "loop": false,
    "tags": [
     "shine",
@@ -1356,7 +1356,7 @@
    "category": "content_creator",
    "file": "sfx-content-creator/elevator_ding.ogg",
    "duration_ms": 1723,
-   "size_kb": 17.0,
+   "size_kb": 17,
    "loop": false,
    "tags": [
     "ding",
@@ -1481,7 +1481,7 @@
    "category": "content_creator",
    "file": "sfx-content-creator/coin_flip.ogg",
    "duration_ms": 735,
-   "size_kb": 9.0,
+   "size_kb": 9,
    "loop": false,
    "tags": [
     "money",
@@ -1592,7 +1592,7 @@
    "category": "content_creator",
    "file": "sfx-content-creator/clock_tick_tock_loop.ogg",
    "duration_ms": 2000,
-   "size_kb": 20.0,
+   "size_kb": 20,
    "loop": true,
    "tags": [
     "clock",
@@ -1704,7 +1704,7 @@
    "category": "content_creator",
    "file": "sfx-content-creator/calm_intro_rise.ogg",
    "duration_ms": 1828,
-   "size_kb": 17.0,
+   "size_kb": 17,
    "loop": false,
    "tags": [
     "intro",
@@ -1832,7 +1832,7 @@
    "category": "comedy",
    "file": "sfx-comedy/hollow_cork_pop.ogg",
    "duration_ms": 566,
-   "size_kb": 8.0,
+   "size_kb": 8,
    "loop": false,
    "tags": [
     "pop",
@@ -1922,7 +1922,7 @@
    "category": "comedy",
    "file": "sfx-comedy/straw_bubbles.ogg",
    "duration_ms": 1887,
-   "size_kb": 23.0,
+   "size_kb": 23,
    "loop": false,
    "tags": [
     "bubble",
@@ -2107,7 +2107,7 @@
    "category": "comedy",
    "file": "sfx-comedy/slap.ogg",
    "duration_ms": 208,
-   "size_kb": 5.0,
+   "size_kb": 5,
    "loop": false,
    "tags": [
     "slap",
@@ -2357,7 +2357,7 @@
    "category": "comedy",
    "file": "sfx-comedy/hiccup.ogg",
    "duration_ms": 1369,
-   "size_kb": 16.0,
+   "size_kb": 16,
    "loop": false,
    "tags": [
     "hiccup",
@@ -2487,7 +2487,7 @@
    "category": "comedy",
    "file": "sfx-comedy/kiss.ogg",
    "duration_ms": 258,
-   "size_kb": 6.0,
+   "size_kb": 6,
    "loop": false,
    "tags": [
     "kiss",
@@ -2568,7 +2568,7 @@
    "category": "comedy",
    "file": "sfx-comedy/crowd_boo.ogg",
    "duration_ms": 4022,
-   "size_kb": 36.0,
+   "size_kb": 36,
    "loop": false,
    "tags": [
     "crowd",
@@ -2896,7 +2896,7 @@
    "category": "comedy",
    "file": "sfx-comedy/cat_meow.ogg",
    "duration_ms": 1656,
-   "size_kb": 18.0,
+   "size_kb": 18,
    "loop": false,
    "tags": [
     "cat",
@@ -2954,7 +2954,7 @@
    "category": "comedy",
    "file": "sfx-comedy/elephant_trumpet.ogg",
    "duration_ms": 1531,
-   "size_kb": 15.0,
+   "size_kb": 15,
    "loop": false,
    "tags": [
     "elephant",
@@ -3138,7 +3138,7 @@
    "category": "comedy",
    "file": "sfx-comedy/retro_double_jump.ogg",
    "duration_ms": 454,
-   "size_kb": 7.0,
+   "size_kb": 7,
    "loop": false,
    "tags": [
     "jump",
@@ -3319,7 +3319,7 @@
    "category": "comedy",
    "file": "sfx-comedy/bowling_strike.ogg",
    "duration_ms": 2514,
-   "size_kb": 25.0,
+   "size_kb": 25,
    "loop": false,
    "tags": [
     "ball",
@@ -3516,7 +3516,7 @@
    "category": "horror",
    "file": "sfx-horror/dark_riser.ogg",
    "duration_ms": 947,
-   "size_kb": 11.0,
+   "size_kb": 11,
    "loop": false,
    "tags": [
     "riser",
@@ -3580,7 +3580,7 @@
    "category": "horror",
    "file": "sfx-horror/backwards_door_riser.ogg",
    "duration_ms": 1199,
-   "size_kb": 13.0,
+   "size_kb": 13,
    "loop": false,
    "tags": [
     "riser",
@@ -3685,7 +3685,7 @@
    "category": "horror",
    "file": "sfx-horror/punchy_slam.ogg",
    "duration_ms": 505,
-   "size_kb": 7.0,
+   "size_kb": 7,
    "loop": false,
    "tags": [
     "shock",
@@ -3741,7 +3741,7 @@
    "category": "horror",
    "file": "sfx-horror/door_slam_in_hall.ogg",
    "duration_ms": 2662,
-   "size_kb": 25.0,
+   "size_kb": 25,
    "loop": false,
    "tags": [
     "door",
@@ -3798,7 +3798,7 @@
    "category": "horror",
    "file": "sfx-horror/creaking_swing.ogg",
    "duration_ms": 6122,
-   "size_kb": 55.0,
+   "size_kb": 55,
    "loop": false,
    "tags": [
     "horror",
@@ -3828,7 +3828,7 @@
    "category": "horror",
    "file": "sfx-horror/metal_gate_slam.ogg",
    "duration_ms": 1848,
-   "size_kb": 18.0,
+   "size_kb": 18,
    "loop": false,
    "tags": [
     "door",
@@ -3845,7 +3845,7 @@
    "category": "horror",
    "file": "sfx-horror/chain_rattle.ogg",
    "duration_ms": 1744,
-   "size_kb": 19.0,
+   "size_kb": 19,
    "loop": false,
    "tags": [
     "chain",
@@ -3878,7 +3878,7 @@
    "category": "horror",
    "file": "sfx-horror/three_door_knocks.ogg",
    "duration_ms": 674,
-   "size_kb": 9.0,
+   "size_kb": 9,
    "loop": false,
    "tags": [
     "door",
@@ -4270,7 +4270,7 @@
    "category": "horror",
    "file": "sfx-horror/cat_hiss.ogg",
    "duration_ms": 1428,
-   "size_kb": 15.0,
+   "size_kb": 15,
    "loop": false,
    "tags": [
     "cat",
@@ -4364,7 +4364,7 @@
    "category": "horror",
    "file": "sfx-horror/night_gale_loop.ogg",
    "duration_ms": 20000,
-   "size_kb": 165.0,
+   "size_kb": 165,
    "loop": true,
    "tags": [
     "wind",
@@ -4567,7 +4567,7 @@
    "category": "horror",
    "file": "sfx-horror/blade_drawn.ogg",
    "duration_ms": 921,
-   "size_kb": 11.0,
+   "size_kb": 11,
    "loop": false,
    "tags": [
     "sword",
@@ -4671,7 +4671,7 @@
    "category": "cinematic",
    "file": "sfx-cinematic/deep_cinematic_impact.ogg",
    "duration_ms": 5947,
-   "size_kb": 45.0,
+   "size_kb": 45,
    "loop": false,
    "tags": [
     "impact",
@@ -4881,7 +4881,7 @@
    "category": "cinematic",
    "file": "sfx-cinematic/deep_boom.ogg",
    "duration_ms": 327,
-   "size_kb": 5.0,
+   "size_kb": 5,
    "loop": false,
    "tags": [
     "boom",
@@ -5037,7 +5037,7 @@
    "category": "cinematic",
    "file": "sfx-cinematic/air_swell.ogg",
    "duration_ms": 2836,
-   "size_kb": 27.0,
+   "size_kb": 27,
    "loop": false,
    "tags": [
     "riser",
@@ -5105,7 +5105,7 @@
    "category": "cinematic",
    "file": "sfx-cinematic/low_brass_note.ogg",
    "duration_ms": 3041,
-   "size_kb": 26.0,
+   "size_kb": 26,
    "loop": false,
    "tags": [
     "braam",
@@ -5729,7 +5729,7 @@
    "category": "cinematic",
    "file": "sfx-cinematic/rock_break.ogg",
    "duration_ms": 851,
-   "size_kb": 12.0,
+   "size_kb": 12,
    "loop": false,
    "tags": [
     "rock",
@@ -5765,7 +5765,7 @@
    "category": "cinematic",
    "file": "sfx-cinematic/rocket_launch.ogg",
    "duration_ms": 6591,
-   "size_kb": 56.0,
+   "size_kb": 56,
    "loop": false,
    "tags": [
     "rocket",
@@ -5798,7 +5798,7 @@
    "category": "cinematic",
    "file": "sfx-cinematic/jet_pass_overhead.ogg",
    "duration_ms": 5404,
-   "size_kb": 44.0,
+   "size_kb": 44,
    "loop": false,
    "tags": [
     "plane",
@@ -6338,7 +6338,7 @@
    "category": "ui_tech",
    "file": "sfx-ui-tech/tink_click.ogg",
    "duration_ms": 69,
-   "size_kb": 4.0,
+   "size_kb": 4,
    "loop": false,
    "tags": [
     "click",
@@ -6803,7 +6803,7 @@
    "category": "ui_tech",
    "file": "sfx-ui-tech/error_buzz.ogg",
    "duration_ms": 489,
-   "size_kb": 7.0,
+   "size_kb": 7,
    "loop": false,
    "tags": [
     "error",
@@ -6870,7 +6870,7 @@
    "category": "ui_tech",
    "file": "sfx-ui-tech/retro_alarm.ogg",
    "duration_ms": 1317,
-   "size_kb": 14.0,
+   "size_kb": 14,
    "loop": false,
    "tags": [
     "alert",
@@ -6906,7 +6906,7 @@
    "category": "ui_tech",
    "file": "sfx-ui-tech/countdown_beep.ogg",
    "duration_ms": 385,
-   "size_kb": 6.0,
+   "size_kb": 6,
    "loop": false,
    "tags": [
     "countdown",
@@ -6957,7 +6957,7 @@
    "category": "ui_tech",
    "file": "sfx-ui-tech/message_received.ogg",
    "duration_ms": 2132,
-   "size_kb": 20.0,
+   "size_kb": 20,
    "loop": false,
    "tags": [
     "message",
@@ -6975,7 +6975,7 @@
    "category": "ui_tech",
    "file": "sfx-ui-tech/open_gesture.ogg",
    "duration_ms": 2722,
-   "size_kb": 24.0,
+   "size_kb": 24,
    "loop": false,
    "tags": [
     "open",
@@ -7069,7 +7069,7 @@
    "category": "ui_tech",
    "file": "sfx-ui-tech/menu_move.ogg",
    "duration_ms": 241,
-   "size_kb": 5.0,
+   "size_kb": 5,
    "loop": false,
    "tags": [
     "menu"
@@ -7172,7 +7172,7 @@
    "category": "ui_tech",
    "file": "sfx-ui-tech/light_key.ogg",
    "duration_ms": 152,
-   "size_kb": 5.0,
+   "size_kb": 5,
    "loop": false,
    "tags": [
     "typing",
@@ -7328,7 +7328,7 @@
    "category": "ui_tech",
    "file": "sfx-ui-tech/glass_tick.ogg",
    "duration_ms": 704,
-   "size_kb": 9.0,
+   "size_kb": 9,
    "loop": false,
    "tags": [
     "tick"
@@ -7460,7 +7460,7 @@
    "category": "ui_tech",
    "file": "sfx-ui-tech/retro_level_up.ogg",
    "duration_ms": 1053,
-   "size_kb": 13.0,
+   "size_kb": 13,
    "loop": false,
    "tags": [
     "game",
@@ -7550,7 +7550,7 @@
    "category": "ui_tech",
    "file": "sfx-ui-tech/glitch_burst.ogg",
    "duration_ms": 720,
-   "size_kb": 11.0,
+   "size_kb": 11,
    "loop": false,
    "tags": [
     "glitch",
@@ -7856,7 +7856,7 @@
    "category": "ui_tech",
    "file": "sfx-ui-tech/robot_power_down.ogg",
    "duration_ms": 2792,
-   "size_kb": 26.0,
+   "size_kb": 26,
    "loop": false,
    "tags": [
     "robot",
@@ -7922,6 +7922,25 @@
    ],
    "sha256": "35dd7c8bcad3195a4e348d5073cd31b335f861132f341852277bcedaa1f0fcc5",
    "url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/sfx-ui-tech/laptop_lid_close.ogg"
+  },
+  {
+   "id": "comedy_silly_intro",
+   "name": "Silly Intro",
+   "category": "comedy",
+   "file": "sfx-comedy/silly_intro.m4a",
+   "duration_ms": 24451,
+   "size_kb": 199.1,
+   "loop": false,
+   "tags": [
+    "silly",
+    "intro",
+    "comedy",
+    "ಹಾಸ್ಯ"
+   ],
+   "sha256": "1905891c4555fc8d45a4b25ffa12ce43936e6c6ad92759c0ffc55ef59e31f16c",
+   "url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/sfx-comedy/silly_intro.m4a",
+   "source_sha256": "1bd0893750215d1fb0f200e7a3396ceed9ed3359d2633fbb6974ae51b9a5e76e",
+   "license": "Alexander Nakarada"
   }
  ]
 }
