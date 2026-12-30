@@ -1,6 +1,6 @@
 {
-  "version": 22,
-  "updatedAt": "2026-12-30T07:29:58Z",
+  "version": 23,
+  "updatedAt": "2026-12-30T07:30:45Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -1521,6 +1521,26 @@
         "ಹಾಸ್ಯ"
       ],
       "sourceSha256": "a37a8ebe274af25eddd0fdbffe99b4e3f4ebcb2afe84b33fb6115ff64787f7e5"
+    },
+    {
+      "id": "bgm_bgm_going_bananas_my9tfjqi",
+      "title": "Going Bananas",
+      "type": "bgm",
+      "category": "comedy",
+      "url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/bgm-comedy/bgm_going_bananas.m4a",
+      "asset": "bgm_going_bananas.m4a",
+      "durationMs": 140597,
+      "sizeBytes": 1715657,
+      "sha256": "686b25f7350c8243f7e792ab832eb7317a9801de4f5b2910a911b7c56fb8e19f",
+      "license": "CC0 / License-Free",
+      "source": "Credit in file: Artist: Bryan Teoh · Album: FreePD Music · Composer: Bryan Teoh",
+      "tags": [
+        "going",
+        "bananas",
+        "comedy",
+        "ಹಾಸ್ಯ"
+      ],
+      "sourceSha256": "7bc328be13de6d0c275f5344529c14aff6f5bde3d1fb1e9f64503343e1fdaeb0"
     }
   ]
 }
