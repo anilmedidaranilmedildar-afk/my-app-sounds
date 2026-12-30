@@ -1,6 +1,6 @@
 {
-  "version": 9,
-  "updatedAt": "2026-12-30T07:19:53Z",
+  "version": 10,
+  "updatedAt": "2026-12-30T07:20:25Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -1260,6 +1260,26 @@
         "ಹಾಸ್ಯ"
       ],
       "sourceSha256": "c9f773e0a153f63764eac84fb3e3fcff6b67abb494b89925c025abfe5a735edd"
+    },
+    {
+      "id": "bgm_bgm_lurking_sloth_my9t2ank",
+      "title": "Lurking Sloth",
+      "type": "bgm",
+      "category": "comedy",
+      "url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/bgm-comedy/bgm_lurking_sloth.m4a",
+      "asset": "bgm_lurking_sloth.m4a",
+      "durationMs": 157896,
+      "sizeBytes": 1926038,
+      "sha256": "ec499a0ee69d5e534bfb2591bc92c0d109e7a70595c75c052924e5779a6e576f",
+      "license": "Alexander Nakarada",
+      "source": "Credit in file: Artist: Alexander Nakarada · Album: Complete Discography (CC BY Attribution 4.0)",
+      "tags": [
+        "lurking",
+        "sloth",
+        "comedy",
+        "ಹಾಸ್ಯ"
+      ],
+      "sourceSha256": "e2bb06e84eee6884a69eb6ec86eda110c1a385d88102dcfcd04f27bef28447de"
     }
   ]
 }
