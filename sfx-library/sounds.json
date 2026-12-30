@@ -1,6 +1,6 @@
 {
- "version": 8,
- "updated_at": "2026-12-30T07:37:16Z",
+ "version": 9,
+ "updated_at": "2026-12-30T07:38:41Z",
  "base_url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/",
  "categories": [
   {
@@ -11,7 +11,7 @@
   {
    "id": "comedy",
    "name": "Comedy",
-   "count": 93
+   "count": 94
   },
   {
    "id": "horror",
@@ -8044,6 +8044,25 @@
    "url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/sfx-comedy/cha_cha_ender.m4a",
    "source_sha256": "8c16beddbdece6f013a52316e3d8fd9f81d7230b067ff3d1527ea680b19ad2e3",
    "license": "Anonymous for Good Reasons"
+  },
+  {
+   "id": "comedy_barroom_ballet",
+   "name": "Barroom Ballet",
+   "category": "comedy",
+   "file": "sfx-comedy/barroom_ballet.m4a",
+   "duration_ms": 55264,
+   "size_kb": 445.1,
+   "loop": false,
+   "tags": [
+    "barroom",
+    "ballet",
+    "comedy",
+    "ಹಾಸ್ಯ"
+   ],
+   "sha256": "73a04d1db8e2fc7ba061e22f37da16ddf325d596a10db94f34ebc0295e3e8b82",
+   "url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/sfx-comedy/barroom_ballet.m4a",
+   "source_sha256": "f2679ace3c1756ee30392e625f89ba5d0a57b8a5e95ec43744b7d13c2fbd9d53",
+   "license": "Kevin MacLeod"
   }
  ]
 }
