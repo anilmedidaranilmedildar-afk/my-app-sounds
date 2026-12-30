@@ -1,6 +1,6 @@
 {
- "version": 16,
- "updated_at": "2026-12-30T11:46:32Z",
+ "version": 17,
+ "updated_at": "2026-12-30T11:51:52Z",
  "base_url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/",
  "categories": [
   {
@@ -31,7 +31,7 @@
   {
    "id": "content",
    "name": "content",
-   "count": 4
+   "count": 5
   }
  ],
  "sounds": [
@@ -8209,6 +8209,25 @@
    "source_sha256": "bc903afc94b4c1003932ac40f44687e022b44dbc79c98b975ba85dc013d20f0c",
    "license": "content",
    "fingerprint": "v1:b5d8d4bbb2d0d35759a532c46d326d785aaf2657d7342ada4c2a964974b7c968"
+  },
+  {
+   "id": "content_classical_quartet_4605",
+   "name": "Classical Quartet 4605",
+   "category": "content",
+   "file": "sfx-content/classical_quartet_4605.m4a",
+   "duration_ms": 41285,
+   "size_kb": 333.6,
+   "loop": false,
+   "tags": [
+    "classical",
+    "quartet",
+    "content"
+   ],
+   "sha256": "2508620b81ff0d011f1d51a7e9341286b6f9a7df54b2f61225aa991e7eb0b45b",
+   "url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/sfx-content/classical_quartet_4605.m4a",
+   "source_sha256": "a1344161dec577728bbc0c9eadc3476c7ff2704c9d11d024a7fa65539bcf8672",
+   "license": "content",
+   "fingerprint": "v1:0b7651aea77118c9cb0ead56e239eb4b14b558c227351caadaa5b75a588eaa73"
   }
  ]
 }
