@@ -1,6 +1,6 @@
 {
-  "version": 105,
-  "updatedAt": "2026-12-30T13:23:40Z",
+  "version": 106,
+  "updatedAt": "2026-12-30T13:24:26Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -3217,6 +3217,28 @@
       ],
       "sourceSha256": "fd8ad5948204d2202ee6034ccb2d2c0e0659b800210ce28cb9761e97c860ad5d",
       "fingerprint": "v1:8d6b29b44617ba5b48a0a65aa7005c77130449baadf9ab5d924254afaada5334"
+    },
+    {
+      "id": "bgm_bgm_rock_intense_10412_mya62g2c",
+      "title": "Rock Intense 10412",
+      "type": "bgm",
+      "category": "content",
+      "url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/bgm-content/bgm_rock_intense_10412.m4a",
+      "asset": "bgm_rock_intense_10412.m4a",
+      "durationMs": 91905,
+      "sizeBytes": 1122849,
+      "sha256": "ff9ff022632eda7bc2a1faf35e4da7f7a32a222ee4ef822b70cac0e6d75e796e",
+      "license": "content",
+      "source": "Uploaded with Dharmaraj Asset Manager",
+      "tags": [
+        "rock",
+        "intense",
+        "content",
+        "ಕಲ್ಲು",
+        "ಬಂಡೆ"
+      ],
+      "sourceSha256": "16d22d53ac3ed6270e4d71c37f4dc9468a2ba9a3465ce8bb890f79b67333143e",
+      "fingerprint": "v1:ac554e1ed348a4915aade53393b43c78d447da072da8e64b9927d25455a8b2af"
     }
   ]
 }
