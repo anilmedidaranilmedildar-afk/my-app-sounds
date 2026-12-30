@@ -1,6 +1,6 @@
 {
-  "version": 17,
-  "updatedAt": "2026-12-30T07:27:27Z",
+  "version": 18,
+  "updatedAt": "2026-12-30T07:27:51Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -1421,6 +1421,27 @@
         "ಹಾಸ್ಯ"
       ],
       "sourceSha256": "8d74b8cce420bbd4abce755ad9dcfa8b9ec792f45b94040a1c37d26cca982288"
+    },
+    {
+      "id": "bgm_bgm_vintage_party_my9tbix7",
+      "title": "Vintage Party",
+      "type": "bgm",
+      "category": "comedy",
+      "url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/bgm-comedy/bgm_vintage_party.m4a",
+      "asset": "bgm_vintage_party.m4a",
+      "durationMs": 75256,
+      "sizeBytes": 920124,
+      "sha256": "e16cc82761a6f57ff96b81e261b8e2b772cd0b930b8abc4817a47392ca018283",
+      "license": "CC0 / License-Free",
+      "source": "Uploaded with Dharmaraj Asset Manager",
+      "tags": [
+        "vintage",
+        "party",
+        "comedy",
+        "ಪಾರ್ಟಿ",
+        "ಹಾಸ್ಯ"
+      ],
+      "sourceSha256": "a1177d3d36e13236d0499113aa08e986136a1a98b8a1cec427e7f3d8492c1d4f"
     }
   ]
 }
