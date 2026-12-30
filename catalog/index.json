@@ -1,6 +1,6 @@
 {
-  "version": 8,
-  "updatedAt": "2026-12-30T07:19:04Z",
+  "version": 9,
+  "updatedAt": "2026-12-30T07:19:53Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -1240,6 +1240,26 @@
         "ಹಾಸ್ಯ"
       ],
       "sourceSha256": "912e8864a7c590e97490c64d70ed875b8efd85aee3bd9487785efe86450250a8"
+    },
+    {
+      "id": "bgm_bgm_fenster_s_explanation_my9t1ig0",
+      "title": "Fenster's Explanation",
+      "type": "bgm",
+      "category": "comedy",
+      "url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/bgm-comedy/bgm_fenster_s_explanation.m4a",
+      "asset": "bgm_fenster_s_explanation.m4a",
+      "durationMs": 168948,
+      "sizeBytes": 2060577,
+      "sha256": "69bbeec1ba8d601f4f192917c15a575601fca5e4eeea983009ae4f0d97366c60",
+      "license": "Kevin MacLeod",
+      "source": "Credit in file: Artist: Kevin MacLeod · Composer: Kevin MacLeod",
+      "tags": [
+        "fenster",
+        "explanation",
+        "comedy",
+        "ಹಾಸ್ಯ"
+      ],
+      "sourceSha256": "c9f773e0a153f63764eac84fb3e3fcff6b67abb494b89925c025abfe5a735edd"
     }
   ]
 }
