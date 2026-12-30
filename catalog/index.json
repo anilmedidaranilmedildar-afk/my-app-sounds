@@ -1,6 +1,6 @@
 {
-  "version": 80,
-  "updatedAt": "2026-12-30T12:52:24Z",
+  "version": 81,
+  "updatedAt": "2026-12-30T13:01:48Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -2708,6 +2708,28 @@
       ],
       "sourceSha256": "798953ce588af7bc3f9dff275ac7d488aacbfa3edd7d81e0ba7621b8a698bb2e",
       "fingerprint": "v1:56542d68cd0c76bb9bc54e72b2ab565625aadbb49f4d2aab6d58d51792ad7256"
+    },
+    {
+      "id": "bgm_bgm_rock_standard_10011_mya4y2mb",
+      "title": "Rock Standard 10011",
+      "type": "bgm",
+      "category": "content",
+      "url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/bgm-content/bgm_rock_standard_10011.m4a",
+      "asset": "bgm_rock_standard_10011.m4a",
+      "durationMs": 145636,
+      "sizeBytes": 1776878,
+      "sha256": "75c43a6abf7d84036f1cc5bcf1bf7d83b24e25c515fc619ba6e4c4fcd196a375",
+      "license": "content",
+      "source": "Uploaded with Dharmaraj Asset Manager",
+      "tags": [
+        "rock",
+        "standard",
+        "content",
+        "ಕಲ್ಲು",
+        "ಬಂಡೆ"
+      ],
+      "sourceSha256": "5ad50a6b6fbe58ce8c45f5cff5586c96f11209f8cef99235565cb52115c1c420",
+      "fingerprint": "v1:b55ced5ddaa22d5d555dca20a75faa5e7d30908fcd435aaaa6d4a44759a0ad5f"
     }
   ]
 }
