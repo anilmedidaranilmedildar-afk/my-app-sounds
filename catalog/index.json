@@ -1,6 +1,6 @@
 {
-  "version": 21,
-  "updatedAt": "2026-12-30T07:29:23Z",
+  "version": 22,
+  "updatedAt": "2026-12-30T07:29:58Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -1501,6 +1501,26 @@
         "ಹಾಸ್ಯ"
       ],
       "sourceSha256": "cbd585a3c26795a994495864d0e297222f9c679457a3baea7d322017973d99d9"
+    },
+    {
+      "id": "bgm_bgm_foam_rubber_my9teipb",
+      "title": "Foam Rubber",
+      "type": "bgm",
+      "category": "comedy",
+      "url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/bgm-comedy/bgm_foam_rubber.m4a",
+      "asset": "bgm_foam_rubber.m4a",
+      "durationMs": 152555,
+      "sizeBytes": 1861029,
+      "sha256": "879581a17427f4d09f903a8b1b5cb059a3b40b0c2c26f05041de824dc804aed4",
+      "license": "Alexander Nakarada",
+      "source": "Credit in file: Artist: Alexander Nakarada · Album: Complete Discography",
+      "tags": [
+        "foam",
+        "rubber",
+        "comedy",
+        "ಹಾಸ್ಯ"
+      ],
+      "sourceSha256": "a37a8ebe274af25eddd0fdbffe99b4e3f4ebcb2afe84b33fb6115ff64787f7e5"
     }
   ]
 }
