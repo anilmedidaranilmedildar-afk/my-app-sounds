@@ -1,6 +1,6 @@
 {
-  "version": 26,
-  "updatedAt": "2026-12-30T07:33:22Z",
+  "version": 27,
+  "updatedAt": "2026-12-30T07:34:41Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -1600,6 +1600,28 @@
         "ಹಾಸ್ಯ"
       ],
       "sourceSha256": "de261ef809e92732806ebd51534da59b1dda8aee9c9f8bd062c4234aa30eb10c"
+    },
+    {
+      "id": "bgm_bgm_fright_night_twist_my9tkkb8",
+      "title": "Fright Night Twist",
+      "type": "bgm",
+      "category": "comedy",
+      "url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/bgm-comedy/bgm_fright_night_twist.m4a",
+      "asset": "bgm_fright_night_twist.m4a",
+      "durationMs": 176031,
+      "sizeBytes": 2146776,
+      "sha256": "2deb6567f42473ecccf01b8d753756f3bdf2849754652e3fdc16e8afb505da2e",
+      "license": "Bryan Teoh",
+      "source": "Credit in file: Artist: Bryan Teoh · Album: Free PD · Composer: Bryan Teoh",
+      "tags": [
+        "fright",
+        "night",
+        "twist",
+        "comedy",
+        "ರಾತ್ರಿ",
+        "ಹಾಸ್ಯ"
+      ],
+      "sourceSha256": "4031356b83cb5043f2614d39892acd8a14023f7e6694ba2cff5395fd9a298806"
     }
   ]
 }
