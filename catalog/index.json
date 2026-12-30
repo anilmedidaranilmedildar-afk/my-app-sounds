@@ -1,6 +1,6 @@
 {
-  "version": 29,
-  "updatedAt": "2026-12-30T07:37:13Z",
+  "version": 30,
+  "updatedAt": "2026-12-30T07:38:17Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -1661,6 +1661,26 @@
         "ಹಾಸ್ಯ"
       ],
       "sourceSha256": "5170e23bc9a24f870b896965832c268e87db18418bd1ca9aa361ef5f52d67f98"
+    },
+    {
+      "id": "bgm_bgm_bebop_for_joey_my9tp9ox",
+      "title": "BeBop for Joey",
+      "type": "bgm",
+      "category": "comedy",
+      "url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/bgm-comedy/bgm_bebop_for_joey.m4a",
+      "asset": "bgm_bebop_for_joey.m4a",
+      "durationMs": 139389,
+      "sizeBytes": 1700812,
+      "sha256": "5e29fad769b2d6d39ed0d20fb910beb58c837b5c388de9e3b300f2b9b978a225",
+      "license": "Our friend Joey the trumpeter makes another appearance.",
+      "source": "Credit in file: Album: Royalty Free · Composer: Kevin MacLeod",
+      "tags": [
+        "bebop",
+        "joey",
+        "comedy",
+        "ಹಾಸ್ಯ"
+      ],
+      "sourceSha256": "c512922521ec30604cc2892d3fc84a7e0ed88f3c758ee3ccad40730c641ed2d8"
     }
   ]
 }
