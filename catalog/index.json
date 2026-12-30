@@ -1,6 +1,6 @@
 {
-  "version": 2,
-  "updatedAt": "2026-12-28T10:10:46Z",
+  "version": 3,
+  "updatedAt": "2026-12-30T07:17:16Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -1114,6 +1114,30 @@
         "090829"
       ],
       "sourceSha256": "e1a578b2fe07ec372ca01d07cfff0e3d49b98caf4dcdb83d25290fbc415dd102"
+    },
+    {
+      "id": "bgm_bgm_sad_drunken_party_my9sy5li",
+      "title": "Sad Drunken Party",
+      "type": "bgm",
+      "category": "comedy",
+      "url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/bgm-comedy/bgm_sad_drunken_party.m4a",
+      "asset": "bgm_sad_drunken_party.m4a",
+      "durationMs": 283121,
+      "sizeBytes": 3450316,
+      "sha256": "ff8d553535722029ed59d36507aa8109050f3582a2c6070f8614f7e9963692b6",
+      "license": "CC0 / License-Free",
+      "source": "Credit in file: Artist: Kevin MacLeod",
+      "tags": [
+        "sad",
+        "drunken",
+        "party",
+        "comedy",
+        "ದುಃಖ",
+        "ಬೇಸರ",
+        "ಪಾರ್ಟಿ",
+        "ಹಾಸ್ಯ"
+      ],
+      "sourceSha256": "62bc66db1bde9d10a9611ee8f8f4a6c01f8534cd8d506d172ce9a3a6609942af"
     }
   ]
 }
