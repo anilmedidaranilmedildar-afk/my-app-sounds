@@ -1,6 +1,6 @@
 {
-  "version": 60,
-  "updatedAt": "2026-12-30T11:42:56Z",
+  "version": 61,
+  "updatedAt": "2026-12-30T11:43:01Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -2299,6 +2299,26 @@
       ],
       "sourceSha256": "54a479964aad94b5fc6b867f978512b92be31277fc55174b8e7b7656b8fcd876",
       "fingerprint": "v1:2cb36a342d6a6682197fb5214cdada972e66a49c796a5669b99caa864c88357b"
+    },
+    {
+      "id": "bgm_bgm_classical_quartet_4804_mya2g173",
+      "title": "Classical Quartet 4804",
+      "type": "bgm",
+      "category": "content",
+      "url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/bgm-content/bgm_classical_quartet_4804.m4a",
+      "asset": "bgm_classical_quartet_4804.m4a",
+      "durationMs": 96990,
+      "sizeBytes": 1185209,
+      "sha256": "c29c85fb7a85c17e075dd2dc82eeebf85488bbb0bc82a8b9bafc70248d4d4bf5",
+      "license": "content",
+      "source": "Uploaded with Dharmaraj Asset Manager",
+      "tags": [
+        "classical",
+        "quartet",
+        "content"
+      ],
+      "sourceSha256": "1bd0eba5413e3a8083f2033af8906a51c8cbba4b12da3bb39ec31cf0ad482377",
+      "fingerprint": "v1:296ab65391092daeca736291b5499eac4b4a89ccd676b1f652aa4c11b5ac52d2"
     }
   ]
 }
