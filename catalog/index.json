@@ -1,6 +1,6 @@
 {
-  "version": 25,
-  "updatedAt": "2026-12-30T07:32:34Z",
+  "version": 26,
+  "updatedAt": "2026-12-30T07:33:22Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -1581,6 +1581,25 @@
         "ಹಾಸ್ಯ"
       ],
       "sourceSha256": "696d1e335debd934813e8f4e8703d98ec456d1b87ded7ed630787e60c06c2a5e"
+    },
+    {
+      "id": "bgm_bgm_wakka_wakka_my9tiz8j",
+      "title": "Wakka Wakka",
+      "type": "bgm",
+      "category": "comedy",
+      "url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/bgm-comedy/bgm_wakka_wakka.m4a",
+      "asset": "bgm_wakka_wakka.m4a",
+      "durationMs": 121626,
+      "sizeBytes": 1484553,
+      "sha256": "bc07339c32c32e4143baf4eb81ebd6d2e847b380476137469c92590c177ee76b",
+      "license": "CC0 / License-Free",
+      "source": "Credit in file: Artist: Bryan Teoh · Album: FreePD Music · Composer: Bryan Teoh",
+      "tags": [
+        "wakka",
+        "comedy",
+        "ಹಾಸ್ಯ"
+      ],
+      "sourceSha256": "de261ef809e92732806ebd51534da59b1dda8aee9c9f8bd062c4234aa30eb10c"
     }
   ]
 }
