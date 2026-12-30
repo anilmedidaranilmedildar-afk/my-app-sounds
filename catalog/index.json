@@ -1,6 +1,6 @@
 {
-  "version": 10,
-  "updatedAt": "2026-12-30T07:20:25Z",
+  "version": 11,
+  "updatedAt": "2026-12-30T07:21:19Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -1280,6 +1280,26 @@
         "ಹಾಸ್ಯ"
       ],
       "sourceSha256": "e2bb06e84eee6884a69eb6ec86eda110c1a385d88102dcfcd04f27bef28447de"
+    },
+    {
+      "id": "bgm_bgm_holiday_weasel_my9t2the",
+      "title": "Holiday Weasel",
+      "type": "bgm",
+      "category": "comedy",
+      "url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/bgm-comedy/bgm_holiday_weasel.m4a",
+      "asset": "bgm_holiday_weasel.m4a",
+      "durationMs": 84985,
+      "sizeBytes": 1038546,
+      "sha256": "cbe6add8b96a59dca5b562208af17cbc0190a020ccec598c5c4fd7773b0c9197",
+      "license": "Kevin MacLeod",
+      "source": "Credit in file: Artist: Kevin MacLeod · Album: Royalty Free",
+      "tags": [
+        "holiday",
+        "weasel",
+        "comedy",
+        "ಹಾಸ್ಯ"
+      ],
+      "sourceSha256": "2ebe278f5695cad39112073e1036330598c5a16b72a49962acdd2fd4a8bd1b3c"
     }
   ]
 }
