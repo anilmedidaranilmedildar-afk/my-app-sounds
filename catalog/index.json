@@ -1,6 +1,6 @@
 {
-  "version": 18,
-  "updatedAt": "2026-12-30T07:27:51Z",
+  "version": 19,
+  "updatedAt": "2026-12-30T07:28:34Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -1442,6 +1442,27 @@
         "ಹಾಸ್ಯ"
       ],
       "sourceSha256": "a1177d3d36e13236d0499113aa08e986136a1a98b8a1cec427e7f3d8492c1d4f"
+    },
+    {
+      "id": "bgm_bgm_monsters_in_hotel_my9tc0om",
+      "title": "Monsters In Hotel",
+      "type": "bgm",
+      "category": "comedy",
+      "url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/bgm-comedy/bgm_monsters_in_hotel.m4a",
+      "asset": "bgm_monsters_in_hotel.m4a",
+      "durationMs": 125736,
+      "sizeBytes": 1534953,
+      "sha256": "74f7a17281889b644f8658f260b4478b1d82500069984bd6a35eed09eca76456",
+      "license": "CC0 / License-Free",
+      "source": "Uploaded with Dharmaraj Asset Manager",
+      "tags": [
+        "monsters",
+        "hotel",
+        "comedy",
+        "ಹೋಟೆಲ್",
+        "ಹಾಸ್ಯ"
+      ],
+      "sourceSha256": "c9fdb877d6d3b89dbdf89dbfd9f946690b1991b76204058827ad934ca5c2a21a"
     }
   ]
 }
