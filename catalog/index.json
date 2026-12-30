@@ -1,6 +1,6 @@
 {
-  "version": 30,
-  "updatedAt": "2026-12-30T07:38:17Z",
+  "version": 31,
+  "updatedAt": "2026-12-30T07:39:02Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -1681,6 +1681,25 @@
         "ಹಾಸ್ಯ"
       ],
       "sourceSha256": "c512922521ec30604cc2892d3fc84a7e0ed88f3c758ee3ccad40730c641ed2d8"
+    },
+    {
+      "id": "bgm_bgm_barnville_my9tq7t2",
+      "title": "Barnville",
+      "type": "bgm",
+      "category": "comedy",
+      "url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/bgm-comedy/bgm_barnville.m4a",
+      "asset": "bgm_barnville.m4a",
+      "durationMs": 101750,
+      "sizeBytes": 1242605,
+      "sha256": "eddec713f0ba9ad4732f8f9bb9bdf4bcfd616db672462ea3f51ebe47d8af2c43",
+      "license": "Rafael Krux",
+      "source": "Credit in file: Artist: Rafael Krux · Album: freepd.com · Composer: Rafael Krux",
+      "tags": [
+        "barnville",
+        "comedy",
+        "ಹಾಸ್ಯ"
+      ],
+      "sourceSha256": "05fd91f109a158d87fb67ab9d66ae5d1a001fec84012197ca3b4be6ad2636f20"
     }
   ]
 }
