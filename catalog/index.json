@@ -1,6 +1,6 @@
 {
-  "version": 7,
-  "updatedAt": "2026-12-30T07:18:44Z",
+  "version": 8,
+  "updatedAt": "2026-12-30T07:19:04Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -1219,6 +1219,27 @@
         "ಹಾಸ್ಯ"
       ],
       "sourceSha256": "c6b4f91b7fe6c2e61c0cf98149d7c7173d65cfd85d685bbbbd8131d7f11238c8"
+    },
+    {
+      "id": "bgm_bgm_frogs_legs_rag_my9t0hr4",
+      "title": "Frogs Legs Rag",
+      "type": "bgm",
+      "category": "comedy",
+      "url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/bgm-comedy/bgm_frogs_legs_rag.m4a",
+      "asset": "bgm_frogs_legs_rag.m4a",
+      "durationMs": 169738,
+      "sizeBytes": 2070180,
+      "sha256": "443270c1fb7cdeba48c445b12668ae6037f8346725f36ac02ccb5d244be05ae7",
+      "license": "Kevin MacLeod",
+      "source": "Credit in file: Artist: Kevin MacLeod · Album: Royalty Free",
+      "tags": [
+        "frogs",
+        "legs",
+        "rag",
+        "comedy",
+        "ಹಾಸ್ಯ"
+      ],
+      "sourceSha256": "912e8864a7c590e97490c64d70ed875b8efd85aee3bd9487785efe86450250a8"
     }
   ]
 }
