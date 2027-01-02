@@ -1,6 +1,6 @@
 {
-  "version": 124,
-  "updatedAt": "2026-12-30T14:21:08Z",
+  "version": 125,
+  "updatedAt": "2027-01-02T06:46:47Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/anilmedidaranilmedildar-afk/my-app-sounds@main/",
   "fallbackBaseUrl": "https://raw.githubusercontent.com/anilmedidaranilmedildar-afk/my-app-sounds/main/",
   "sounds": [
@@ -3604,6 +3604,29 @@
       ],
       "sourceSha256": "ba291b5a7be18dfd7cc75ca985fda03e9eaa5d4151004cc8ff0fbbf6b1e66e08",
       "fingerprint": "v1:64ad52dfcd18b55b2aa45ad2d55db5532a82e6635d17951a2a8452f96cd893a7"
+    },
+    {
+      "id": "bgm_bgm_horror-suspense_300s_20270102_115750_mye1kcw9",
+      "title": "Horror Suspense 300s 20270102 115750",
+      "type": "bgm",
+      "category": "horror",
+      "url": "https://github.com/anilmedidaranilmedildar-afk/my-app-sounds/releases/download/bgm-horror/bgm_horror-suspense_300s_20270102_115750.m4a",
+      "asset": "bgm_horror-suspense_300s_20270102_115750.m4a",
+      "durationMs": 300048,
+      "sizeBytes": 3656848,
+      "sha256": "ed07958d6c3850e251018379c96e9357733410b356a0bdb3616eb4f60abd498c",
+      "license": "CC0 / License-Free",
+      "source": "Uploaded with Dharmaraj Asset Manager",
+      "tags": [
+        "horror",
+        "suspense",
+        "300s",
+        "ಭಯ",
+        "ಭಯಾನಕ",
+        "ಕುತೂಹಲ"
+      ],
+      "sourceSha256": "ee8d6df8e0dd2d0b1a298170d7cc603778f0665b74bdb0f699ae326a5827e740",
+      "fingerprint": "v1:f5b23a55fead235a9839d4af6bd084889ec8c533e92eb6aa1aae996e2551aa55"
     }
   ]
 }
